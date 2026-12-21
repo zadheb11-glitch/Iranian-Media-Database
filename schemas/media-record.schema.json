@@ -265,6 +265,33 @@
         "main_cast"
       ],
       "additionalProperties": false
+    },
+    "production_year_persian": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1300,
+      "maximum": 1500,
+      "description": "Solar Hijri year of production."
+    },
+    "theatrical_release_year_persian": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1300,
+      "maximum": 1500,
+      "description": "Solar Hijri year of first theatrical release."
+    },
+    "online_release_year_persian": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1300,
+      "maximum": 1500,
+      "description": "Solar Hijri year of first online release."
     }
   },
   "additionalProperties": false

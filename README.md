@@ -6,11 +6,25 @@
 
 ⭐ If this dataset helps your project, please **star the repo** — it helps others find it!
 
+## Current counts · تعداد فعلی
+
+_Last updated: 2026-12-21 · آخرین به‌روزرسانی: ۳۰ آذر ۱۴۰۵_
+
+- **Catalog archive (`catalog-archive.json`): 4,098 titles** — 2,479 films and 1,619 series.
+- **Iranian films in the catalog: 1,943 titles**, of which **494 have a Persian synopsis** so far (synopses are being added in batches).
+- **Curated archive (`iranian-media-archive.json`): 149 titles** — 100 films and 49 series, with directors, cast and descriptions.
+
+- **آرشیو کاتالوگ (`catalog-archive.json`): ۴٬۰۹۸ عنوان** — ۲٬۴۷۹ فیلم و ۱٬۶۱۹ سریال.
+- **فیلم‌های ایرانی کاتالوگ: ۱٬۹۴۳ عنوان** که تا امروز **۴۹۴ عنوان خلاصهٔ فارسی** دارند (خلاصه‌ها دسته‌دسته در حال تکمیل‌اند).
+- **آرشیو منتخب (`iranian-media-archive.json`): ۱۴۹ عنوان** — ۱۰۰ فیلم و ۴۹ سریال، همراه با کارگردان، بازیگران و توضیح.
+
 ## What's inside
 
 | File | Description |
 |---|---|
-| `iranian-media-archive.json` | Main dataset (JSON): 124+ Iranian films & series |
+| `catalog-archive.json` | Full catalog (JSON): 4,098 titles (2,479 films, 1,619 series) |
+| `catalog-archive.csv` | Same catalog as CSV (UTF-8) |
+| `iranian-media-archive.json` | Curated dataset (JSON): 149 Iranian films & series (100 films, 49 series) |
 | `iranian-media-archive.csv` | Same dataset as CSV (UTF-8) |
 | `catalog-metadata.json` | Raw catalog metadata |
 | `movies/`, `series/`, `people/`, `genres/`, `schemas/` | Structured data folders |

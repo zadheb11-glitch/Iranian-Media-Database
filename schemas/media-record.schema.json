@@ -1,0 +1,200 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/schemas/media-record.schema.json",
+  "title": "Iranian media record",
+  "type": "object",
+  "required": [
+    "id",
+    "media_type",
+    "title_fa",
+    "title_en",
+    "year",
+    "genres",
+    "people",
+    "sources",
+    "playback"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^ir_(movie|series)_[0-9]{6,}$"
+    },
+    "media_type": {
+      "enum": [
+        "movie",
+        "series"
+      ]
+    },
+    "title_fa": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "title_en": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "original_title": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "year": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1888,
+      "maximum": 2100
+    },
+    "description_fa": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "description_en": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "poster": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri"
+    },
+    "backdrop": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri"
+    },
+    "genres": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "people": {
+      "type": "object",
+      "properties": {
+        "director_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "writer_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "actor_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "producer_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "runtime_minutes": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "country_codes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "rating": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "sources": {
+      "type": "object",
+      "properties": {
+        "tmdb_id": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "televika_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "farsihubs_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "playback": {
+      "type": "object",
+      "properties": {
+        "provider": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri"
+        },
+        "match_status": {
+          "enum": [
+            "unmatched",
+            "candidate",
+            "verified"
+          ]
+        }
+      },
+      "required": [
+        "provider",
+        "url",
+        "match_status"
+      ],
+      "additionalProperties": false
+    },
+    "last_verified_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    }
+  },
+  "additionalProperties": false
+}

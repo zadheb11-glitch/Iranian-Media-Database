@@ -1,0 +1,42 @@
+{
+  "id": "ir_movie_2025001",
+  "media_type": "movie",
+  "title_fa": "رخ نیلو",
+  "title_en": "Nilo's Visage",
+  "original_title": "ممنوع‌الخروجی",
+  "year": 2025,
+  "description_fa": "داستان سفری ناخواسته که در جریان آن روابط میان شخصیت‌ها تحت تأثیر شرایط پیش‌بینی‌نشده قرار می‌گیرد.",
+  "description_en": null,
+  "poster": null,
+  "backdrop": null,
+  "genres": [
+    "درام",
+    "اجتماعی"
+  ],
+  "people": {
+    "director_ids": [],
+    "writer_ids": [],
+    "actor_ids": [],
+    "producer_ids": []
+  },
+  "runtime_minutes": null,
+  "country_codes": [
+    "IR"
+  ],
+  "rating": null,
+  "sources": {
+    "tmdb_id": null,
+    "televika_id": null,
+    "farsihubs_id": null
+  },
+  "playback": {
+    "provider": null,
+    "url": null,
+    "match_status": "unmatched"
+  },
+  "source_urls": [
+    "https://www.telegram.me/s/filimo?after=20126",
+    "https://www.imvbox.com/fa/movies/nilos-visage-rukh-nilo-2025"
+  ],
+  "last_verified_at": "2026-12-20"
+}

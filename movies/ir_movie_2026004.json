@@ -1,0 +1,41 @@
+{
+  "id": "ir_movie_2026004",
+  "media_type": "movie",
+  "title_fa": "ذوق مرگ",
+  "title_en": null,
+  "original_title": null,
+  "year": 2026,
+  "description_fa": "فیلمی کمدی به کارگردانی مسعود اطیابی؛ از جمله بازیگران معرفی‌شده آن پژمان جمشیدی، بیژن بنفشه‌خواه، نعیمه نظام‌دوست، مونا فرجاد، حامد وکیلی و مهران احمدی هستند.",
+  "description_en": null,
+  "poster": null,
+  "backdrop": null,
+  "genres": [
+    "کمدی"
+  ],
+  "people": {
+    "director_ids": [],
+    "writer_ids": [],
+    "actor_ids": [],
+    "producer_ids": []
+  },
+  "runtime_minutes": null,
+  "country_codes": [
+    "IR"
+  ],
+  "rating": null,
+  "sources": {
+    "tmdb_id": null,
+    "televika_id": null,
+    "farsihubs_id": null
+  },
+  "playback": {
+    "provider": null,
+    "url": null,
+    "match_status": "unmatched"
+  },
+  "source_urls": [
+    "https://s4.soumashop.ir/news/7026893/ذوق-مرگ-با-بازی-پژمان-جمشیدی-از-۱۱-آذر-اکران-می-شود",
+    "https://setare.com/fa/news/827818/فیلم-سینمایی-ذوق-مرگ-پژمان-جمشیدی/"
+  ],
+  "last_verified_at": "2026-12-20"
+}

@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Person record",
+  "type": "object",
+  "required": [
+    "id",
+    "name_fa",
+    "name_en",
+    "roles",
+    "sources"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^ir_person_[0-9]{6,}$"
+    },
+    "name_fa": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "name_en": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "biography_fa": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "profile_image": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri"
+    },
+    "roles": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "actor",
+          "director",
+          "writer",
+          "producer",
+          "editor",
+          "composer",
+          "cinematographer",
+          "other"
+        ]
+      }
+    },
+    "sources": {
+      "type": "object",
+      "properties": {
+        "tmdb_id": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

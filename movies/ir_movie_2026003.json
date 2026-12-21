@@ -1,0 +1,42 @@
+{
+  "id": "ir_movie_2026003",
+  "media_type": "movie",
+  "title_fa": "بالاچ",
+  "title_en": null,
+  "original_title": null,
+  "year": 2026,
+  "description_fa": "فیلمی اکشن و عاشقانه با روایت داستانی در منطقه مرزی بلوچستان.",
+  "description_en": null,
+  "poster": null,
+  "backdrop": null,
+  "genres": [
+    "اکشن",
+    "عاشقانه"
+  ],
+  "people": {
+    "director_ids": [],
+    "writer_ids": [],
+    "actor_ids": [],
+    "producer_ids": []
+  },
+  "runtime_minutes": null,
+  "country_codes": [
+    "IR"
+  ],
+  "rating": null,
+  "sources": {
+    "tmdb_id": null,
+    "televika_id": null,
+    "farsihubs_id": null
+  },
+  "playback": {
+    "provider": null,
+    "url": null,
+    "match_status": "unmatched"
+  },
+  "source_urls": [
+    "https://nabzgheymat.ir/سه-فیلم-تازه-به-سینماها-میآیند؛-چند/",
+    "https://nabzgheymat.ir/اکران-سه-فیلم-تا-شنبه-۲۱-آذر-۱۴۰۵-انتخاب/"
+  ],
+  "last_verified_at": "2026-12-20"
+}

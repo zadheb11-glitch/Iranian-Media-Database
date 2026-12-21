@@ -1,0 +1,42 @@
+{
+  "id": "ir_movie_2026002",
+  "media_type": "movie",
+  "title_fa": "حراج پایان فصل",
+  "title_en": null,
+  "original_title": null,
+  "year": 2026,
+  "description_fa": "درامی خانوادگی درباره زن و شوهری در آستانه جدایی که تصمیم می‌گیرند وسایل خانه را به حراج بگذارند.",
+  "description_en": null,
+  "poster": null,
+  "backdrop": null,
+  "genres": [
+    "درام",
+    "خانوادگی"
+  ],
+  "people": {
+    "director_ids": [],
+    "writer_ids": [],
+    "actor_ids": [],
+    "producer_ids": []
+  },
+  "runtime_minutes": null,
+  "country_codes": [
+    "IR"
+  ],
+  "rating": null,
+  "sources": {
+    "tmdb_id": null,
+    "televika_id": null,
+    "farsihubs_id": null
+  },
+  "playback": {
+    "provider": null,
+    "url": null,
+    "match_status": "unmatched"
+  },
+  "source_urls": [
+    "https://rozanehonar.ir/?p=24243",
+    "https://www.manzoom.ir/crew/tt2496233/"
+  ],
+  "last_verified_at": "2026-12-20"
+}

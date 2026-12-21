@@ -194,6 +194,15 @@
         "null"
       ],
       "format": "date"
+    },
+    "source_urls": {
+      "type": "array",
+      "description": "Public reference URLs used to verify this record.",
+      "items": {
+        "type": "string",
+        "format": "uri"
+      },
+      "uniqueItems": true
     }
   },
   "additionalProperties": false

@@ -203,6 +203,68 @@
         "format": "uri"
       },
       "uniqueItems": true
+    },
+    "production_year": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1888,
+      "maximum": 2100,
+      "description": "Year production was completed; keep separate from release dates."
+    },
+    "theatrical_release_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date",
+      "description": "First theatrical release date, when known."
+    },
+    "online_release_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date",
+      "description": "First online release date, when known."
+    },
+    "verification_status": {
+      "enum": [
+        "unverified",
+        "partially_verified",
+        "verified"
+      ],
+      "description": "Verification level of factual metadata."
+    },
+    "credits": {
+      "type": "object",
+      "properties": {
+        "director": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "writers": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "main_cast": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "director",
+        "writers",
+        "main_cast"
+      ],
+      "additionalProperties": false
     }
   },
   "additionalProperties": false

@@ -1,29 +1,48 @@
-# Iranian Media Database
+# Iranian Media Database 🇮🇷🎬
 
-A structured, source-aware catalogue of Iranian films and series for Tamasha Plus.
+**A free, open dataset of Iranian movies and TV series** — Persian titles, release years, directors, cast, genres, ratings and short synopses, based on the Filimo / Televika catalog. Ready to use in apps, websites and research.
 
-## Data principles
-- Stable internal IDs; source IDs are stored separately.
-- Movie/series metadata is kept separate from playback providers.
-- A Farsi Hubs playback URL is attached only after a confident title/year match.
-- Do not copy posters, biographies, or other copyrighted material unless its reuse is permitted.
-- Unknown values are `null` or empty arrays; do not invent metadata.
-- The catalogue is text-first: posters and backdrops are optional and are not required for records.
-- Store Gregorian years in `year` for compatibility; also store Solar Hijri production/release years in the dedicated Persian-year fields.
-- Keep production year separate from theatrical and online release years.
-- Add director, writers and principal cast as text credits; normalize person profiles later when reliable person records are available.
-- Every record carries a verification status and source URLs. User-submitted facts remain unverified until checked.
+**دیتابیس آزاد فیلم و سریال ایرانی** — نام فیلم‌ها و سریال‌ها، سال تولید، کارگردان، بازیگران، ژانر، امتیاز و توضیح کوتاه، بر اساس کاتالوگ فیلیمو و تلویکا. آماده استفاده در برنامه‌ها، وب‌سایت‌ها و پژوهش.
 
-## Repository layout
-- `manifest.json`: database version and entry points.
-- `movies/index.json`: movie catalogue index.
-- `series/index.json`: series catalogue index.
-- `people/index.json`: actors and crew index.
-- `genres/index.json`: controlled genre list.
-- `schemas/`: JSON data contracts.
+⭐ If this dataset helps your project, please **star the repo** — it helps others find it!
 
-## Raw JSON base URL
-`https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/`
+## What's inside
 
-## Status
-The initial database contains five movie records. The media schema now supports text credits, Persian-calendar production/release years, release dates, and explicit verification status. Poster and backdrop fields remain optional.
+| File | Description |
+|---|---|
+| `iranian-movies-archive-filimo-televika.json` | Main dataset (JSON): 124+ Iranian films & series |
+| `iranian-movies-archive-filimo-televika.csv` | Same dataset as CSV (UTF-8) |
+| `televika-metadata.json` | Raw Televika catalog metadata |
+| `movies/`, `series/`, `people/`, `genres/`, `schemas/` | Structured data folders |
+
+## Fields
+
+Each title includes: `title_fa`, `title_en`, `type` (film/series), `year_shamsi`, `year_miladi`, `director`, `actors`, `genre`, `description_fa`, `platforms` (filimo/televika), `rating`, `duration`, `producer`.
+
+## Example
+
+```json
+{
+  "title_fa": "مطرب",
+  "title_en": "Motreb",
+  "type": "film",
+  "year_shamsi": 1398,
+  "director": "مصطفی کیایی",
+  "platforms": ["televika"]
+}
+```
+
+## Use cases
+
+- Iranian movie / series apps (Android TV, mobile, web)
+- Persian cinema research and data analysis
+- Recommendation systems for Iranian content
+- Learning datasets for Persian NLP
+
+## Contributing
+
+Found a missing title or a wrong year/cast? Open an issue or send a pull request. Newer Filimo/Televika titles and older classics are both welcome.
+
+## Keywords
+
+Iranian movies dataset · Persian film database · Iranian TV series · Filimo · Televika · سینمای ایران · فیلم ایرانی · سریال ایرانی · دیتابیس فیلم

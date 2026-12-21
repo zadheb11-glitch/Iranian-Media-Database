@@ -40,7 +40,7 @@ Each title includes: `title_fa`, `title_en`, `type` (film/series), `year_shamsi`
 
 ## Contributing
 
-Found a missing title or a wrong year/cast? Open an issue or send a pull request. Newer Filimo/Televika titles and older classics are both welcome.
+Found a missing title or a wrong year/cast? Open an issue or send a pull request. Newer new titles and older classics are both welcome.
 
 ## Keywords
 

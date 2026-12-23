@@ -28701,7 +28701,8 @@
       "Historical Turkish Series"
     ],
     "year": 1398,
-    "rating": 8
+    "rating": 8,
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/gheyame-osman-series.png"
   },
   {
     "slug": "gheyre-alani",
@@ -29333,7 +29334,8 @@
       "Drama Iranian Series"
     ],
     "year": 1398,
-    "synopsis": "رازهای قدیمی خانواده بزرگ صبوری با بازگشت چهره‌هایی از گذشته آشکار می‌شود. روابط عاشقانه و اختلاف‌های نسل‌های مختلف، خانواده را در آستانه فروپاشی قرار می‌دهد."
+    "synopsis": "رازهای قدیمی خانواده بزرگ صبوری با بازگشت چهره‌هایی از گذشته آشکار می‌شود. روابط عاشقانه و اختلاف‌های نسل‌های مختلف، خانواده را در آستانه فروپاشی قرار می‌دهد.",
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/hamgonah-series.png"
   },
   {
     "slug": "hamraz",
@@ -35848,7 +35850,8 @@
       "Reality Show Iranian Series"
     ],
     "year": 1399,
-    "synopsis": "در هر رقابت، دوازده چهره مشهور در نقش شهروند و مافیا بازی می‌کنند و می‌کوشند هویت یکدیگر را حدس بزنند. استدلال، بلوف و رأی‌گیری سرنوشت هر دور را تعیین می‌کند."
+    "synopsis": "در هر رقابت، دوازده چهره مشهور در نقش شهروند و مافیا بازی می‌کنند و می‌کوشند هویت یکدیگر را حدس بزنند. استدلال، بلوف و رأی‌گیری سرنوشت هر دور را تعیین می‌کند.",
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/shabhaye-mafia-series.png"
   },
   {
     "slug": "shabhaye-mafia-zodiac",
@@ -35981,7 +35984,8 @@
       "Drama Iranian Series"
     ],
     "year": 1394,
-    "synopsis": "پس از کودتای ۲۸ مرداد ۱۳۳۲، عشق شهرزاد و فرهاد زیر سایه قدرت خاندان دیوان‌سالار قرار می‌گیرد. ازدواج اجباری و رقابت‌های خانوادگی، سرنوشت آن‌ها را در تهران قدیم رقم می‌زند."
+    "synopsis": "پس از کودتای ۲۸ مرداد ۱۳۳۲، عشق شهرزاد و فرهاد زیر سایه قدرت خاندان دیوان‌سالار قرار می‌گیرد. ازدواج اجباری و رقابت‌های خانوادگی، سرنوشت آن‌ها را در تهران قدیم رقم می‌زند.",
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/shahrzad-series.png"
   },
   {
     "slug": "shahzadeh",

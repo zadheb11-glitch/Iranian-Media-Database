@@ -1041,7 +1041,8 @@
     "type": "film",
     "title_fa": "آنتیک",
     "title_en": "Antique",
-    "synopsis": "Tells the story of two antique dealers, Ebi and Vali. The plot unfolds against the backdrop of a post-revolution slump in the antique trade, when the discovery of an open, cash-filled offering box at an shrine alters the course of their lives."
+    "synopsis": "Tells the story of two antique dealers, Ebi and Vali. The plot unfolds against the backdrop of a post-revolution slump in the antique trade, when the discovery of an open, cash-filled offering box at an shrine alters the course of their lives.",
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/antique-film.png"
   },
   {
     "slug": "apachi",
@@ -4576,7 +4577,8 @@
     "title_fa": "قسطنطنیه",
     "title_en": "Constantine",
     "year": 1403,
-    "synopsis": "As the international streaming and cinema landscape continually expands to embrace diverse global voices, Iranian cinema remains a powerhouse of socially resonant storytelling. Set for release on April 1, 2026,"
+    "synopsis": "As the international streaming and cinema landscape continually expands to embrace diverse global voices, Iranian cinema remains a powerhouse of socially resonant storytelling. Set for release on April 1, 2026,",
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/constantine-film.png"
   },
   {
     "slug": "costa-rica-2-4-germany-match-highlights",
@@ -12197,7 +12199,8 @@
     "type": "film",
     "title_fa": "باغ کیانوش",
     "title_en": "Kianoush's Garden",
-    "synopsis": "Iranian cinema has long excelled at blending high-stakes historical backdrops with intimate, character-driven storytelling. The upcoming feature film"
+    "synopsis": "Iranian cinema has long excelled at blending high-stakes historical backdrops with intimate, character-driven storytelling. The upcoming feature film",
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/kianoush-s-garden-film.png"
   },
   {
     "slug": "kill-saddam",
@@ -23035,7 +23038,8 @@
     "categories": [
       "Drama Iranian Movie"
     ],
-    "synopsis": "Zire Nazar (Under Supervision)\\r\\nZire Nazar is an Iranian social comedy film directed by Majid Salehi and written by Abolfazl Kahani. Produced by Mohammad Shayesteh and Rambod Javan, the movie was filmed in 2018 and officially released in December 2019.\\r\\n\\r\\nThe story follows Mohsen (played by Reza Attaran) who buys a new sofa, only to discover that it is mysteriously damaged. He blames his fri"
+    "synopsis": "Zire Nazar (Under Supervision)\\r\\nZire Nazar is an Iranian social comedy film directed by Majid Salehi and written by Abolfazl Kahani. Produced by Mohammad Shayesteh and Rambod Javan, the movie was filmed in 2018 and officially released in December 2019.\\r\\n\\r\\nThe story follows Mohsen (played by Reza Attaran) who buys a new sofa, only to discover that it is mysteriously damaged. He blames his fri",
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/zire-nazar-film.png"
   },
   {
     "slug": "zire-nore-kam",
@@ -26958,7 +26962,8 @@
     ],
     "year": 1398,
     "synopsis": "Sefirin Kızı (The Ambassador’s Daughter / Dokhtare Safir)\\r\\nSefirin Kızı, internationally known as The Ambassador’s Daughter and also searched as Dokhtare Safir, is a Turkish romantic drama series that premiered in 2019 on Star TV. Directed by Emre Kabakuşak and written by Ayşe Özyılmazer and Nehir Erdem, the series quickly became one of Turkey’s most popular dramas.\\r\\n\\r\\nThe story follows Sanc",
-    "rating": 5.8
+    "rating": 5.8,
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/dokhtare-safir-series.png"
   },
   {
     "slug": "dokhtare-sarkesh",
@@ -29039,7 +29044,8 @@
       "Historical Korean Series",
       "Romantic Korean Series"
     ],
-    "synopsis": "The script tells the story of Kuizhou City Princess Zhaixing and a young wolf cub who grew up in a wolf pack, and they met after missing eight years. The two fought for love and fate."
+    "synopsis": "The script tells the story of Kuizhou City Princess Zhaixing and a young wolf cub who grew up in a wolf pack, and they met after missing eight years. The two fought for love and fate.",
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/gorg-series.png"
   },
   {
     "slug": "gorge-tanha",
@@ -29202,7 +29208,8 @@
       "Comedy Turkish Series",
       "Drama Turkish Series"
     ],
-    "synopsis": "An antisocial maverick doctor who specializes in diagnostic medicine does whatever it takes to solve puzzling cases that come his way using his crack team of doctors and his wits."
+    "synopsis": "An antisocial maverick doctor who specializes in diagnostic medicine does whatever it takes to solve puzzling cases that come his way using his crack team of doctors and his wits.",
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/hakime-oghlo-series.png"
   },
   {
     "slug": "hala-barax",
@@ -34061,7 +34068,8 @@
     ],
     "year": 1401,
     "synopsis": "Oglum presents sections from the lives of two children with completely different lives. The series will reveal the unconditional innocence of children.",
-    "rating": 5.6
+    "rating": 5.6,
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/pesaram-series.png"
   },
   {
     "slug": "pesare-dolfini",
@@ -34352,7 +34360,8 @@
     "title_en": "Episode 1",
     "categories": [
       "Action Iranian Series"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/posteshir-series.png"
   },
   {
     "slug": "poya-kocholo",
@@ -36055,7 +36064,8 @@
     ],
     "year": 1401,
     "synopsis": "The sudden marriage of Doga, daughter of a secular family, and Fatih, son of a conservative family, makes two families with very different lifestyles become relatives but conflicts occur.",
-    "rating": 5.8
+    "rating": 5.8,
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/sharbate-zoghalakhteh-series.png"
   },
   {
     "slug": "sharike-jorm",

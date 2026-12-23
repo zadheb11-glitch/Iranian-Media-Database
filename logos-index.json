@@ -1519,5 +1519,50 @@
     "width": 400,
     "height": 313,
     "bytes": 39173
+  },
+  {
+    "slug": "asaf",
+    "type": "series",
+    "title_fa": "آصاف",
+    "file": "asaf-series.png",
+    "width": 627,
+    "height": 307,
+    "bytes": 243637
+  },
+  {
+    "slug": "chand-migiri-geryeh-koni-2",
+    "type": "film",
+    "title_fa": "چند میگیری گریه کنی 2",
+    "file": "chand-migiri-geryeh-koni-2-film.png",
+    "width": 400,
+    "height": 246,
+    "bytes": 217598
+  },
+  {
+    "slug": "gheyame-orhan",
+    "type": "series",
+    "title_fa": "قیام اورهان",
+    "file": "gheyame-orhan-series.png",
+    "width": 800,
+    "height": 310,
+    "bytes": 143322
+  },
+  {
+    "slug": "hezar-yek-shab",
+    "type": "series",
+    "title_fa": "هزار و یک شب",
+    "file": "hezar-yek-shab-series.png",
+    "width": 400,
+    "height": 165,
+    "bytes": 17529
+  },
+  {
+    "slug": "rozi-rozegari-dar-istanbul",
+    "type": "series",
+    "title_fa": "روزی روزگاری در استانبول",
+    "file": "rozi-rozegari-dar-istanbul-series.png",
+    "width": 785,
+    "height": 302,
+    "bytes": 348265
   }
 ]

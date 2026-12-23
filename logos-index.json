@@ -160,5 +160,41 @@
   "width": 300,
   "height": 121,
   "bytes": 18114
+ },
+ {
+  "slug": "gheyame-osman",
+  "type": "series",
+  "title_fa": "قیام عثمان",
+  "file": "gheyame-osman-series.png",
+  "width": 800,
+  "height": 310,
+  "bytes": 145962
+ },
+ {
+  "slug": "hamgonah",
+  "type": "series",
+  "title_fa": "همگناه",
+  "file": "hamgonah-series.png",
+  "width": 286,
+  "height": 128,
+  "bytes": 12266
+ },
+ {
+  "slug": "shabhaye-mafia",
+  "type": "series",
+  "title_fa": "شب های مافیا",
+  "file": "shabhaye-mafia-series.png",
+  "width": 259,
+  "height": 286,
+  "bytes": 67608
+ },
+ {
+  "slug": "shahrzad",
+  "type": "series",
+  "title_fa": "شهرزاد",
+  "file": "shahrzad-series.png",
+  "width": 336,
+  "height": 242,
+  "bytes": 55366
  }
 ]

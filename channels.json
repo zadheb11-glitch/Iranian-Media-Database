@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "updated_at": "2026-12-23",
   "channels": [
     {
@@ -9,7 +9,10 @@
       "country": "بریتانیا",
       "live_url": "https://www.iranintl.com/live",
       "website": "https://www.iranintl.com/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": true,
+      "stream_url": "https://hlspackager.akamaized.net/live/DB/IRAN_INTERNATIONAL/HLS/IRAN_INTERNATIONAL.m3u8",
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "بی‌بی‌سی فارسی",
@@ -18,16 +21,22 @@
       "country": "بریتانیا",
       "live_url": "https://www.bbc.com/persian",
       "website": "https://www.bbc.com/persian",
-      "status": "active"
+      "status": "active",
+      "direct_stream": true,
+      "stream_url": "https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_persian_tv/pc_hd_abr_v2.m3u8",
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "صدای آمریکا",
       "name_en": "VOA Persian",
       "category": "خبری",
       "country": "آمریکا",
-      "live_url": "https://ir.voanews.com/live-stream",
+      "live_url": "https://ir.voanews.com/",
       "website": "https://ir.voanews.com/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": true,
+      "stream_url": "https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist.m3u8",
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "جم تی‌وی",
@@ -36,7 +45,9 @@
       "country": "ترکیه",
       "live_url": "https://gemgroup.tv/",
       "website": "https://gemgroup.tv/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "جم دراما",
@@ -45,7 +56,9 @@
       "country": "ترکیه",
       "live_url": "https://gemgroup.tv/",
       "website": "https://gemgroup.tv/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "جم سریز",
@@ -54,7 +67,9 @@
       "country": "ترکیه",
       "live_url": "https://gemgroup.tv/",
       "website": "https://gemgroup.tv/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "جم فیلم",
@@ -63,7 +78,9 @@
       "country": "ترکیه",
       "live_url": "https://gemgroup.tv/",
       "website": "https://gemgroup.tv/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "جم روبیکس",
@@ -72,7 +89,9 @@
       "country": "ترکیه",
       "live_url": "https://gemgroup.tv/",
       "website": "https://gemgroup.tv/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "جم کلاسیک",
@@ -81,7 +100,9 @@
       "country": "ترکیه",
       "live_url": "https://gemgroup.tv/",
       "website": "https://gemgroup.tv/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "جم کمدی",
@@ -90,61 +111,80 @@
       "country": "ترکیه",
       "live_url": "https://gemgroup.tv/",
       "website": "https://gemgroup.tv/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "پرشیانا",
       "name_en": "Persiana",
       "category": "سرگرمی و سریال",
       "country": "فرانسه",
-      "live_url": "https://www.persianagroup.tv/",
-      "website": "https://www.persianagroup.tv/",
-      "status": "active"
+      "live_url": "https://persianagroup.tv/",
+      "website": "https://persianagroup.tv/",
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "پرشیانا سینما",
       "name_en": "Persiana Cinema",
       "category": "سرگرمی و سریال",
       "country": "فرانسه",
-      "live_url": "https://www.persianagroup.tv/",
-      "website": "https://www.persianagroup.tv/",
-      "status": "active"
+      "live_url": "https://persianagroup.tv/",
+      "website": "https://persianagroup.tv/",
+      "status": "active",
+      "direct_stream": true,
+      "stream_url": "https://cinehls.persiana.live/hls/stream.m3u8",
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "پرشیانا سریز",
       "name_en": "Persiana Series",
       "category": "سرگرمی و سریال",
       "country": "فرانسه",
-      "live_url": "https://www.persianagroup.tv/",
-      "website": "https://www.persianagroup.tv/",
-      "status": "active"
+      "live_url": "https://persianagroup.tv/",
+      "website": "https://persianagroup.tv/",
+      "status": "active",
+      "direct_stream": true,
+      "stream_url": "https://onehls.persiana.live/hls/stream.m3u8",
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "پرشیانا کمدی",
       "name_en": "Persiana Comedy",
       "category": "سرگرمی و سریال",
       "country": "فرانسه",
-      "live_url": "https://www.persianagroup.tv/",
-      "website": "https://www.persianagroup.tv/",
-      "status": "active"
+      "live_url": "https://persianagroup.tv/",
+      "website": "https://persianagroup.tv/",
+      "status": "active",
+      "direct_stream": true,
+      "stream_url": "https://comedyhls.persiana.live/hls/stream.m3u8",
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "پرشیانا فمیلی",
       "name_en": "Persiana Family",
       "category": "سرگرمی و سریال",
       "country": "فرانسه",
-      "live_url": "https://www.persianagroup.tv/",
-      "website": "https://www.persianagroup.tv/",
-      "status": "active"
+      "live_url": "https://persianagroup.tv/",
+      "website": "https://persianagroup.tv/",
+      "status": "active",
+      "direct_stream": true,
+      "stream_url": "https://familyhls.persiana.live/hls/stream.m3u8",
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "تپش",
       "name_en": "Tapesh TV",
       "category": "سرگرمی و سریال",
       "country": "آمریکا",
-      "live_url": "https://www.instagram.com/tapesh/",
-      "website": "https://www.instagram.com/tapesh/",
-      "status": "active"
+      "live_url": "https://tapesh.tv/",
+      "website": "https://tapesh.tv/",
+      "status": "active",
+      "direct_stream": true,
+      "stream_url": "https://iptv.tapesh.tv/tapesh/playlist.m3u8",
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "ام‌بی‌سی پرشیا",
@@ -153,43 +193,58 @@
       "country": "امارات",
       "live_url": "https://www.mbc.net/",
       "website": "https://www.mbc.net/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": true,
+      "stream_url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8",
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "پی‌ام‌سی",
       "name_en": "PMC",
       "category": "موسیقی",
       "country": "سوئیس",
-      "live_url": "https://www.pmc.tv/",
-      "website": "https://www.pmc.tv/",
-      "status": "active"
+      "live_url": "https://pmc.live/",
+      "website": "https://pmc.live/",
+      "status": "active",
+      "direct_stream": true,
+      "stream_url": "https://pmchls.wns.live/hls/stream.m3u8",
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "پی‌ام‌سی رویال",
       "name_en": "PMC Royale",
       "category": "موسیقی",
       "country": "سوئیس",
-      "live_url": "https://www.pmc.tv/",
-      "website": "https://www.pmc.tv/",
-      "status": "active"
+      "live_url": "https://pmc.live/",
+      "website": "https://pmc.live/",
+      "status": "active",
+      "direct_stream": true,
+      "stream_url": "https://pmcrohls.wns.live/hls/stream.m3u8",
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "پرشیانا موزیک",
       "name_en": "Persiana Music",
       "category": "موسیقی",
       "country": "فرانسه",
-      "live_url": "https://www.persianagroup.tv/",
-      "website": "https://www.persianagroup.tv/",
-      "status": "active"
+      "live_url": "https://persianagroup.tv/",
+      "website": "https://persianagroup.tv/",
+      "status": "active",
+      "direct_stream": true,
+      "stream_url": "https://musichls.persiana.live/hls/stream.m3u8",
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "پرشیانا سنتی",
       "name_en": "Persiana Folk",
       "category": "موسیقی",
       "country": "فرانسه",
-      "live_url": "https://www.persianagroup.tv/",
-      "website": "https://www.persianagroup.tv/",
-      "status": "active"
+      "live_url": "https://persianagroup.tv/",
+      "website": "https://persianagroup.tv/",
+      "status": "active",
+      "direct_stream": true,
+      "stream_url": "https://sonhls.persiana.live/hls/stream.m3u8",
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "جم جونیور",
@@ -198,7 +253,9 @@
       "country": "ترکیه",
       "live_url": "https://gemgroup.tv/",
       "website": "https://gemgroup.tv/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "جم کیدز",
@@ -207,16 +264,21 @@
       "country": "ترکیه",
       "live_url": "https://gemgroup.tv/",
       "website": "https://gemgroup.tv/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "پرشیانا جونیور",
       "name_en": "Persiana Junior",
       "category": "کودک",
       "country": "فرانسه",
-      "live_url": "https://www.persianagroup.tv/",
-      "website": "https://www.persianagroup.tv/",
-      "status": "active"
+      "live_url": "https://persianagroup.tv/",
+      "website": "https://persianagroup.tv/",
+      "status": "active",
+      "direct_stream": true,
+      "stream_url": "https://junhls.persiana.live/hls/stream.m3u8",
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "جم بالیوود",
@@ -225,7 +287,9 @@
       "country": "ترکیه",
       "live_url": "https://gemgroup.tv/",
       "website": "https://gemgroup.tv/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "جم اینترتینمنت",
@@ -234,7 +298,9 @@
       "country": "ترکیه",
       "live_url": "https://gemgroup.tv/",
       "website": "https://gemgroup.tv/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "جم لایف",
@@ -243,7 +309,9 @@
       "country": "ترکیه",
       "live_url": "https://gemgroup.tv/",
       "website": "https://gemgroup.tv/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "جم نیچر",
@@ -252,7 +320,9 @@
       "country": "ترکیه",
       "live_url": "https://gemgroup.tv/",
       "website": "https://gemgroup.tv/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "جم پیکسل",
@@ -261,7 +331,9 @@
       "country": "ترکیه",
       "live_url": "https://gemgroup.tv/",
       "website": "https://gemgroup.tv/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "جم فود",
@@ -270,7 +342,9 @@
       "country": "ترکیه",
       "live_url": "https://gemgroup.tv/",
       "website": "https://gemgroup.tv/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "جم داکیومنتری",
@@ -279,7 +353,9 @@
       "country": "ترکیه",
       "live_url": "https://gemgroup.tv/",
       "website": "https://gemgroup.tv/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "جم لاتینو",
@@ -288,7 +364,9 @@
       "country": "ترکیه",
       "live_url": "https://gemgroup.tv/",
       "website": "https://gemgroup.tv/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "جم ریور",
@@ -297,7 +375,9 @@
       "country": "ترکیه",
       "live_url": "https://gemgroup.tv/",
       "website": "https://gemgroup.tv/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "جم اونیکس",
@@ -306,7 +386,9 @@
       "country": "ترکیه",
       "live_url": "https://gemgroup.tv/",
       "website": "https://gemgroup.tv/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "جم تی‌وی پلاس",
@@ -315,7 +397,9 @@
       "country": "ترکیه",
       "live_url": "https://gemgroup.tv/",
       "website": "https://gemgroup.tv/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "جم دراما پلاس",
@@ -324,7 +408,9 @@
       "country": "ترکیه",
       "live_url": "https://gemgroup.tv/",
       "website": "https://gemgroup.tv/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "جم سریز پلاس",
@@ -333,7 +419,9 @@
       "country": "ترکیه",
       "live_url": "https://gemgroup.tv/",
       "website": "https://gemgroup.tv/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "مدرن اکونومی",
@@ -342,7 +430,9 @@
       "country": "ترکیه",
       "live_url": "https://gemgroup.tv/",
       "website": "https://gemgroup.tv/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "جم میفا",
@@ -351,7 +441,9 @@
       "country": "ترکیه",
       "live_url": "https://gemgroup.tv/",
       "website": "https://gemgroup.tv/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "جم میفا پلاس",
@@ -360,7 +452,9 @@
       "country": "ترکیه",
       "live_url": "https://gemgroup.tv/",
       "website": "https://gemgroup.tv/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "جم ۲۴بی",
@@ -369,7 +463,9 @@
       "country": "ترکیه",
       "live_url": "https://gemgroup.tv/",
       "website": "https://gemgroup.tv/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "جم فیت",
@@ -378,7 +474,9 @@
       "country": "ترکیه",
       "live_url": "https://gemgroup.tv/",
       "website": "https://gemgroup.tv/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "جم اسپورت",
@@ -387,178 +485,227 @@
       "country": "ترکیه",
       "live_url": "https://gemgroup.tv/",
       "website": "https://gemgroup.tv/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "پرشیانا اسپورت",
       "name_en": "Persiana Sports",
       "category": "ورزشی",
       "country": "فرانسه",
-      "live_url": "https://www.persianagroup.tv/",
-      "website": "https://www.persianagroup.tv/",
-      "status": "active"
+      "live_url": "https://persianagroup.tv/",
+      "website": "https://persianagroup.tv/",
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "پرشیانا اسپورت ۲",
       "name_en": "Persiana Sports 2",
       "category": "ورزشی",
       "country": "فرانسه",
-      "live_url": "https://www.persianagroup.tv/",
-      "website": "https://www.persianagroup.tv/",
-      "status": "active"
+      "live_url": "https://persianagroup.tv/",
+      "website": "https://persianagroup.tv/",
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "پرشیانا اسپورت ۳",
       "name_en": "Persiana Sports 3",
       "category": "ورزشی",
       "country": "فرانسه",
-      "live_url": "https://www.persianagroup.tv/",
-      "website": "https://www.persianagroup.tv/",
-      "status": "active"
+      "live_url": "https://persianagroup.tv/",
+      "website": "https://persianagroup.tv/",
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "پرشیانا فایت",
       "name_en": "Persiana Fight",
       "category": "ورزشی",
       "country": "فرانسه",
-      "live_url": "https://www.persianagroup.tv/",
-      "website": "https://www.persianagroup.tv/",
-      "status": "active"
+      "live_url": "https://persianagroup.tv/",
+      "website": "https://persianagroup.tv/",
+      "status": "active",
+      "direct_stream": true,
+      "stream_url": "https://fighthls.persiana.live/hls/stream.m3u8",
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "پرشیانا داکس",
       "name_en": "Persiana Docs",
       "category": "مستند",
       "country": "فرانسه",
-      "live_url": "https://www.persianagroup.tv/",
-      "website": "https://www.persianagroup.tv/",
-      "status": "active"
+      "live_url": "https://persianagroup.tv/",
+      "website": "https://persianagroup.tv/",
+      "status": "active",
+      "direct_stream": true,
+      "stream_url": "https://scihls.persiana.live/hls/stream.m3u8",
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "پرشیانا چاینا",
       "name_en": "Persiana China",
       "category": "سرگرمی و سریال",
       "country": "فرانسه",
-      "live_url": "https://www.persianagroup.tv/",
-      "website": "https://www.persianagroup.tv/",
-      "status": "active"
+      "live_url": "https://persianagroup.tv/",
+      "website": "https://persianagroup.tv/",
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "پرشیانا کره",
       "name_en": "Persiana Korea",
       "category": "سرگرمی و سریال",
       "country": "فرانسه",
-      "live_url": "https://www.persianagroup.tv/",
-      "website": "https://www.persianagroup.tv/",
-      "status": "active"
+      "live_url": "https://persianagroup.tv/",
+      "website": "https://persianagroup.tv/",
+      "status": "active",
+      "direct_stream": true,
+      "stream_url": "https://korhls.persiana.live/hls/stream.m3u8",
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "پرشیانا ترکیش",
       "name_en": "Persiana Turkish",
       "category": "سرگرمی و سریال",
       "country": "فرانسه",
-      "live_url": "https://www.persianagroup.tv/",
-      "website": "https://www.persianagroup.tv/",
-      "status": "active"
+      "live_url": "https://persianagroup.tv/",
+      "website": "https://persianagroup.tv/",
+      "status": "active",
+      "direct_stream": true,
+      "stream_url": "https://turkhls.persiana.live/hls/stream.m3u8",
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "پرشیانا لاتینو",
       "name_en": "Persiana Latino",
       "category": "سرگرمی و سریال",
       "country": "فرانسه",
-      "live_url": "https://www.persianagroup.tv/",
-      "website": "https://www.persianagroup.tv/",
-      "status": "active"
+      "live_url": "https://persianagroup.tv/",
+      "website": "https://persianagroup.tv/",
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "پرشیانا ریلتی",
       "name_en": "Persiana Reality",
       "category": "سرگرمی و سریال",
       "country": "فرانسه",
-      "live_url": "https://www.persianagroup.tv/",
-      "website": "https://www.persianagroup.tv/",
-      "status": "active"
+      "live_url": "https://persianagroup.tv/",
+      "website": "https://persianagroup.tv/",
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "پرشیانا تین",
       "name_en": "Persiana Teen",
       "category": "سرگرمی و سریال",
       "country": "فرانسه",
-      "live_url": "https://www.persianagroup.tv/",
-      "website": "https://www.persianagroup.tv/",
-      "status": "active"
+      "live_url": "https://persianagroup.tv/",
+      "website": "https://persianagroup.tv/",
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "پرشیانا تراول",
       "name_en": "Persiana Travel",
       "category": "سرگرمی و سریال",
       "country": "فرانسه",
-      "live_url": "https://www.persianagroup.tv/",
-      "website": "https://www.persianagroup.tv/",
-      "status": "active"
+      "live_url": "https://persianagroup.tv/",
+      "website": "https://persianagroup.tv/",
+      "status": "active",
+      "direct_stream": true,
+      "stream_url": "https://ptravelhls.persiana.live/hls/stream.m3u8",
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "پرشیانا وویج",
       "name_en": "Persiana Voyage",
       "category": "سرگرمی و سریال",
       "country": "فرانسه",
-      "live_url": "https://www.persianagroup.tv/",
-      "website": "https://www.persianagroup.tv/",
-      "status": "active"
+      "live_url": "https://persianagroup.tv/",
+      "website": "https://persianagroup.tv/",
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "پرشیانا مدیکال",
       "name_en": "Persiana Medical",
       "category": "سلامت",
       "country": "فرانسه",
-      "live_url": "https://www.persianagroup.tv/",
-      "website": "https://www.persianagroup.tv/",
-      "status": "active"
+      "live_url": "https://persianagroup.tv/",
+      "website": "https://persianagroup.tv/",
+      "status": "active",
+      "direct_stream": true,
+      "stream_url": "https://phd2hls.persiana.live/hls/stream.m3u8",
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "پرشیانا پادکست",
       "name_en": "Persiana Podcast",
       "category": "سرگرمی و سریال",
       "country": "فرانسه",
-      "live_url": "https://www.persianagroup.tv/",
-      "website": "https://www.persianagroup.tv/",
-      "status": "active"
+      "live_url": "https://persianagroup.tv/",
+      "website": "https://persianagroup.tv/",
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "پرشیانا پلاس",
       "name_en": "Persiana Plus",
       "category": "سرگرمی و سریال",
       "country": "فرانسه",
-      "live_url": "https://www.persianagroup.tv/",
-      "website": "https://www.persianagroup.tv/",
-      "status": "active"
+      "live_url": "https://persianagroup.tv/",
+      "website": "https://persianagroup.tv/",
+      "status": "active",
+      "direct_stream": true,
+      "stream_url": "https://euhls.persiana.live/hls/stream.m3u8",
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "پرشیانا ایرانیان",
       "name_en": "Persiana Iranian",
       "category": "سرگرمی و سریال",
       "country": "فرانسه",
-      "live_url": "https://www.persianagroup.tv/",
-      "website": "https://www.persianagroup.tv/",
-      "status": "active"
+      "live_url": "https://persianagroup.tv/",
+      "website": "https://persianagroup.tv/",
+      "status": "active",
+      "direct_stream": true,
+      "stream_url": "https://irhls.persiana.live/hls/stream.m3u8",
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "پرشیانا رپ",
       "name_en": "Persiana Rap",
       "category": "موسیقی",
       "country": "فرانسه",
-      "live_url": "https://www.persianagroup.tv/",
-      "website": "https://www.persianagroup.tv/",
-      "status": "active"
+      "live_url": "https://persianagroup.tv/",
+      "website": "https://persianagroup.tv/",
+      "status": "active",
+      "direct_stream": true,
+      "stream_url": "https://raphls.persiana.live/hls/stream.m3u8",
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "پرشیانا ست‌میکس",
       "name_en": "Persiana SetMix",
       "category": "موسیقی",
       "country": "فرانسه",
-      "live_url": "https://www.persianagroup.tv/",
-      "website": "https://www.persianagroup.tv/",
-      "status": "active"
+      "live_url": "https://persianagroup.tv/",
+      "website": "https://persianagroup.tv/",
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "آی‌پی‌ان",
@@ -567,7 +714,9 @@
       "country": "آمریکا",
       "live_url": "https://www.ipntv2.com/",
       "website": "https://www.ipntv2.com/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "فور یو",
@@ -576,7 +725,10 @@
       "country": "آمریکا",
       "live_url": "https://4utv.tv/en/",
       "website": "https://4utv.tv/en/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": true,
+      "stream_url": "https://hls.4utv.live/hls/stream.m3u8",
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "نگین",
@@ -585,7 +737,9 @@
       "country": "کانادا",
       "live_url": "https://neginmedia.net/",
       "website": "https://neginmedia.net/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "پارس تی‌وی",
@@ -594,7 +748,10 @@
       "country": "آمریکا",
       "live_url": "https://www.parstv.tv/",
       "website": "https://www.parstv.tv/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": true,
+      "stream_url": "https://parshls.wns.live/hls/stream.m3u8",
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "امید ایران",
@@ -603,7 +760,10 @@
       "country": "آمریکا",
       "live_url": "https://www.oitn.com/",
       "website": "https://www.oitn.com/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": true,
+      "stream_url": "https://oitnhls.wns.live/hls/stream.m3u8",
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "رادیو جوان تی‌وی",
@@ -612,7 +772,10 @@
       "country": "آمریکا",
       "live_url": "https://www.radiojavan.com/tv",
       "website": "https://www.radiojavan.com/tv",
-      "status": "active"
+      "status": "active",
+      "direct_stream": true,
+      "stream_url": "https://rjtvhls.wns.live/hls/stream.m3u8",
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "افغانستان اینترنشنال",
@@ -621,7 +784,10 @@
       "country": "بریتانیا",
       "live_url": "https://www.afintl.com/",
       "website": "https://www.afintl.com/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": true,
+      "stream_url": "https://hls.afintl.com/hls/stream.m3u8",
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "آمو تی‌وی",
@@ -630,7 +796,9 @@
       "country": "آمریکا",
       "live_url": "https://amu.tv/",
       "website": "https://amu.tv/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "طلوع",
@@ -639,7 +807,9 @@
       "country": "افغانستان",
       "live_url": "https://www.tolo.tv/",
       "website": "https://www.tolo.tv/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "طلوع‌نیوز",
@@ -648,7 +818,9 @@
       "country": "افغانستان",
       "live_url": "https://tolonews.com/",
       "website": "https://tolonews.com/",
-      "status": "active"
+      "status": "active",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     },
     {
       "name_fa": "من‌وتو",
@@ -657,7 +829,9 @@
       "country": "بریتانیا",
       "live_url": "https://www.manototv.com/",
       "website": "https://www.manototv.com/",
-      "status": "closed"
+      "status": "closed",
+      "direct_stream": false,
+      "checked_at": "2026-12-23"
     }
   ]
 }

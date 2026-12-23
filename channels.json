@@ -1,0 +1,231 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-23",
+  "channels": [
+    {
+      "name_fa": "ایران اینترنشنال",
+      "name_en": "Iran International",
+      "category": "خبری",
+      "country": "بریتانیا",
+      "live_url": "https://www.iranintl.com/live",
+      "website": "https://www.iranintl.com/",
+      "status": "active"
+    },
+    {
+      "name_fa": "بی‌بی‌سی فارسی",
+      "name_en": "BBC News Persian",
+      "category": "خبری",
+      "country": "بریتانیا",
+      "live_url": "https://www.bbc.com/persian",
+      "website": "https://www.bbc.com/persian",
+      "status": "active"
+    },
+    {
+      "name_fa": "صدای آمریکا",
+      "name_en": "VOA Persian",
+      "category": "خبری",
+      "country": "آمریکا",
+      "live_url": "https://ir.voanews.com/live-stream",
+      "website": "https://ir.voanews.com/",
+      "status": "active"
+    },
+    {
+      "name_fa": "جم تی‌وی",
+      "name_en": "GEM TV",
+      "category": "سرگرمی و سریال",
+      "country": "ترکیه",
+      "live_url": "https://gemgroup.tv/",
+      "website": "https://gemgroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "جم دراما",
+      "name_en": "GEM Drama",
+      "category": "سرگرمی و سریال",
+      "country": "ترکیه",
+      "live_url": "https://gemgroup.tv/",
+      "website": "https://gemgroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "جم سریز",
+      "name_en": "GEM Series",
+      "category": "سرگرمی و سریال",
+      "country": "ترکیه",
+      "live_url": "https://gemgroup.tv/",
+      "website": "https://gemgroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "جم فیلم",
+      "name_en": "GEM Film",
+      "category": "سرگرمی و سریال",
+      "country": "ترکیه",
+      "live_url": "https://gemgroup.tv/",
+      "website": "https://gemgroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "جم روبیکس",
+      "name_en": "GEM Rubix",
+      "category": "سرگرمی و سریال",
+      "country": "ترکیه",
+      "live_url": "https://gemgroup.tv/",
+      "website": "https://gemgroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "جم کلاسیک",
+      "name_en": "GEM Classic",
+      "category": "سرگرمی و سریال",
+      "country": "ترکیه",
+      "live_url": "https://gemgroup.tv/",
+      "website": "https://gemgroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "جم کمدی",
+      "name_en": "GEM Comedy",
+      "category": "سرگرمی و سریال",
+      "country": "ترکیه",
+      "live_url": "https://gemgroup.tv/",
+      "website": "https://gemgroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "پرشیانا",
+      "name_en": "Persiana",
+      "category": "سرگرمی و سریال",
+      "country": "فرانسه",
+      "live_url": "https://www.persianagroup.tv/",
+      "website": "https://www.persianagroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "پرشیانا سینما",
+      "name_en": "Persiana Cinema",
+      "category": "سرگرمی و سریال",
+      "country": "فرانسه",
+      "live_url": "https://www.persianagroup.tv/",
+      "website": "https://www.persianagroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "پرشیانا سریز",
+      "name_en": "Persiana Series",
+      "category": "سرگرمی و سریال",
+      "country": "فرانسه",
+      "live_url": "https://www.persianagroup.tv/",
+      "website": "https://www.persianagroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "پرشیانا کمدی",
+      "name_en": "Persiana Comedy",
+      "category": "سرگرمی و سریال",
+      "country": "فرانسه",
+      "live_url": "https://www.persianagroup.tv/",
+      "website": "https://www.persianagroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "پرشیانا فمیلی",
+      "name_en": "Persiana Family",
+      "category": "سرگرمی و سریال",
+      "country": "فرانسه",
+      "live_url": "https://www.persianagroup.tv/",
+      "website": "https://www.persianagroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "تپش",
+      "name_en": "Tapesh TV",
+      "category": "سرگرمی و سریال",
+      "country": "آمریکا",
+      "live_url": "https://www.instagram.com/tapesh/",
+      "website": "https://www.instagram.com/tapesh/",
+      "status": "active"
+    },
+    {
+      "name_fa": "ام‌بی‌سی پرشیا",
+      "name_en": "MBC Persia",
+      "category": "سرگرمی و سریال",
+      "country": "امارات",
+      "live_url": "https://www.mbc.net/",
+      "website": "https://www.mbc.net/",
+      "status": "active"
+    },
+    {
+      "name_fa": "پی‌ام‌سی",
+      "name_en": "PMC",
+      "category": "موسیقی",
+      "country": "سوئیس",
+      "live_url": "https://www.pmc.tv/",
+      "website": "https://www.pmc.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "پی‌ام‌سی رویال",
+      "name_en": "PMC Royale",
+      "category": "موسیقی",
+      "country": "سوئیس",
+      "live_url": "https://www.pmc.tv/",
+      "website": "https://www.pmc.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "پرشیانا موزیک",
+      "name_en": "Persiana Music",
+      "category": "موسیقی",
+      "country": "فرانسه",
+      "live_url": "https://www.persianagroup.tv/",
+      "website": "https://www.persianagroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "پرشیانا سنتی",
+      "name_en": "Persiana Folk",
+      "category": "موسیقی",
+      "country": "فرانسه",
+      "live_url": "https://www.persianagroup.tv/",
+      "website": "https://www.persianagroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "جم جونیور",
+      "name_en": "GEM Junior",
+      "category": "کودک",
+      "country": "ترکیه",
+      "live_url": "https://gemgroup.tv/",
+      "website": "https://gemgroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "جم کیدز",
+      "name_en": "GEM Kids",
+      "category": "کودک",
+      "country": "ترکیه",
+      "live_url": "https://gemgroup.tv/",
+      "website": "https://gemgroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "پرشیانا جونیور",
+      "name_en": "Persiana Junior",
+      "category": "کودک",
+      "country": "فرانسه",
+      "live_url": "https://www.persianagroup.tv/",
+      "website": "https://www.persianagroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "من‌وتو",
+      "name_en": "Manoto",
+      "category": "سرگرمی و سریال",
+      "country": "بریتانیا",
+      "live_url": "https://www.manototv.com/",
+      "website": "https://www.manototv.com/",
+      "status": "closed"
+    }
+  ]
+}

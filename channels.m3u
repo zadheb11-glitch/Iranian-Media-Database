@@ -1,0 +1,61 @@
+#EXTM3U
+#EXTINF:-1 group-title="خبری",ایران اینترنشنال
+https://hlspackager.akamaized.net/live/DB/IRAN_INTERNATIONAL/HLS/IRAN_INTERNATIONAL.m3u8
+#EXTINF:-1 group-title="خبری",بی‌بی‌سی فارسی
+https://vs-hls-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_persian_tv/pc_hd_abr_v2.m3u8
+#EXTINF:-1 group-title="خبری",صدای آمریکا
+https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist.m3u8
+#EXTINF:-1 group-title="خبری",افغانستان اینترنشنال
+https://hls.afintl.com/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",تپش
+https://iptv.tapesh.tv/tapesh/playlist.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",ام‌بی‌سی پرشیا
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",پرشیانا سینما
+https://cinehls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",پرشیانا سریز
+https://onehls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",پرشیانا کمدی
+https://comedyhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",پرشیانا فمیلی
+https://familyhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",پرشیانا ریلتی
+https://twohls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",پرشیانا کره
+https://korhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",پرشیانا ترکیش
+https://turkhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",پرشیانا لاتینو
+https://latinohls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",پرشیانا تراول
+https://ptravelhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",پرشیانا پلاس
+https://euhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",پرشیانا ایرانیان
+https://irhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",فور یو
+https://hls.4utv.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",پارس تی‌وی
+https://parshls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",امید ایران
+https://oitnhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="موسیقی",پی‌ام‌سی
+https://pmchls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="موسیقی",پی‌ام‌سی رویال
+https://pmcrohls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="موسیقی",پرشیانا موزیک
+https://musichls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="موسیقی",پرشیانا سنتی
+https://sonhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="موسیقی",پرشیانا رپ
+https://raphls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="موسیقی",رادیو جوان تی‌وی
+https://rjtvhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="کودک",پرشیانا جونیور
+https://junhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="مستند",پرشیانا داکس
+https://scihls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سلامت",پرشیانا مدیکال
+https://phd2hls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="ورزشی",پرشیانا فایت
+https://fighthls.persiana.live/hls/stream.m3u8

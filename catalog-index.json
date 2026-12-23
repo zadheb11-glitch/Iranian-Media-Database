@@ -96,7 +96,8 @@
     ],
     "year": 1384,
     "synopsis": "دختری جوان در آخرین روز سال برای نظافت به خانه زوجی می‌رود و شاهد شک و درگیری آن‌ها بر سر خیانت احتمالی مرد می‌شود.",
-    "rating": 7.0
+    "rating": 7.0,
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/4shanbeh-soori-film.png"
   },
   {
     "slug": "a-dolls-house",
@@ -190,7 +191,8 @@
     ],
     "year": 1394,
     "synopsis": "سمیه، دختر خانواده‌ای فقیر و پرجمعیت، قرار است ازدواج کند و از خانه برود. رفتن او تعادل شکننده خانواده و برادران درگیر اعتیاد و بیکاری‌اش را به هم می‌ریزد.",
-    "rating": 8
+    "rating": 8,
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/abad-va-yek-rooz-film.png"
   },
   {
     "slug": "abadan-1160",
@@ -618,7 +620,8 @@
     "title_en": "Ahoo",
     "categories": [
       "Drama Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/ahoo-film.png"
   },
   {
     "slug": "ajance-ezdevaj",
@@ -990,7 +993,8 @@
       "Social Iranian Movie",
       "Family Iranian Movie",
       "Drama Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/anja-haman-saat-film.png"
   },
   {
     "slug": "anja-kasi-divaneh-nist",
@@ -2053,7 +2057,8 @@
       "Family Iranian Movie",
       "Social Iranian Movie",
       "Drama Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/aziz-film.png"
   },
   {
     "slug": "aziz-million-dollari",
@@ -2465,7 +2470,8 @@
     "title_en": "Bamboolak",
     "categories": [
       "Comedy Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/bamboolak-film.png"
   },
   {
     "slug": "banafshe-afrighai",
@@ -2688,7 +2694,8 @@
     "categories": [
       "Family Iranian Movie",
       "Drama Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/barfe-akhar-film.png"
   },
   {
     "slug": "bargah-sheytan",
@@ -2783,7 +2790,8 @@
       "Action Iranian Movie"
     ],
     "year": 1364,
-    "synopsis": "واله، فعال سیاسی پیش از انقلاب، پس از دستگیری و تحمل شکنجه در زندان نسبت به باورهایش دچار تردید می‌شود، اما هم‌فکرانش از او قربانی شدن می‌خواهند."
+    "synopsis": "واله، فعال سیاسی پیش از انقلاب، پس از دستگیری و تحمل شکنجه در زندان نسبت به باورهایش دچار تردید می‌شود، اما هم‌فکرانش از او قربانی شدن می‌خواهند.",
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/baykot-film.png"
   },
   {
     "slug": "bazandeh",
@@ -2793,7 +2801,8 @@
     "categories": [
       "Social Iranian Movie"
     ],
-    "synopsis": "علیرضا کمالی در نقش کارآگاه کیانی وارد پرونده پیچیده ای می شود که رازهای بزرگ یک خانواده را فاش می کند."
+    "synopsis": "علیرضا کمالی در نقش کارآگاه کیانی وارد پرونده پیچیده ای می شود که رازهای بزرگ یک خانواده را فاش می کند.",
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/bazandeh-film.png"
   },
   {
     "slug": "bazgasht",
@@ -2995,7 +3004,8 @@
       "Family Iranian Movie",
       "Social Iranian Movie",
       "Drama Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/be-rang-arghavan-film.png"
   },
   {
     "slug": "be-vaght-sham",
@@ -3302,7 +3312,8 @@
     "title_en": "Bi Sar Va Seda",
     "categories": [
       "Drama Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/bi-sar-va-seda-film.png"
   },
   {
     "slug": "bi-sarzamin",
@@ -3425,7 +3436,8 @@
     "title_en": "BihesieMozei",
     "categories": [
       "Drama Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/bihesiemozei-film.png"
   },
   {
     "slug": "bikhodo-bijahat",
@@ -4034,7 +4046,8 @@
     ],
     "year": 1396,
     "synopsis": "تولیدکننده پوشاکی که ورشکسته شده، برای جبران بدهی‌هایش به قمار و نقشه فرار از کشور روی می‌آورد. زندگی او و چند شخصیت دیگر با آتش‌سوزی و فروریختن ساختمان پلاسکو و سرنوشت آتش‌نشانان گره می‌خورد.",
-    "rating": 6.9
+    "rating": 6.9,
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/chaharrahe-estanbol-film.png"
   },
   {
     "slug": "chaharshanbe-aziz",
@@ -4064,7 +4077,8 @@
     ],
     "year": 1384,
     "synopsis": "دختری جوان در آخرین روز سال برای نظافت به خانه زوجی می‌رود و شاهد شک و درگیری آن‌ها بر سر خیانت احتمالی مرد می‌شود.",
-    "rating": 7.0
+    "rating": 7.0,
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/chaharshanbeh-soori-film.png"
   },
   {
     "slug": "chakmeh",
@@ -4574,7 +4588,8 @@
       "Comedy Iranian Movie"
     ],
     "year": 1382,
-    "synopsis": "امیر، پسر خانواده‌ای ثروتمند که می‌خواهد با نامزدش برای تحصیل به آمریکا برود، برای خروج از کشور به رضایت حسن، پسر پیرمردی که به کما رفته، نیاز پیدا می‌کند. میان آن دو دوستی شکل می‌گیرد و امیر به حسن کمک می‌کند به دختری دانشجو نزدیک شود."
+    "synopsis": "امیر، پسر خانواده‌ای ثروتمند که می‌خواهد با نامزدش برای تحصیل به آمریکا برود، برای خروج از کشور به رضایت حسن، پسر پیرمردی که به کما رفته، نیاز پیدا می‌کند. میان آن دو دوستی شکل می‌گیرد و امیر به حسن کمک می‌کند به دختری دانشجو نزدیک شود.",
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/coma-film.png"
   },
   {
     "slug": "constantine",
@@ -5213,7 +5228,8 @@
     "title_en": "Dayan",
     "categories": [
       "Action Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/dayan-film.png"
   },
   {
     "slug": "dayereh",
@@ -5497,7 +5513,8 @@
       "Drama Iranian Movie"
     ],
     "year": 1373,
-    "synopsis": "در سال‌های جنگ، امیر گل‌فروش عاشق ژانت مسیحی می‌شود و پس از پذیرش ازدواج از سوی او به جبهه می‌رود و اسیر می‌شود. ژانت هشت سال در انتظار بازگشت او باغ گل را اداره می‌کند."
+    "synopsis": "در سال‌های جنگ، امیر گل‌فروش عاشق ژانت مسیحی می‌شود و پس از پذیرش ازدواج از سوی او به جبهه می‌رود و اسیر می‌شود. ژانت هشت سال در انتظار بازگشت او باغ گل را اداره می‌کند.",
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/didar-film.png"
   },
   {
     "slug": "didebaan",
@@ -5712,7 +5729,8 @@
     "title_en": "Dokhtar Barghi",
     "categories": [
       "Comedy Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/dokhtar-barghi-film.png"
   },
   {
     "slug": "dokhtar-farari",
@@ -5788,7 +5806,8 @@
     "title_en": "Dom Sorkh Ha",
     "categories": [
       "Comedy Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/dom-sorkh-ha-film.png"
   },
   {
     "slug": "donya",
@@ -6309,7 +6328,8 @@
     "title_en": "Emshab Shabe Mahtabeh",
     "categories": [
       "Family Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/emshab-shabe-mahtabeh-film.png"
   },
   {
     "slug": "emtehane-nahayi",
@@ -6716,7 +6736,8 @@
     ],
     "year": 1386,
     "synopsis": "فتحی، راهبان پیر قطار، در واپسین روزهای عمرش به روستای زادگاهش بازمی‌گردد تا برای جبران گذشته از مردم استشهاد بگیرد و با آسودگی بمیرد.",
-    "rating": 5.4
+    "rating": 5.4,
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/esteshhadi-baraye-khoda-film.png"
   },
   {
     "slug": "eterafate-zehne-khatarnake-man",
@@ -7071,7 +7092,8 @@
     "categories": [
       "Social Iranian Movie",
       "Drama Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/fasle-mahie-sefid-film.png"
   },
   {
     "slug": "fateh",
@@ -7729,7 +7751,8 @@
     "title_en": "Ghadeghan",
     "categories": [
       "Social Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/ghadeghan-film.png"
   },
   {
     "slug": "ghaedeh-bazi",
@@ -8310,7 +8333,8 @@
     ],
     "year": 1395,
     "synopsis": "گیلدا، صاحب رستورانی به نام سپید، سیاه‌ترین شب زندگی‌اش را پشت سر می‌گذارد. او تنها تا پس‌فردا فرصت دارد تا برای نجات زندگی‌اش راهی پیدا کند.",
-    "rating": 5
+    "rating": 5,
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/gilda-film.png"
   },
   {
     "slug": "ginger-zarafeye-mehraban",
@@ -8370,7 +8394,8 @@
     ],
     "year": 1399,
     "synopsis": "چند کودک ساکن پرورشگاه با کمک عروسک‌ها وارد ماجراهایی فانتزی و موزیکال می‌شوند. آرزوها و خیال‌های آن‌ها در این سفر، قصه‌ای شاد و کودکانه را شکل می‌دهد.",
-    "rating": 2.9
+    "rating": 2.9,
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/golbekhodi-film.png"
   },
   {
     "slug": "goldan-va-derakht-balot",
@@ -8599,7 +8624,8 @@
     ],
     "year": 1396,
     "synopsis": "چند دوست قدیمی شبی در خانه‌ای موروثی و سال‌ها خالی گرد هم می‌آیند تا بازی دورهمی خود را به سرمایه‌گذاری ثروتمند عرضه کنند. بازی مافیاگونه آن‌ها با اتفاق‌هایی عجیب و ترسناک درهم می‌آمیزد و مرز بازی و واقعیت را از میان می‌برد.",
-    "rating": 5.4
+    "rating": 5.4,
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/gorg-bazi-film.png"
   },
   {
     "slug": "gorg-e-bizar",
@@ -8704,7 +8730,8 @@
     ],
     "year": 1397,
     "synopsis": "رضا حمال طلاست و طلا و جواهرات را از کارگاه به مغازه می‌رساند، اما روزی در مسیر از او دزدی می‌شود و باید غرامت بپردازد. کمک گرفتن از دوستش لویی و نوسان‌های بازار طلا، بدهی و گرفتاری او را هر روز سنگین‌تر می‌کند.",
-    "rating": 6.1
+    "rating": 6.1,
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/haamele-talaa-film.png"
   },
   {
     "slug": "habib-agha",
@@ -9051,7 +9078,8 @@
     "title_en": "Hame Dokhtarane Man",
     "categories": [
       "Comedy Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/hame-dokhtarane-man-film.png"
   },
   {
     "slug": "hami",
@@ -9106,7 +9134,8 @@
     ],
     "year": 1397,
     "synopsis": "رضا که برای رساندن طلا و جواهر میان کارگاه‌ها و مغازه‌ها کار می‌کند، پس از سرقت محموله‌اش زیر بار بدهی سنگینی می‌رود. کمک گرفتن از دوستش و آشفتگی بازار، اوضاع او را پیچیده‌تر می‌کند.",
-    "rating": 6.1
+    "rating": 6.1,
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/hammale-tala-film.png"
   },
   {
     "slug": "hamon",
@@ -9331,7 +9360,8 @@
     ],
     "year": 1399,
     "synopsis": "ورزشکاری ایرانی که برای پیشرفت به فکر مهاجرت و پناهندگی است، در ماجرایی گرفتار می‌شود که او را به چهره‌ای شناخته‌شده در فضای مجازی بدل می‌کند. این شهرت ناخواسته مسیر زندگی‌اش را به شکلی دیگر رقم می‌زند.",
-    "rating": 6.5
+    "rating": 6.5,
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/havaee-film.png"
   },
   {
     "slug": "havalie-otoban",
@@ -9379,7 +9409,8 @@
     ],
     "year": 1387,
     "synopsis": "ماهی، دختر روستایی، عاشق حیران، جوان مهاجر افغان، می‌شود و برای رسیدن به او خانواده‌اش را ترک می‌کند و به تهران می‌رود. پس از ازدواج، در روزهایی که منتظر تولد دخترشان است، حیران ناگهان ناپدید می‌شود.",
-    "rating": 5.1
+    "rating": 5.1,
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/heiran-film.png"
   },
   {
     "slug": "hejrat",
@@ -9523,7 +9554,8 @@
       "Romantic Iranian Movie"
     ],
     "year": 1398,
-    "synopsis": "شاهین به درخواست رئیسش مأمور می‌شود به سارا نزدیک شود تا همسر سابق او، روزبه، از پنهانگاهش بیرون بیاید. با عمیق شدن رابطه شاهین و سارا، او واقعاً دل به سارا می‌بندد."
+    "synopsis": "شاهین به درخواست رئیسش مأمور می‌شود به سارا نزدیک شود تا همسر سابق او، روزبه، از پنهانگاهش بیرون بیاید. با عمیق شدن رابطه شاهین و سارا، او واقعاً دل به سارا می‌بندد.",
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/hezar-sal-ba-to-film.png"
   },
   {
     "slug": "hezaran-zan-mesle-man",
@@ -9798,7 +9830,8 @@
     ],
     "year": 1389,
     "synopsis": "مادری با پسرش احسان و دختر معلولش یلدا زندگی می‌کند و هر سه چشم‌انتظار تغییری در زندگی‌شان هستند. ورود رضا، دوست احسان، به جمع آن‌ها رابطه‌ها و امیدهای خانواده را دگرگون می‌کند.",
-    "rating": 6.2
+    "rating": 6.2,
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/inja-bedoone-man-film.png"
   },
   {
     "slug": "inja-cheraghi-roshan-ast",
@@ -11041,7 +11074,8 @@
       "Action Iranian Movie"
     ],
     "year": 1367,
-    "synopsis": "احمدبیک محل غرق شدن کشتی آنجلیکا با محموله طلا و نقره را پیدا می‌کند و با پسر حاکم شیراز برای بیرون آوردن گنجینه همراه می‌شود. پسر حاکم و انگلیسی‌های جزیره هر یک قصد تصاحب تمام گنج را دارند."
+    "synopsis": "احمدبیک محل غرق شدن کشتی آنجلیکا با محموله طلا و نقره را پیدا می‌کند و با پسر حاکم شیراز برای بیرون آوردن گنجینه همراه می‌شود. پسر حاکم و انگلیسی‌های جزیره هر یک قصد تصاحب تمام گنج را دارند.",
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/kashteeye-angelica-film.png"
   },
   {
     "slug": "katiusha",
@@ -11129,7 +11163,8 @@
       "Historical Iranian Movie"
     ],
     "year": 1367,
-    "synopsis": "احمدبیک محل غرق شدن کشتی آنجلیکا با محموله طلا و نقره را پیدا می‌کند و با پسر حاکم شیراز برای بیرون آوردن گنجینه همراه می‌شود. پسر حاکم و انگلیسی‌های جزیره هر یک قصد تصاحب تمام گنج را دارند."
+    "synopsis": "احمدبیک محل غرق شدن کشتی آنجلیکا با محموله طلا و نقره را پیدا می‌کند و با پسر حاکم شیراز برای بیرون آوردن گنجینه همراه می‌شود. پسر حاکم و انگلیسی‌های جزیره هر یک قصد تصاحب تمام گنج را دارند.",
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/keshti-angelika-film.png"
   },
   {
     "slug": "ketabe-ghanoon",
@@ -11181,7 +11216,8 @@
     "title_en": "Khabarchin",
     "categories": [
       "Family Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/khabarchin-film.png"
   },
   {
     "slug": "khabe-leila",
@@ -11372,7 +11408,8 @@
     ],
     "year": 1396,
     "synopsis": "سه جوان خواننده که به دلیل نپذیرفتن اجرای موسیقی کوچه‌بازاری از کار اخراج شده‌اند، جان سرمایه‌داری را در تصادفی نجات می‌دهند. مرد از آن‌ها می‌خواهد وانمود کنند او مرده است تا کسی را که قصد جانش را داشته شناسایی کند.",
-    "rating": 4.2
+    "rating": 4.2,
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/khaltor-film.png"
   },
   {
     "slug": "khamiyaze-bozorg",
@@ -11969,7 +12006,8 @@
     ],
     "year": 1394,
     "synopsis": "کارگردانی تحت فشار تهیه کننده باید از دو بازیگر تجاری برای نقش های اصلی فیلمش استفاده کند.",
-    "rating": 7
+    "rating": 7,
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/khob-bad-jelf-film.png"
   },
   {
     "slug": "khob-bad-jelf-2",
@@ -12120,7 +12158,8 @@
       "Drama Iranian Movie"
     ],
     "year": 1399,
-    "synopsis": "بی‌بان، زن بیوه بلوچ که پس از مرگ همسرش سکوت اختیار کرده، با بازگشت همبازی دوران کودکی‌اش دوباره طعم عشق را می‌چشد؛ عشقی که سنت‌های محیط زندگی‌اش آن را ممنوع می‌دانند."
+    "synopsis": "بی‌بان، زن بیوه بلوچ که پس از مرگ همسرش سکوت اختیار کرده، با بازگشت همبازی دوران کودکی‌اش دوباره طعم عشق را می‌چشد؛ عشقی که سنت‌های محیط زندگی‌اش آن را ممنوع می‌دانند.",
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/khorshide-an-mah-film.png"
   },
   {
     "slug": "khorshidenimehshab",
@@ -12680,7 +12719,8 @@
       "Drama Iranian Movie"
     ],
     "year": 1399,
-    "synopsis": "برکت، نوجوانی عاشق سینما از سیستان و بلوچستان، برای یافتن مادرش و دنبال‌کردن رؤیای بازیگری راهی هند می‌شود."
+    "synopsis": "برکت، نوجوانی عاشق سینما از سیستان و بلوچستان، برای یافتن مادرش و دنبال‌کردن رؤیای بازیگری راهی هند می‌شود.",
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/lipar-film.png"
   },
   {
     "slug": "locatione-badi",
@@ -13107,7 +13147,8 @@
     "title_en": "Majnoon",
     "categories": [
       "Action Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/majnoon-film.png"
   },
   {
     "slug": "majnoon-e-leili",
@@ -13642,7 +13683,8 @@
     "categories": [
       "Action Iranian Movie"
     ],
-    "synopsis": "احمد خسروی، کارآگاه دایره قتل، در میان آشفتگی زندگی شخصی‌اش پرونده قتلی مرموز را بر عهده می‌گیرد. کشف حقیقت او را میان تردید، وظیفه و اعتماد به همکارانش قرار می‌دهد."
+    "synopsis": "احمد خسروی، کارآگاه دایره قتل، در میان آشفتگی زندگی شخصی‌اش پرونده قتلی مرموز را بر عهده می‌گیرد. کشف حقیقت او را میان تردید، وظیفه و اعتماد به همکارانش قرار می‌دهد.",
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/mardebazandeh-film.png"
   },
   {
     "slug": "mardenoghrei",
@@ -14378,7 +14420,8 @@
       "Comedy Iranian Movie"
     ],
     "year": 1387,
-    "synopsis": "در روستایی در گیلان، دیر به دنیا آمدن بچه‌ای اهالی را به این باور می‌رساند که کردارهای نادرست خودشان مانع تولد اوست و می‌کوشند اوضاع زندگی‌شان را سامان دهند."
+    "synopsis": "در روستایی در گیلان، دیر به دنیا آمدن بچه‌ای اهالی را به این باور می‌رساند که کردارهای نادرست خودشان مانع تولد اوست و می‌کوشند اوضاع زندگی‌شان را سامان دهند.",
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/mizak-film.png"
   },
   {
     "slug": "mo-sorkhe",
@@ -14651,7 +14694,8 @@
       "Comedy Iranian Movie"
     ],
     "year": 1393,
-    "synopsis": "بزرگ‌زاده، تاجر مسنی که همسرش را شب عید تنها به سفر می‌فرستد تا تعطیلات را آزادانه بگذراند، با ورود ناگهانی پسری جوان و دیدار با منشی‌اش غافلگیر می‌شود. از شب عید تا سیزده‌بدر، دردسرهای پی‌درپی برنامه‌های او را به هم می‌ریزد."
+    "synopsis": "بزرگ‌زاده، تاجر مسنی که همسرش را شب عید تنها به سفر می‌فرستد تا تعطیلات را آزادانه بگذراند، با ورود ناگهانی پسری جوان و دیدار با منشی‌اش غافلگیر می‌شود. از شب عید تا سیزده‌بدر، دردسرهای پی‌درپی برنامه‌های او را به هم می‌ریزد.",
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/monshie-makhsose-man-film.png"
   },
   {
     "slug": "moorchekhar",
@@ -14798,7 +14842,8 @@
     ],
     "year": 1396,
     "synopsis": "اسماعیل، کارمند ساواک، برنده بلیت بخت آزمایی می شود و بعد پشت سر هم بدشانسی می آورد.",
-    "rating": 6.6
+    "rating": 6.6,
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/mosadereh-film.png"
   },
   {
     "slug": "mosafer",
@@ -14977,7 +15022,8 @@
     ],
     "year": 1398,
     "synopsis": "خواننده کاباره ای به نام ابراهیم خوش لحن قبل از انقلاب صحنه را ترک می کند و در نهایت خواننده مراسم می شود.",
-    "rating": 5.7
+    "rating": 5.7,
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/motreb-film.png"
   },
   {
     "slug": "mou-talaiie-shahre-ma",
@@ -15071,7 +15117,8 @@
       "Drama Iranian Movie"
     ],
     "year": 1396,
-    "synopsis": "سعید پس از مرگ همسرش سال‌هاست با دختر دوازده‌ساله‌اش نبات زندگی آرامی دارد. ورود زنی تازه به زندگی آن‌ها تعادل شکننده این خانواده دونفره را به چالش می‌کشد."
+    "synopsis": "سعید پس از مرگ همسرش سال‌هاست با دختر دوازده‌ساله‌اش نبات زندگی آرامی دارد. ورود زنی تازه به زندگی آن‌ها تعادل شکننده این خانواده دونفره را به چالش می‌کشد.",
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/nabaat-film.png"
   },
   {
     "slug": "nabegheye-haft-mahe",
@@ -15352,7 +15399,8 @@
       "Drama Iranian Movie"
     ],
     "year": 1370,
-    "synopsis": "عادل و آفاق، که از راه دزدی زندگی می‌کنند، با آشنایی عادل با دختر فقیری به نام نرگس از هم فاصله می‌گیرند. ازدواج عادل و نرگس و یک سرقت بزرگ، سرنوشت هر سه را به فاجعه می‌کشاند."
+    "synopsis": "عادل و آفاق، که از راه دزدی زندگی می‌کنند، با آشنایی عادل با دختر فقیری به نام نرگس از هم فاصله می‌گیرند. ازدواج عادل و نرگس و یک سرقت بزرگ، سرنوشت هر سه را به فاجعه می‌کشاند.",
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/narges-film.png"
   },
   {
     "slug": "nargese-mast",
@@ -15650,7 +15698,8 @@
     "title_en": "Nilgoon",
     "categories": [
       "Drama Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/nilgoon-film.png"
   },
   {
     "slug": "niloofar",
@@ -16016,7 +16065,8 @@
     "title_en": "Otaghe Tarik",
     "categories": [
       "Drama Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/otaghe-tarik-film.png"
   },
   {
     "slug": "otobus",
@@ -17694,7 +17744,8 @@
     "title_en": "Roshan",
     "categories": [
       "Drama Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/roshan-film.png"
   },
   {
     "slug": "rostam-va-sohrab",
@@ -17824,7 +17875,8 @@
     "title_en": "Roze Sheshom",
     "categories": [
       "Action Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/roze-sheshom-film.png"
   },
   {
     "slug": "roze-zard",
@@ -17973,7 +18025,8 @@
     "title_en": "Sade Mabar",
     "categories": [
       "Drama Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/sade-mabar-film.png"
   },
   {
     "slug": "sadegh-korde",
@@ -18186,7 +18239,8 @@
     "title_en": "Sahnezani",
     "categories": [
       "Social Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/sahnezani-film.png"
   },
   {
     "slug": "sajdeh-bar-ab",
@@ -18255,7 +18309,8 @@
     "title_en": "Salam bar eshgh",
     "categories": [
       "Drama Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/salam-bar-eshgh-film.png"
   },
   {
     "slug": "salam-be-entezar",
@@ -18979,7 +19034,8 @@
     "title_en": "Setareh Bazi",
     "categories": [
       "Drama Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/setareh-bazi-film.png"
   },
   {
     "slug": "setareh-sahra",
@@ -19218,7 +19274,8 @@
     ],
     "year": 1398,
     "synopsis": "فائزه با عبدالحمید ازدواج می‌کند و همراه او به مرز شرقی کشور می‌رود، بی‌آنکه از پیوند خانواده همسرش با یک گروه مسلح خبر داشته باشد. عشق او به‌تدریج به کابوسی خشونت‌بار تبدیل می‌شود.",
-    "rating": 7.5
+    "rating": 7.5,
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/shabikemahkamelshod-film.png"
   },
   {
     "slug": "shadravan",
@@ -19674,7 +19731,8 @@
       "Comedy Iranian Movie",
       "Social Iranian Movie",
       "Drama Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/she-savar-film.png"
   },
   {
     "slug": "sheida",
@@ -19719,7 +19777,8 @@
     "title_en": "Shekastane Hamzamane 20 Ostokhan",
     "categories": [
       "Social Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/shekastane-hamzamane-20-ostokhan-film.png"
   },
   {
     "slug": "sheklak",
@@ -19749,7 +19808,8 @@
     ],
     "year": 1399,
     "synopsis": "پخش فیلمی خصوصی از پروانه، زندگی او و همسرش هاشم را به فاجعه می‌کشاند. حجت، برادر هاشم، برای پیدا کردن عامل پخش فیلم وارد دنیای خشن محله‌های جنوب تهران می‌شود.",
-    "rating": 7.3
+    "rating": 7.3,
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/shenaaye-parvaaneh-film.png"
   },
   {
     "slug": "shenasayi",
@@ -19988,7 +20048,8 @@
     "categories": [
       "Social Iranian Movie",
       "Drama Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/sholevar-film.png"
   },
   {
     "slug": "shook",
@@ -20062,7 +20123,8 @@
     "title_en": "Siah Sang",
     "categories": [
       "Drama Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/siah-sang-film.png"
   },
   {
     "slug": "sianoor",
@@ -20084,7 +20146,8 @@
     ],
     "year": 1399,
     "synopsis": "سیاوش قهرمان کشتی است و برای تامین هزینه پیوند کبد نامزدش مجبور می شود از میلیاردری به نام نصرت کمک بگیرد؛ نصرت فقط به شرط ازدواج سیاوش با دخترش پول را پرداخت می کند.",
-    "rating": 6.8
+    "rating": 6.8,
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/siavash-film.png"
   },
   {
     "slug": "siavash-dar-takht-jamshid",
@@ -20310,7 +20373,8 @@
       "Drama Iranian Movie"
     ],
     "year": 1398,
-    "synopsis": "در دهه چهل، رئیس زندانی در جنوب کشور باید پیش از تخلیه زندان، زندانی گمشده‌ای را پیدا کند. جست‌وجوی او با حضور مددکار زندان، به کشمکشی میان وظیفه و احساس بدل می‌شود."
+    "synopsis": "در دهه چهل، رئیس زندانی در جنوب کشور باید پیش از تخلیه زندان، زندانی گمشده‌ای را پیدا کند. جست‌وجوی او با حضور مددکار زندان، به کشمکشی میان وظیفه و احساس بدل می‌شود.",
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/sorkhpost-film.png"
   },
   {
     "slug": "sotone-14",
@@ -20782,7 +20846,8 @@
     "title_en": "Taghato",
     "categories": [
       "Drama Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/taghato-film.png"
   },
   {
     "slug": "taghi",
@@ -21095,7 +21160,8 @@
     "categories": [
       "Social Iranian Movie",
       "Drama Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/tarake-amigh-film.png"
   },
   {
     "slug": "tarane-haye-natamam",
@@ -21114,7 +21180,8 @@
     "title_en": "Tardid",
     "categories": [
       "Drama Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/tardid-film.png"
   },
   {
     "slug": "tarhaye-namaree",
@@ -21199,7 +21266,8 @@
     "title_en": "Tasvieh Hesab",
     "categories": [
       "Action Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/tasvieh-hesab-film.png"
   },
   {
     "slug": "tavalode-raha",
@@ -22062,7 +22130,8 @@
     "title_en": "Vakoneshe Panjom",
     "categories": [
       "Drama Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/vakoneshe-panjom-film.png"
   },
   {
     "slug": "valedeyne-amanati",
@@ -22629,7 +22698,8 @@
     "title_en": "Zahre Mar",
     "categories": [
       "Drama Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/zahre-mar-film.png"
   },
   {
     "slug": "zakhme-kari-1",
@@ -22761,7 +22831,8 @@
     "title_en": "Zanbore Kargar",
     "categories": [
       "Drama Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/zanbore-kargar-film.png"
   },
   {
     "slug": "zane-ziadi",
@@ -22779,7 +22850,8 @@
     "title_en": "Zanha Fereshte And",
     "categories": [
       "Romantic Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/zanha-fereshte-and-film.png"
   },
   {
     "slug": "zanjiri",
@@ -22901,7 +22973,8 @@
     "title_en": "ZendaniHa",
     "categories": [
       "Comedy Iranian Movie"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/zendaniha-film.png"
   },
   {
     "slug": "zendegi-be-sharte-chaghoo",
@@ -28933,7 +29006,8 @@
     "title_en": "Episode 1",
     "categories": [
       "Reality Show Iranian Series"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/gol-ya-poch-series.png"
   },
   {
     "slug": "gole-pamchal",
@@ -32158,7 +32232,8 @@
     "title_en": "Episode 1",
     "categories": [
       "Reality Show Iranian Series"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/man-too-man-series.png"
   },
   {
     "slug": "man-tora-mishenasam",
@@ -32306,7 +32381,8 @@
     "title_en": "Episode 1",
     "categories": [
       "Comedy Iranian Series"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/mardom-mamooli-series.png"
   },
   {
     "slug": "mareke",
@@ -32670,7 +32746,8 @@
     "title_en": "Episode 1",
     "categories": [
       "Drama Iranian Series"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/mikhaham-zendeh-bemanam-series.png"
   },
   {
     "slug": "minia-va-shahre-arosak-ha",
@@ -32856,7 +32933,8 @@
     "categories": [
       "Reality Show Iranian Series"
     ],
-    "synopsis": "برنامه ممیزی به صورت طنز روند ممیزی در کارهای هنری را به چالش می کشد."
+    "synopsis": "برنامه ممیزی به صورت طنز روند ممیزی در کارهای هنری را به چالش می کشد.",
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/momayezi-series.png"
   },
   {
     "slug": "moo-be-moo",
@@ -33185,7 +33263,8 @@
     "categories": [
       "Drama Iranian Series",
       "Family Iranian Series"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/narges-series.png"
   },
   {
     "slug": "nargil",
@@ -33194,7 +33273,8 @@
     "title_en": "Episode 1",
     "categories": [
       "Comedy Iranian Series"
-    ]
+    ],
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/logos/nargil-series.png"
   },
   {
     "slug": "naria",

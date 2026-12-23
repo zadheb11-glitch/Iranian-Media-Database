@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "updated_at": "2026-12-23",
   "channels": [
     {
@@ -216,6 +216,438 @@
       "country": "فرانسه",
       "live_url": "https://www.persianagroup.tv/",
       "website": "https://www.persianagroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "جم بالیوود",
+      "name_en": "GEM Bollywood",
+      "category": "سرگرمی و سریال",
+      "country": "ترکیه",
+      "live_url": "https://gemgroup.tv/",
+      "website": "https://gemgroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "جم اینترتینمنت",
+      "name_en": "GEM Entertainment",
+      "category": "سرگرمی و سریال",
+      "country": "ترکیه",
+      "live_url": "https://gemgroup.tv/",
+      "website": "https://gemgroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "جم لایف",
+      "name_en": "GEM Life",
+      "category": "سرگرمی و سریال",
+      "country": "ترکیه",
+      "live_url": "https://gemgroup.tv/",
+      "website": "https://gemgroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "جم نیچر",
+      "name_en": "GEM Nature",
+      "category": "مستند",
+      "country": "ترکیه",
+      "live_url": "https://gemgroup.tv/",
+      "website": "https://gemgroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "جم پیکسل",
+      "name_en": "GEM Pixel",
+      "category": "سرگرمی و سریال",
+      "country": "ترکیه",
+      "live_url": "https://gemgroup.tv/",
+      "website": "https://gemgroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "جم فود",
+      "name_en": "GEM Food",
+      "category": "آشپزی",
+      "country": "ترکیه",
+      "live_url": "https://gemgroup.tv/",
+      "website": "https://gemgroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "جم داکیومنتری",
+      "name_en": "GEM Documentary",
+      "category": "مستند",
+      "country": "ترکیه",
+      "live_url": "https://gemgroup.tv/",
+      "website": "https://gemgroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "جم لاتینو",
+      "name_en": "GEM Latino",
+      "category": "سرگرمی و سریال",
+      "country": "ترکیه",
+      "live_url": "https://gemgroup.tv/",
+      "website": "https://gemgroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "جم ریور",
+      "name_en": "GEM River",
+      "category": "سرگرمی و سریال",
+      "country": "ترکیه",
+      "live_url": "https://gemgroup.tv/",
+      "website": "https://gemgroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "جم اونیکس",
+      "name_en": "GEM Onyx",
+      "category": "سرگرمی و سریال",
+      "country": "ترکیه",
+      "live_url": "https://gemgroup.tv/",
+      "website": "https://gemgroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "جم تی‌وی پلاس",
+      "name_en": "GEM TV Plus",
+      "category": "سرگرمی و سریال",
+      "country": "ترکیه",
+      "live_url": "https://gemgroup.tv/",
+      "website": "https://gemgroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "جم دراما پلاس",
+      "name_en": "GEM Drama Plus",
+      "category": "سرگرمی و سریال",
+      "country": "ترکیه",
+      "live_url": "https://gemgroup.tv/",
+      "website": "https://gemgroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "جم سریز پلاس",
+      "name_en": "GEM Series Plus",
+      "category": "سرگرمی و سریال",
+      "country": "ترکیه",
+      "live_url": "https://gemgroup.tv/",
+      "website": "https://gemgroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "مدرن اکونومی",
+      "name_en": "Modern Economy",
+      "category": "اقتصاد",
+      "country": "ترکیه",
+      "live_url": "https://gemgroup.tv/",
+      "website": "https://gemgroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "جم میفا",
+      "name_en": "GEM Mifa",
+      "category": "موسیقی",
+      "country": "ترکیه",
+      "live_url": "https://gemgroup.tv/",
+      "website": "https://gemgroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "جم میفا پلاس",
+      "name_en": "GEM Mifa Plus",
+      "category": "موسیقی",
+      "country": "ترکیه",
+      "live_url": "https://gemgroup.tv/",
+      "website": "https://gemgroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "جم ۲۴بی",
+      "name_en": "GEM 24B",
+      "category": "موسیقی",
+      "country": "ترکیه",
+      "live_url": "https://gemgroup.tv/",
+      "website": "https://gemgroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "جم فیت",
+      "name_en": "GEM Fit",
+      "category": "ورزشی",
+      "country": "ترکیه",
+      "live_url": "https://gemgroup.tv/",
+      "website": "https://gemgroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "جم اسپورت",
+      "name_en": "GEM Sport",
+      "category": "ورزشی",
+      "country": "ترکیه",
+      "live_url": "https://gemgroup.tv/",
+      "website": "https://gemgroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "پرشیانا اسپورت",
+      "name_en": "Persiana Sports",
+      "category": "ورزشی",
+      "country": "فرانسه",
+      "live_url": "https://www.persianagroup.tv/",
+      "website": "https://www.persianagroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "پرشیانا اسپورت ۲",
+      "name_en": "Persiana Sports 2",
+      "category": "ورزشی",
+      "country": "فرانسه",
+      "live_url": "https://www.persianagroup.tv/",
+      "website": "https://www.persianagroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "پرشیانا اسپورت ۳",
+      "name_en": "Persiana Sports 3",
+      "category": "ورزشی",
+      "country": "فرانسه",
+      "live_url": "https://www.persianagroup.tv/",
+      "website": "https://www.persianagroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "پرشیانا فایت",
+      "name_en": "Persiana Fight",
+      "category": "ورزشی",
+      "country": "فرانسه",
+      "live_url": "https://www.persianagroup.tv/",
+      "website": "https://www.persianagroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "پرشیانا داکس",
+      "name_en": "Persiana Docs",
+      "category": "مستند",
+      "country": "فرانسه",
+      "live_url": "https://www.persianagroup.tv/",
+      "website": "https://www.persianagroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "پرشیانا چاینا",
+      "name_en": "Persiana China",
+      "category": "سرگرمی و سریال",
+      "country": "فرانسه",
+      "live_url": "https://www.persianagroup.tv/",
+      "website": "https://www.persianagroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "پرشیانا کره",
+      "name_en": "Persiana Korea",
+      "category": "سرگرمی و سریال",
+      "country": "فرانسه",
+      "live_url": "https://www.persianagroup.tv/",
+      "website": "https://www.persianagroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "پرشیانا ترکیش",
+      "name_en": "Persiana Turkish",
+      "category": "سرگرمی و سریال",
+      "country": "فرانسه",
+      "live_url": "https://www.persianagroup.tv/",
+      "website": "https://www.persianagroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "پرشیانا لاتینو",
+      "name_en": "Persiana Latino",
+      "category": "سرگرمی و سریال",
+      "country": "فرانسه",
+      "live_url": "https://www.persianagroup.tv/",
+      "website": "https://www.persianagroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "پرشیانا ریلتی",
+      "name_en": "Persiana Reality",
+      "category": "سرگرمی و سریال",
+      "country": "فرانسه",
+      "live_url": "https://www.persianagroup.tv/",
+      "website": "https://www.persianagroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "پرشیانا تین",
+      "name_en": "Persiana Teen",
+      "category": "سرگرمی و سریال",
+      "country": "فرانسه",
+      "live_url": "https://www.persianagroup.tv/",
+      "website": "https://www.persianagroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "پرشیانا تراول",
+      "name_en": "Persiana Travel",
+      "category": "سرگرمی و سریال",
+      "country": "فرانسه",
+      "live_url": "https://www.persianagroup.tv/",
+      "website": "https://www.persianagroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "پرشیانا وویج",
+      "name_en": "Persiana Voyage",
+      "category": "سرگرمی و سریال",
+      "country": "فرانسه",
+      "live_url": "https://www.persianagroup.tv/",
+      "website": "https://www.persianagroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "پرشیانا مدیکال",
+      "name_en": "Persiana Medical",
+      "category": "سلامت",
+      "country": "فرانسه",
+      "live_url": "https://www.persianagroup.tv/",
+      "website": "https://www.persianagroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "پرشیانا پادکست",
+      "name_en": "Persiana Podcast",
+      "category": "سرگرمی و سریال",
+      "country": "فرانسه",
+      "live_url": "https://www.persianagroup.tv/",
+      "website": "https://www.persianagroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "پرشیانا پلاس",
+      "name_en": "Persiana Plus",
+      "category": "سرگرمی و سریال",
+      "country": "فرانسه",
+      "live_url": "https://www.persianagroup.tv/",
+      "website": "https://www.persianagroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "پرشیانا ایرانیان",
+      "name_en": "Persiana Iranian",
+      "category": "سرگرمی و سریال",
+      "country": "فرانسه",
+      "live_url": "https://www.persianagroup.tv/",
+      "website": "https://www.persianagroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "پرشیانا رپ",
+      "name_en": "Persiana Rap",
+      "category": "موسیقی",
+      "country": "فرانسه",
+      "live_url": "https://www.persianagroup.tv/",
+      "website": "https://www.persianagroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "پرشیانا ست‌میکس",
+      "name_en": "Persiana SetMix",
+      "category": "موسیقی",
+      "country": "فرانسه",
+      "live_url": "https://www.persianagroup.tv/",
+      "website": "https://www.persianagroup.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "آی‌پی‌ان",
+      "name_en": "IPN TV",
+      "category": "سرگرمی و سریال",
+      "country": "آمریکا",
+      "live_url": "https://www.ipntv2.com/",
+      "website": "https://www.ipntv2.com/",
+      "status": "active"
+    },
+    {
+      "name_fa": "فور یو",
+      "name_en": "4U TV",
+      "category": "سرگرمی و سریال",
+      "country": "آمریکا",
+      "live_url": "https://4utv.tv/en/",
+      "website": "https://4utv.tv/en/",
+      "status": "active"
+    },
+    {
+      "name_fa": "نگین",
+      "name_en": "Negin TV",
+      "category": "سرگرمی و سریال",
+      "country": "کانادا",
+      "live_url": "https://neginmedia.net/",
+      "website": "https://neginmedia.net/",
+      "status": "active"
+    },
+    {
+      "name_fa": "پارس تی‌وی",
+      "name_en": "Pars TV",
+      "category": "سرگرمی و سریال",
+      "country": "آمریکا",
+      "live_url": "https://www.parstv.tv/",
+      "website": "https://www.parstv.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "امید ایران",
+      "name_en": "Omid-e-Iran TV",
+      "category": "سرگرمی و سریال",
+      "country": "آمریکا",
+      "live_url": "https://www.oitn.com/",
+      "website": "https://www.oitn.com/",
+      "status": "active"
+    },
+    {
+      "name_fa": "رادیو جوان تی‌وی",
+      "name_en": "Radio Javan TV",
+      "category": "موسیقی",
+      "country": "آمریکا",
+      "live_url": "https://www.radiojavan.com/tv",
+      "website": "https://www.radiojavan.com/tv",
+      "status": "active"
+    },
+    {
+      "name_fa": "افغانستان اینترنشنال",
+      "name_en": "Afghanistan International",
+      "category": "خبری",
+      "country": "بریتانیا",
+      "live_url": "https://www.afintl.com/",
+      "website": "https://www.afintl.com/",
+      "status": "active"
+    },
+    {
+      "name_fa": "آمو تی‌وی",
+      "name_en": "Amu TV",
+      "category": "خبری",
+      "country": "آمریکا",
+      "live_url": "https://amu.tv/",
+      "website": "https://amu.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "طلوع",
+      "name_en": "TOLO TV",
+      "category": "سرگرمی و سریال",
+      "country": "افغانستان",
+      "live_url": "https://www.tolo.tv/",
+      "website": "https://www.tolo.tv/",
+      "status": "active"
+    },
+    {
+      "name_fa": "طلوع‌نیوز",
+      "name_en": "TOLOnews",
+      "category": "خبری",
+      "country": "افغانستان",
+      "live_url": "https://tolonews.com/",
+      "website": "https://tolonews.com/",
       "status": "active"
     },
     {

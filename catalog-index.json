@@ -4145,7 +4145,8 @@
     ],
     "year": 1398,
     "synopsis": "پسر شایسته برای فروش اموال پدرش به ایران بازمی‌گردد و وکیل خانواده وصیت‌نامه را در حضور فرزندان می‌خواند. وراث هنگام اقدام برای فروش دارایی‌ها با شروطی از سوی پدر روبه‌رو می‌شوند که کار را پیچیده می‌کند.",
-    "rating": 6.0
+    "rating": 6.0,
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/chand-migiri-geryeh-koni-2-film.png"
   },
   {
     "slug": "chand-rooz-bad",
@@ -24066,7 +24067,8 @@
       "Social Turkish Series"
     ],
     "year": 1403,
-    "rating": 5.8
+    "rating": 5.8,
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/asaf-series.png"
   },
   {
     "slug": "asbabe-zahmat",
@@ -28806,7 +28808,8 @@
       "Family Turkish Series"
     ],
     "year": 1404,
-    "rating": 8
+    "rating": 8,
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/gheyame-orhan-series.png"
   },
   {
     "slug": "gheyame-osman",
@@ -29868,7 +29871,8 @@
       "Social Turkish Series"
     ],
     "year": 1404,
-    "synopsis": "در تهران و استانبول امروز، گم‌شدن زنان جوان قصه را به جهان اسطوره‌ای شهرزاد و شهریار گره می‌زند. روایت میان واقعیت معاصر و افسانه رفت‌وبرگشت دارد و راز این ناپدیدشدن‌ها را لایه‌لایه باز می‌کند."
+    "synopsis": "در تهران و استانبول امروز، گم‌شدن زنان جوان قصه را به جهان اسطوره‌ای شهرزاد و شهریار گره می‌زند. روایت میان واقعیت معاصر و افسانه رفت‌وبرگشت دارد و راز این ناپدیدشدن‌ها را لایه‌لایه باز می‌کند.",
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/hezar-yek-shab-series.png"
   },
   {
     "slug": "hezaran-chashm",
@@ -35169,7 +35173,8 @@
       "Social Turkish Series"
     ],
     "year": 1404,
-    "rating": 5
+    "rating": 5,
+    "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/rozi-rozegari-dar-istanbul-series.png"
   },
   {
     "slug": "rozi-rozegari-merikh",

@@ -1,0 +1,164 @@
+[
+ {
+  "slug": "sorkh-va-siah",
+  "type": "series",
+  "title_fa": "سرخ و سیاه",
+  "file": "sorkh-va-siah-series.png",
+  "width": 300,
+  "height": 300,
+  "bytes": 41720
+ },
+ {
+  "slug": "dore-amir",
+  "type": "series",
+  "title_fa": "دور امیر",
+  "file": "dore-amir-series.png",
+  "width": 300,
+  "height": 144,
+  "bytes": 59720
+ },
+ {
+  "slug": "fun-abutaleb",
+  "type": "series",
+  "title_fa": "فان ابوطالب",
+  "file": "fun-abutaleb-series.png",
+  "width": 292,
+  "height": 266,
+  "bytes": 17333
+ },
+ {
+  "slug": "badnam",
+  "type": "series",
+  "title_fa": "بدنام",
+  "file": "badnam-series.png",
+  "width": 600,
+  "height": 600,
+  "bytes": 209896
+ },
+ {
+  "slug": "fosil",
+  "type": "film",
+  "title_fa": "فسیل",
+  "file": "fosil-film.png",
+  "width": 300,
+  "height": 260,
+  "bytes": 69685
+ },
+ {
+  "slug": "jahan-ba-man-beraghs",
+  "type": "film",
+  "title_fa": "جهان با من برقص",
+  "file": "jahan-ba-man-beraghs-film.png",
+  "width": 299,
+  "height": 169,
+  "bytes": 13095
+ },
+ {
+  "slug": "afsaneye-sepehr",
+  "type": "film",
+  "title_fa": "افسانه سپهر",
+  "file": "afsaneye-sepehr-film.png",
+  "width": 300,
+  "height": 194,
+  "bytes": 77514
+ },
+ {
+  "slug": "ghomar-baz",
+  "type": "film",
+  "title_fa": "قمارباز",
+  "file": "ghomar-baz-film.png",
+  "width": 300,
+  "height": 194,
+  "bytes": 12871
+ },
+ {
+  "slug": "taxidermy",
+  "type": "film",
+  "title_fa": "تاکسیدرمی",
+  "file": "taxidermy-film.png",
+  "width": 300,
+  "height": 172,
+  "bytes": 65735
+ },
+ {
+  "slug": "saghf",
+  "type": "film",
+  "title_fa": "سقف",
+  "file": "saghf-film.png",
+  "width": 300,
+  "height": 166,
+  "bytes": 55339
+ },
+ {
+  "slug": "tasian",
+  "type": "series",
+  "title_fa": "تاسیان",
+  "file": "tasian-series.png",
+  "width": 300,
+  "height": 269,
+  "bytes": 28866
+ },
+ {
+  "slug": "cankel",
+  "type": "series",
+  "title_fa": "کنکل",
+  "file": "cankel-series.png",
+  "width": 300,
+  "height": 147,
+  "bytes": 11908
+ },
+ {
+  "slug": "yaghi",
+  "type": "series",
+  "title_fa": "یاغی",
+  "file": "yaghi-series.png",
+  "width": 273,
+  "height": 400,
+  "bytes": 62476
+ },
+ {
+  "slug": "kalagh",
+  "type": "series",
+  "title_fa": "کلاغ",
+  "file": "kalagh-series.png",
+  "width": 1455,
+  "height": 1503,
+  "bytes": 883853
+ },
+ {
+  "slug": "mahkoom",
+  "type": "series",
+  "title_fa": "محکوم",
+  "file": "mahkoom-series.png",
+  "width": 300,
+  "height": 190,
+  "bytes": 64089
+ },
+ {
+  "slug": "shoghal",
+  "type": "series",
+  "title_fa": "شغال",
+  "file": "shoghal-series.png",
+  "width": 300,
+  "height": 184,
+  "bytes": 15789
+ },
+ {
+  "slug": "hezar-va-yek-shab",
+  "type": "series",
+  "title_fa": "هزار و یک شب",
+  "file": "hezar-va-yek-shab-series.png",
+  "width": 300,
+  "height": 132,
+  "bytes": 67546
+ },
+ {
+  "slug": "actor",
+  "type": "series",
+  "title_fa": "آکتور",
+  "file": "actor-series.png",
+  "width": 300,
+  "height": 121,
+  "bytes": 18114
+ }
+]

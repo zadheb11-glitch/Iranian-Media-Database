@@ -69,3 +69,125 @@ https://rjtvhls.wns.live/hls/stream.m3u8
 https://hls.afintl.com/hls/stream.m3u8
 #EXTINF:-1 group-title="خبری",آمو تی‌وی
 https://jmc-live.ercdn.net/amutv/amutv.m3u8
+#EXTINF:-1 group-title="مستند",پیام جوان
+https://uni01rtmp.tulix.tv/kensecure/pjtv.stream/playlist.m3u8
+#EXTINF:-1 group-title="مستند",تی‌ام
+https://hls.tmtv.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",آرکو
+https://arkhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",ایران ایندیپندنت
+https://mediamtx.elitelatrade.com/live/stream/main_stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",آی‌تی‌ان
+https://itnhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",ام‌تی‌سی
+https://mtchls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",نت
+https://nethls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",نوین
+https://stream.novin.live/hls/playlist.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",اکسیر
+https://hls.oxir.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",پرچونه
+http://porchooneh.com/hls/live1/stream1.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",راوی
+https://hls.ravitv.com/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",تپش ایران
+https://iptv.tapesh.tv/tapeshiran/playlist.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",تین
+https://tulixcdn.akamaized.net/tintv6/tintv/tintv/playlist.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",یورتایم
+https://live.yourtime.tv/hls/stream.m3u8
+#EXTINF:-1 group-title="کودک",اف‌ایکس ۲
+https://toonixhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",۲۴۷ باکس
+https://hls.247box.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",فور یو خانواده
+https://familyhls.4utv.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",افرا فیلم
+https://afrafhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",آراکس
+https://araxhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",آوا فامیلی
+https://familyhls.avatv.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",آوا سریال
+https://avaserieshls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",کافه فیلم
+https://cafefhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",کلاسیک
+https://clshls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",گلد استار
+https://moviethls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",گرند سینما
+https://gcinemahls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",ماه
+https://hls.maahtv.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",متا فیلم
+https://metafilmhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",پرشیانا ترکیه
+https://turkhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",اس‌ال ۱
+https://slonehls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",اس‌ال ۲
+https://sltwohls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="موسیقی",فور کورد
+https://4kuhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="موسیقی",ای‌اف‌ان
+https://bozztv.com/1gbw5/tintv2/tintv2/playlist.m3u8
+#EXTINF:-1 group-title="موسیقی",آونگ
+https://hls.avang.live/hls/stream.m3u8
+#EXTINF:-1 group-title="موسیقی",های ویژن
+https://streamer1.connectto.com/HIGHVISION_WEB_1205/playlist.m3u8
+#EXTINF:-1 group-title="موسیقی",نواهنگ
+https://hls.navahang.live/hls/stream.m3u8
+#EXTINF:-1 group-title="موسیقی",پرشیانا نوستالژی
+https://noshls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="موسیقی",رادیو جوان
+https://rjtvhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="موسیقی",سان موزیک
+https://hls.sunmusic.live/hls/stream.m3u8
+#EXTINF:-1 group-title="موسیقی",تی۲
+https://t2hls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="خبری",آزادی
+https://wmtvhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="خبری",چشم عقاب
+https://choghls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="خبری",دژ
+https://rdejhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="خبری",دیدگاه
+https://media.streambrothers.com:1936/8276/8276/playlist.m3u8
+#EXTINF:-1 group-title="خبری",گردآفرید
+https://gatvhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="خبری",انقلاب ملی ایران
+https://hls.irannrtv.live/hls/stream.m3u8
+#EXTINF:-1 group-title="خبری",ایران تی‌وی اسرائیل
+https://streaminglive.co.il:3730/live/raniamranilive.m3u8
+#EXTINF:-1 group-title="خبری",ایران فردا
+https://iranefardalive.com/stream/live.m3u8
+#EXTINF:-1 group-title="خبری",ایران‌وایر
+https://irwhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="خبری",اسرائیل پارس
+https://live.pars-israel.com/tmp_hls/iptv/index.m3u8
+#EXTINF:-1 group-title="خبری",کانال جدید
+https://kjhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="خبری",ملی‌گرا
+https://mellihls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="خبری",میهن
+https://iptv.mihantv.com/mihantv/playlist.m3u8
+#EXTINF:-1 group-title="خبری",نهاد آزادی
+https://livestream.5centscdn.com/nahadeazadi/14a66ff6dca989d3a2eb0dc8cdb50892.sdp/chunks.m3u8
+#EXTINF:-1 group-title="خبری",کنگره ملی ایرانیان
+https://tv.iraniancongress.com/stream/tv.m3u8
+#EXTINF:-1 group-title="خبری",پروژه لئون
+https://pleonhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="خبری",پالس مدیا
+https://pulsehls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="خبری",رادیو فردا
+https://rferl-ingest.akamaized.net/hls/live/2121768/tvmc01/playlist.m3u8
+#EXTINF:-1 group-title="خبری",ستاره
+https://setarehhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="خبری",تلویزیون دمکراسی شورایی
+https://hlspackager.akamaized.net/live/DB/ALTERNATIVE_SHORAI_TV/HLS/ALTERNATIVE_SHORAI_TV.m3u8
+#EXTINF:-1 group-title="خبری",سیمای آزادی
+https://simaytv.akamaized.net/hls/live/a162cb6c-3be1-4e57-87dc-a75a50b3b8d9/simayhls/index.m3u8
+#EXTINF:-1 group-title="خبری",زد
+https://zedhls.wns.live/hls/stream.m3u8

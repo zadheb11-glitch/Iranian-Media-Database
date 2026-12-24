@@ -13,13 +13,13 @@ _Last updated: 2026-12-23 · آخرین به‌روزرسانی: ۲ دی ۱۴۰�
 - **Catalog archive (`catalog-archive.json`): 4,102 titles** — 2,480 films and 1,622 series.
 - **Iranian films in the catalog: 1,944 titles**, of which **988 have a Persian synopsis** so far (synopses are being added in batches). **Persian synopses in the whole catalog: 1,120 titles**; no English synopses remain.
 - **Ratings (`rating`, out of 10): 335 titles** so far in the catalog and light index — **196 Iranian films**, **11 Iranian series** and **132 Turkish series** (a few titles carry two categories; ratings are added in batches, newest titles first).
-- **Title logos (`logo_url`): 181 titles** so far in the catalog and light index — 174 downloaded logo files in `logos/` (see `logos-index.json`) plus 7 linked logos (logos are being added in batches, newest titles first).
+- **Title logos (`logo_url`): 193 titles** so far in the catalog and light index — 186 downloaded logo files in `logos/` (see `logos-index.json`) plus 7 linked logos (logos are being added in batches, newest titles first).
 - **Curated archive (`iranian-media-archive.json`): 149 titles** — 100 films and 49 series, with directors, cast and descriptions.
 
 - **آرشیو کاتالوگ (`catalog-archive.json`): ۴٬۱۰۲ عنوان** — ۲٬۴۸۰ فیلم و ۱٬۶۲۲ سریال.
 - **فیلم‌های ایرانی کاتالوگ: ۱٬۹۴۴ عنوان** که تا امروز **۹۸۸ عنوان خلاصهٔ فارسی** دارند (خلاصه‌ها دسته‌دسته در حال تکمیل‌اند). **خلاصهٔ فارسی در کل کاتالوگ: ۱٬۱۲۰ عنوان**؛ خلاصهٔ انگلیسی باقی نمانده است.
 - **امتیاز (`rating`، از ۱۰): تا امروز ۳۳۵ عنوان** در کاتالوگ و فهرست سبک امتیاز دارند — **۱۹۶ فیلم ایرانی**، **۱۱ سریال ایرانی** و **۱۳۲ سریال ترکی** (چند عنوان دو دسته دارند؛ امتیازها دسته‌دسته و با اولویت عنوان‌های جدیدتر تکمیل می‌شوند).
-- **لوگوی عنوان (`logo_url`): تا امروز ۱۸۱ عنوان** در کاتالوگ و فهرست سبک لوگو دارند — ۱۷۴ فایل لوگوی دانلودشده در `logos/` (فهرست در `logos-index.json`) و ۷ لوگوی لینکی (لوگوها دسته‌دسته و با اولویت عنوان‌های جدیدتر تکمیل می‌شوند).
+- **لوگوی عنوان (`logo_url`): تا امروز ۱۹۳ عنوان** در کاتالوگ و فهرست سبک لوگو دارند — ۱۸۶ فایل لوگوی دانلودشده در `logos/` (فهرست در `logos-index.json`) و ۷ لوگوی لینکی (لوگوها دسته‌دسته و با اولویت عنوان‌های جدیدتر تکمیل می‌شوند).
 - **آرشیو منتخب (`iranian-media-archive.json`): ۱۴۹ عنوان** — ۱۰۰ فیلم و ۴۹ سریال، همراه با کارگردان، بازیگران و توضیح.
 
 ## What's inside

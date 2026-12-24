@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "updated_at": "2026-12-24",
   "channels": [
     {
@@ -554,8 +554,11 @@
       "live_url": "https://persianagroup.tv/",
       "website": "https://persianagroup.tv/",
       "status": "active",
-      "direct_stream": false,
-      "checked_at": "2026-12-23"
+      "direct_stream": true,
+      "checked_at": "2026-12-24",
+      "stream_url": "https://chinahls.persiana.live/hls/stream.m3u8",
+      "stream_source": "public-playlist",
+      "stream_note": "لینک از گردآوری عمومی است و ممکن است قطع شود"
     },
     {
       "name_fa": "پرشیانا کره",
@@ -636,8 +639,11 @@
       "live_url": "https://persianagroup.tv/",
       "website": "https://persianagroup.tv/",
       "status": "active",
-      "direct_stream": false,
-      "checked_at": "2026-12-23"
+      "direct_stream": true,
+      "checked_at": "2026-12-24",
+      "stream_url": "https://voyhls.persiana.live/hls/stream.m3u8",
+      "stream_source": "public-playlist",
+      "stream_note": "لینک از گردآوری عمومی است و ممکن است قطع شود"
     },
     {
       "name_fa": "پرشیانا مدیکال",
@@ -659,8 +665,11 @@
       "live_url": "https://persianagroup.tv/",
       "website": "https://persianagroup.tv/",
       "status": "active",
-      "direct_stream": false,
-      "checked_at": "2026-12-23"
+      "direct_stream": true,
+      "checked_at": "2026-12-24",
+      "stream_url": "https://podhls.persiana.live/hls/stream.m3u8",
+      "stream_source": "public-playlist",
+      "stream_note": "لینک از گردآوری عمومی است و ممکن است قطع شود"
     },
     {
       "name_fa": "پرشیانا پلاس",
@@ -706,8 +715,11 @@
       "live_url": "https://persianagroup.tv/",
       "website": "https://persianagroup.tv/",
       "status": "active",
-      "direct_stream": false,
-      "checked_at": "2026-12-23"
+      "direct_stream": true,
+      "checked_at": "2026-12-24",
+      "stream_url": "https://setmixhls.persiana.live/hls/stream.m3u8",
+      "stream_source": "public-playlist",
+      "stream_note": "لینک از گردآوری عمومی است و ممکن است قطع شود"
     },
     {
       "name_fa": "آی‌پی‌ان",

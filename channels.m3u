@@ -31,6 +31,8 @@ https://junhls.persiana.live/hls/stream.m3u8
 https://fighthls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 group-title="مستند",پرشیانا داکس
 https://scihls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",پرشیانا چاینا
+https://chinahls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 group-title="سرگرمی و سریال",پرشیانا کره
 https://korhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 group-title="سرگرمی و سریال",پرشیانا ترکیش
@@ -41,14 +43,20 @@ https://latinohls.persiana.live/hls/stream.m3u8
 https://twohls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 group-title="سرگرمی و سریال",پرشیانا تراول
 https://ptravelhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",پرشیانا وویج
+https://voyhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 group-title="سلامت",پرشیانا مدیکال
 https://phd2hls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",پرشیانا پادکست
+https://podhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 group-title="سرگرمی و سریال",پرشیانا پلاس
 https://euhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 group-title="سرگرمی و سریال",پرشیانا ایرانیان
 https://irhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 group-title="موسیقی",پرشیانا رپ
 https://raphls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="موسیقی",پرشیانا ست‌میکس
+https://setmixhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 group-title="سرگرمی و سریال",فور یو
 https://hls.4utv.live/hls/stream.m3u8
 #EXTINF:-1 group-title="سرگرمی و سریال",پارس تی‌وی

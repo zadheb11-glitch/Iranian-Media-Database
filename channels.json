@@ -1,6 +1,6 @@
 {
-  "version": 3,
-  "updated_at": "2026-12-23",
+  "version": 4,
+  "updated_at": "2026-12-24",
   "channels": [
     {
       "name_fa": "ایران اینترنشنال",
@@ -589,8 +589,9 @@
       "live_url": "https://persianagroup.tv/",
       "website": "https://persianagroup.tv/",
       "status": "active",
-      "direct_stream": false,
-      "checked_at": "2026-12-23"
+      "direct_stream": true,
+      "stream_url": "https://latinohls.persiana.live/hls/stream.m3u8",
+      "checked_at": "2026-12-24"
     },
     {
       "name_fa": "پرشیانا ریلتی",
@@ -600,8 +601,9 @@
       "live_url": "https://persianagroup.tv/",
       "website": "https://persianagroup.tv/",
       "status": "active",
-      "direct_stream": false,
-      "checked_at": "2026-12-23"
+      "direct_stream": true,
+      "stream_url": "https://twohls.persiana.live/hls/stream.m3u8",
+      "checked_at": "2026-12-24"
     },
     {
       "name_fa": "پرشیانا تین",
@@ -797,8 +799,9 @@
       "live_url": "https://amu.tv/",
       "website": "https://amu.tv/",
       "status": "active",
-      "direct_stream": false,
-      "checked_at": "2026-12-23"
+      "direct_stream": true,
+      "stream_url": "https://jmc-live.ercdn.net/amutv/amutv.m3u8",
+      "checked_at": "2026-12-24"
     },
     {
       "name_fa": "طلوع",

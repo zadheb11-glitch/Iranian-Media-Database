@@ -35,6 +35,10 @@ https://scihls.persiana.live/hls/stream.m3u8
 https://korhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 group-title="سرگرمی و سریال",پرشیانا ترکیش
 https://turkhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",پرشیانا لاتینو
+https://latinohls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 group-title="سرگرمی و سریال",پرشیانا ریلتی
+https://twohls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 group-title="سرگرمی و سریال",پرشیانا تراول
 https://ptravelhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 group-title="سلامت",پرشیانا مدیکال
@@ -55,3 +59,5 @@ https://oitnhls.wns.live/hls/stream.m3u8
 https://rjtvhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 group-title="خبری",افغانستان اینترنشنال
 https://hls.afintl.com/hls/stream.m3u8
+#EXTINF:-1 group-title="خبری",آمو تی‌وی
+https://jmc-live.ercdn.net/amutv/amutv.m3u8

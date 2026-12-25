@@ -93199,7 +93199,7 @@
     "logo_url": null
   },
   {
-    "title_fa": "زخم کاری مجازات - فصل چهارم",
+    "title_fa": "زخم کاری",
     "title_en": "Episode 1",
     "type": "series",
     "category": "Drama Iranian Series",
@@ -93209,9 +93209,9 @@
     "genre": [
       "Drama Iranian Series"
     ],
-    "year": null,
-    "synopsis": null,
-    "synopsis_source": null,
+    "year": 1400,
+    "synopsis": "مالک، مدیر جاه‌طلب یک هلدینگ خانوادگی، با تحریک همسرش سمیرا برای تصاحب ثروت و قدرت خانواده ریزآبادی دست به توطئه و قتل می‌زند. این خیانت زنجیره‌ای از انتقام، فروپاشی خانواده و نبرد بر سر جانشینی را در پی دارد.",
+    "synopsis_source": "catalog",
     "poster_file": "posters/series-zakhmkari.jpg",
     "poster_source": "catalog",
     "poster_width": 400,

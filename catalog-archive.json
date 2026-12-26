@@ -48057,29 +48057,6 @@
  },
  {
   "title_fa": "سیاه باز",
-  "title_en": "Siaah Baaz",
-  "type": "film",
-  "category": "Drama Iranian Movie",
-  "categories": [
-   "Drama Iranian Movie"
-  ],
-  "genre": [
-   "Drama Iranian Movie"
-  ],
-  "year": 1399,
-  "synopsis": "چند جوان گرفتار مشکلات شخصی، به جای حل درست آن‌ها نقشه‌ای خطرناک می‌کشند و فعالیت یکی از آن‌ها در بیت‌کوین ماجرا را پیچیده‌تر می‌کند.",
-  "synopsis_source": "catalog",
-  "poster_file": "posters/film-siaah-baaz.jpg",
-  "poster_source": "catalog",
-  "poster_width": 750,
-  "poster_height": 1000,
-  "poster_bytes": 143894,
-  "slug": "siaah-baaz",
-  "rating": null,
-  "logo_url": null
- },
- {
-  "title_fa": "سیاه باز",
   "title_en": "Siah Baz",
   "type": "film",
   "category": "Social Iranian Movie",
@@ -51856,25 +51833,6 @@
   "logo_url": null
  },
  {
-  "title_fa": "وحشی",
-  "title_en": "The Wild",
-  "type": "film",
-  "category": null,
-  "categories": [],
-  "genre": [],
-  "year": 1404,
-  "synopsis": "داوود اشرف، کارگر ساده معدن، پس از حادثه‌ای ناخواسته و مرگ دو کودک گرفتار دادگاه و زندان می‌شود و هر تلاشش برای نجات خود او را عمیق‌تر در دردسر فرو می‌برد؛ قصه‌ای از سقوط یک آدم معمولی زیر فشار فقر و بی‌پناهی.",
-  "synopsis_source": "catalog",
-  "poster_file": "posters/film-the-wild.jpg",
-  "poster_source": "catalog",
-  "poster_width": 214,
-  "poster_height": 300,
-  "poster_bytes": 16058,
-  "slug": "the-wild",
-  "rating": null,
-  "logo_url": null
- },
- {
   "title_fa": "تیغ و ابریشم",
   "title_en": "Tigh Va Abrisham",
   "type": "film",
@@ -53407,52 +53365,6 @@
   "poster_height": 1000,
   "poster_bytes": 136345,
   "slug": "vaghti-ke-mah-kamel-shod",
-  "rating": null,
-  "logo_url": null
- },
- {
-  "title_fa": "وحشی",
-  "title_en": "Vahshi",
-  "type": "film",
-  "category": "Social Iranian Movie",
-  "categories": [
-   "Social Iranian Movie"
-  ],
-  "genre": [
-   "Social Iranian Movie"
-  ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
-  "poster_file": "posters/film-vahshi.jpg",
-  "poster_source": "catalog",
-  "poster_width": 750,
-  "poster_height": 1000,
-  "poster_bytes": 80189,
-  "slug": "vahshi",
-  "rating": null,
-  "logo_url": null
- },
- {
-  "title_fa": "وحشی",
-  "title_en": "Vahshy",
-  "type": "film",
-  "category": "Drama Iranian Movie",
-  "categories": [
-   "Drama Iranian Movie"
-  ],
-  "genre": [
-   "Drama Iranian Movie"
-  ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
-  "poster_file": "posters/film-vahshy.jpg",
-  "poster_source": "catalog",
-  "poster_width": 750,
-  "poster_height": 1000,
-  "poster_bytes": 119071,
-  "slug": "vahshy",
   "rating": null,
   "logo_url": null
  },
@@ -92253,7 +92165,7 @@
  },
  {
   "title_fa": "وحشی",
-  "title_en": "Episode 1",
+  "title_en": "The Wild",
   "type": "series",
   "category": "Social Iranian Series",
   "categories": [
@@ -92266,9 +92178,9 @@
    "Drama Iranian Series",
    "Family Iranian Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1404,
+  "synopsis": "داوود اشرف، کارگر ساده معدن، پس از حادثه‌ای ناخواسته و مرگ دو کودک گرفتار دادگاه و زندان می‌شود و هر تلاشش برای نجات خود او را عمیق‌تر در دردسر فرو می‌برد؛ قصه‌ای از سقوط یک آدم معمولی زیر فشار فقر و بی‌پناهی.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-vahshi.jpg",
   "poster_source": "catalog",
   "poster_width": 400,

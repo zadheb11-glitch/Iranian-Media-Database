@@ -3319,5 +3319,59 @@
   "width": 820,
   "height": 286,
   "bytes": 36699
+ },
+ {
+  "slug": "janeshin",
+  "type": "series",
+  "title_fa": "جانشین",
+  "file": "janeshin-series.png",
+  "width": 740,
+  "height": 178,
+  "bytes": 6046
+ },
+ {
+  "slug": "heysiat",
+  "type": "series",
+  "title_fa": "حیثیت",
+  "file": "heysiat-series.png",
+  "width": 1013,
+  "height": 231,
+  "bytes": 51306
+ },
+ {
+  "slug": "ashraf-tak",
+  "type": "series",
+  "title_fa": "اشرف تک",
+  "file": "ashraf-tak-series.png",
+  "width": 866,
+  "height": 188,
+  "bytes": 22791
+ },
+ {
+  "slug": "hanoz-heftdah-saleshe",
+  "type": "series",
+  "title_fa": "هنوز هفده سالشه",
+  "file": "hanoz-heftdah-saleshe-series.png",
+  "width": 1028,
+  "height": 630,
+  "bytes": 57978
+ },
+ {
+  "slug": "shahre-dor",
+  "type": "series",
+  "title_fa": "شهر دور",
+  "file": "shahre-dor-series.png",
+  "width": 1250,
+  "height": 211,
+  "bytes": 22831
+ },
+ {
+  "slug": "ostokhan-sooz",
+  "type": "series",
+  "title_fa": "استخوان سوز",
+  "file": "ostokhan-sooz-series.png",
+  "width": 629,
+  "height": 526,
+  "bytes": 49990
  }
 ]

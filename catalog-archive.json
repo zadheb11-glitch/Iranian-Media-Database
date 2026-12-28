@@ -7943,7 +7943,7 @@
   "poster_height": 1000,
   "poster_bytes": 126437,
   "slug": "bi-nami",
-  "rating": null,
+  "rating": 4.1,
   "logo_url": null
  },
  {
@@ -14295,7 +14295,7 @@
   "poster_height": 1000,
   "poster_bytes": 170222,
   "slug": "doraneh-asheghi",
-  "rating": null,
+  "rating": 5.5,
   "logo_url": null
  },
  {
@@ -14530,7 +14530,7 @@
   "genre": [
    "Comedy Iranian Movie"
   ],
-  "year": null,
+  "year": 1393,
   "synopsis": "افسر بازنشسته ابراهیم ابطحی در شرایطی اضطراری قبول می‌کند یک روز مهدکودک دخترش نوشین را اداره کند. بچه‌ها که فکر می‌کنند او جای مربی محبوبشان را گرفته است، دردسرهای خنده‌داری برایش درست می‌کنند.",
   "synopsis_source": "catalog",
   "poster_file": "posters/film-dozd-o-pari.jpg",
@@ -15131,7 +15131,7 @@
   "poster_height": 1000,
   "poster_bytes": 167135,
   "slug": "ekhraji-ha-1",
-  "rating": null,
+  "rating": 5.1,
   "logo_url": null
  },
  {
@@ -15154,7 +15154,7 @@
   "poster_height": 1000,
   "poster_bytes": 147764,
   "slug": "ekhraji-ha-2",
-  "rating": null,
+  "rating": 2.9,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/ekhraji-ha-2-film.png"
  },
  {
@@ -28973,7 +28973,7 @@
   "poster_height": 1000,
   "poster_bytes": 180587,
   "slug": "khoshksali-va-dorogh",
-  "rating": null,
+  "rating": 4.3,
   "logo_url": null
  },
  {
@@ -31168,7 +31168,7 @@
   "poster_height": 1000,
   "poster_bytes": 189359,
   "slug": "mamoriyat-gheyre-momken",
-  "rating": null,
+  "rating": 3.8,
   "logo_url": null
  },
  {
@@ -32394,7 +32394,7 @@
   "poster_height": 1000,
   "poster_bytes": 193035,
   "slug": "marge-mahi",
-  "rating": null,
+  "rating": 4.8,
   "logo_url": null
  },
  {
@@ -34311,7 +34311,7 @@
   "poster_height": 1000,
   "poster_bytes": 175565,
   "slug": "momiayi-3",
-  "rating": null,
+  "rating": 5.9,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/momiayi-3-film.png"
  },
  {
@@ -35315,7 +35315,7 @@
   "poster_height": 1000,
   "poster_bytes": 121223,
   "slug": "nabaat",
-  "rating": null,
+  "rating": 5.3,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/nabaat-film.png"
  },
  {
@@ -42148,7 +42148,7 @@
   "poster_height": 1000,
   "poster_bytes": 164293,
   "slug": "rosvaei-1",
-  "rating": null,
+  "rating": 3.6,
   "logo_url": null
  },
  {
@@ -42171,7 +42171,7 @@
   "poster_height": 1000,
   "poster_bytes": 157712,
   "slug": "rosvaei-2",
-  "rating": null,
+  "rating": 2.2,
   "logo_url": null
  },
  {
@@ -43955,7 +43955,7 @@
   "poster_height": 1000,
   "poster_bytes": 127846,
   "slug": "samurai-dar-berlin",
-  "rating": null,
+  "rating": 3.1,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/samurai-dar-berlin-film.png"
  },
  {
@@ -50157,7 +50157,7 @@
   "poster_height": 1000,
   "poster_bytes": 151973,
   "slug": "taghibe-sayeha",
-  "rating": null,
+  "rating": 2.6,
   "logo_url": null
  },
  {
@@ -50940,7 +50940,7 @@
   "poster_height": 1000,
   "poster_bytes": 164089,
   "slug": "tardid",
-  "rating": null,
+  "rating": 5.9,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/tardid-film.png"
  },
  {
@@ -54868,7 +54868,7 @@
   "poster_height": 1000,
   "poster_bytes": 222695,
   "slug": "zahre-mar",
-  "rating": null,
+  "rating": 4,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/zahre-mar-film.png"
  },
  {
@@ -56581,8 +56581,8 @@
    "Family Turkish Series"
   ],
   "year": 1403,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "محمد، وکیلی که پس از مرگ مادرش دوباره با دخترش روبه‌رو می‌شود، برای ترمیم رابطهٔ پرتنششان تلاش می‌کند و رازهای قدیمی خانواده سر باز می‌کنند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-adaye-deyn.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -57422,8 +57422,8 @@
    "Family Iranian Series"
   ],
   "year": 1400,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "محمد آلپ ارسلان در قرن یازدهم، در مسیر تبدیل شدن به سلطان سلجوقی، با بیزانس، حکومت‌های محلی و خیانت‌های درباری روبه‌رو می‌شود.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-alp-arsalan.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -58295,8 +58295,8 @@
    "Social Turkish Series"
   ],
   "year": 1403,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "آصاف، راننده‌ای اخلاق‌مدار که پس از جدایی در پی بازسازی زندگی‌اش است، بر اثر حادثه‌ای به ابزار دست تبهکاران تبدیل می‌شود.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-asaf.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -58641,8 +58641,8 @@
    "Social Turkish Series"
   ],
   "year": 1404,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "اشرف که در دنیای زیرزمینی و تبهکارانهٔ استانبول زندگی می‌کند، در جست‌وجوی رهایی از گذشته و معنای زندگی با نیسان و دیگران روبه‌رو می‌شود.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-ashrafe-roya.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -58864,8 +58864,8 @@
    "Social Turkish Series"
   ],
   "year": 1398,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "آتیه، نقاش استانبولی، پس از کشف نمادی در گوبکلی‌تپه به پیوند رازآلود گذشته‌اش با این محوطهٔ باستانی پی می‌برد و در جست‌وجوی حقیقت برمی‌آید.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-atiye.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -58891,8 +58891,8 @@
    "Family Turkish Series"
   ],
   "year": 1397,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "سنمِ رویاپرداز برخلاف میلش در یک آژانس تبلیغاتی مشغول به کار می‌شود و آشنایی‌اش با جان، عکاس ماجراجو، به عشقی پر از سوءتفاهم می‌انجامد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-atre-eshgh.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -59357,8 +59357,8 @@
    "Historical Turkish Series"
   ],
   "year": 1400,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "عزیز در دوران اشغال هاتای پس از کشتن یک افسر فرانسوی ناچار عشق و خانه‌اش را ترک می‌کند و سال‌ها بعد به شهر بازمی‌گردد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-aziz.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -60570,8 +60570,8 @@
    "Social Turkish Series"
   ],
   "year": 1385,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "روایتی از فروپاشی تدریجی یک خانوادهٔ سنتی ترک است که با تغییرات اجتماعی و انتخاب‌های فرزندان، ارزش‌های قدیمی‌اش از هم می‌پاشد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-bargrizan.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -62962,15 +62962,15 @@
    "Family Iranian Series"
   ],
   "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "افرادی ناشناس در این برنامهٔ استعدادیابی شرکت می‌کنند تا با نشان دادن توانایی‌هایشان به چهره‌هایی شناخته‌شده تبدیل شوند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-chehre-show.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
   "poster_height": 533,
   "poster_bytes": 51087,
   "slug": "chehre-show",
-  "rating": null,
+  "rating": 5,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/chehre-show-series.png"
  },
  {
@@ -63056,8 +63056,8 @@
    "Drama Turkish Series"
   ],
   "year": 1401,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "فریت، وارث خوش‌گذران خانواده‌ای ثروتمند در استانبول، به اجبار با سیران از غازیانتپ ازدواج می‌کند و این پیوند تحمیلی به عشقی پرتنش تبدیل می‌شود.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-cheshm-cherane-emarat.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -63128,9 +63128,9 @@
   "genre": [
    "Reality Show Iranian Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1402,
+  "synopsis": "مسابقه‌ای خانوادگی دربارهٔ طراحی داخلی و دکوراسیون خانه است که در هر قسمت شرکت‌کنندگان با چالش‌های منزل‌آرایی و ایده‌های تازه روبه‌رو می‌شوند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-chidemaneh.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -64640,16 +64640,16 @@
   "genre": [
    "Drama Iranian Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1401,
+  "synopsis": "باران که به‌خاطر افسردگی پنهانی نزد روان‌شناس می‌رود، پس از رخدادی عجیب از او کمک می‌خواهد و این دیدار به معمایی جنایی گره می‌خورد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-darmangar.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
   "poster_height": 533,
   "poster_bytes": 40001,
   "slug": "darmangar",
-  "rating": null,
+  "rating": 6,
   "logo_url": null
  },
  {
@@ -64814,8 +64814,8 @@
    "Drama Turkish Series"
   ],
   "year": 1403,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "آرات، وارث خانواده‌ای ثروتمند، عاشق اوزگهٔ آشپز می‌شود، اما مرگ مشکوک همسر پیشین و جاه‌طلبی‌های اطرافیان زندگی مشترکشان را تیره می‌کند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-dastane-khakestar.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -66027,8 +66027,8 @@
    "Drama Turkish Series"
   ],
   "year": 1398,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "علی وفا، جوان مبتلا به اوتیسم و سندرم ساوانت با ذهنی خارق‌العاده، رزیدنت جراحی می‌شود و برای اثبات توانایی‌اش با پیش‌داوری همکاران و بیماران می‌جنگد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-doktore-mojeze.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -67321,8 +67321,8 @@
    "Family Turkish Series"
   ],
   "year": 1404,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "سلیم و مایرا که در آستانهٔ طلاق‌اند، با بیماری لاعلاج مایرا روبه‌رو می‌شوند و فرصتی دوباره برای نجات پیوند سردشده‌شان پیدا می‌کنند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-eshgh-va-ashk.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -67575,8 +67575,8 @@
    "Drama Turkish Series"
   ],
   "year": 1405,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "دفنه، زنی موفق و مصمم در دههٔ سی زندگی، کم‌کم فرسودگی و تنهایی خود را حس می‌کند و ناچار می‌شود قواعد همیشگی زندگی‌اش را بازبینی کند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-eshghe-ehtemali.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -67598,8 +67598,8 @@
    "Comedy Turkish Series"
   ],
   "year": 1394,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "دفنه برای پرداخت بدهی برادرش می‌پذیرد عمر، طراح ثروتمند و سردمزاج، را عاشق خود کند، اما بازی او کم‌کم به عشقی واقعی تبدیل می‌شود.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-eshghe-ejarei.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -68274,8 +68274,8 @@
    "Social Turkish Series"
   ],
   "year": 1400,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "فاطما، نظافتچی ساده‌ای که در جست‌وجوی شوهر گمشده‌اش دستش به خون آلوده می‌شود، برای بقا به قاتلی پنهان تبدیل می‌شود.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-fatema.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -69918,8 +69918,8 @@
    "Family Turkish Series"
   ],
   "year": 1404,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "آزرا برای گریز از خشونت و کنترل همسرش فرار می‌کند، اما پس از گم کردن دخترش با چهره و هویتی تازه به همان خانواده بازمی‌گردد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-gharibei-dar-ayene.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -70091,8 +70091,8 @@
    "Drama Turkish Series"
   ],
   "year": 1403,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "باقی، غسال تنها و منزوی یک روستا، نگران این است که پس از مرگش چه کسی او را غسل می‌دهد و جست‌وجویش او را با زندگی و آدم‌ها آشتی می‌دهد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-ghesal.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -70381,8 +70381,8 @@
    "Historical Turkish Series"
   ],
   "year": 1393,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "ارطغرل غازی، رهبر قبیلهٔ قایی، برای بقا و ساختن سرزمینی تازه با دشمنان داخلی و خارجی و توطئه‌های سیاسی می‌جنگد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-gheyame-ertugrul.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -70408,8 +70408,8 @@
    "Family Turkish Series"
   ],
   "year": 1404,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "اورهان، پسر ارشد عثمان، در راه رهبری قبیله و گسترش قلمرو عثمانی با دشمنان خارجی و توطئه‌های داخلی روبه‌رو می‌شود.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-gheyame-orhan.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -70431,8 +70431,8 @@
    "Historical Turkish Series"
   ],
   "year": 1398,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "عثمان، پسر ارطغرل، قبایل ترک را متحد می‌کند و در برابر بیزانس و مغول‌ها پایه‌های دولتی تازه را بنا می‌نهد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-gheyame-osman.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -70742,8 +70742,8 @@
    "Action Turkish Series"
   ],
   "year": 1396,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "یاماچ پس از قتل برادرش به محلهٔ چوکور و خانوادهٔ مافیایی کوچوالی بازمی‌گردد تا کنترل محله را در برابر دشمنان و خیانت‌ها حفظ کند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-godal.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -70769,8 +70769,8 @@
    "Drama Turkish Series"
   ],
   "year": 1404,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "هیجران و عارف پس از بیش از پنجاه سال زندگی مشترک، با آشکار شدن رازها و خیانت‌های فرزندان و حادثه‌ای تلخ، برای نگه داشتن خانواده کنار هم تلاش می‌کنند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-gol-haye-barfi.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -70846,8 +70846,8 @@
    "Romantic Turkish Series"
   ],
   "year": 1403,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "در شهری کوچک، دو خانواده با رازها و درگیری‌های پنهان روبه‌رو می‌شوند و دو دلداده برای حفظ عشقشان با موانع خانوادگی می‌جنگند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-gol-haye-vahshi.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -71455,8 +71455,8 @@
    "Drama Turkish Series"
   ],
   "year": 1393,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "دو نوزاد دختر در بیمارستان اشتباهی جابه‌جا می‌شوند و سال‌ها بعد آشکار شدن حقیقت، دو خانوادهٔ ثروتمند و فقیر را در بحران عاطفی فرو می‌برد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-guzel.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -71739,8 +71739,8 @@
    "Action Turkish Series"
   ],
   "year": 1398,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "دو مرد از دو دنیای متفاوت برای مقابله با سازمان تبهکارانهٔ «حلقه» متحد می‌شوند و گذشتهٔ تاریک خانواده‌هایشان را دنبال می‌کنند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-halghe.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -72649,8 +72649,8 @@
    "Social Turkish Series"
   ],
   "year": 1400,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "آک‌کیز، جنگجوی قبیله‌ای کوهستانی که پدرش کشته شده، با باتوگای شاهزاده روبه‌رو می‌شود و مسیر انتقام و عشقشان در هم تنیده می‌شود.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-hemaseh.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -72772,8 +72772,8 @@
    "Family Turkish Series"
   ],
   "year": 1404,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "سنیها که در خانواده‌ای ثروتمند اما سرد بزرگ شده، برای ساختن زندگی مستقل خود با حسادت‌ها، رقابت‌ها و زخم‌های قدیمی خانواده روبه‌رو می‌شود.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-hesadat.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -73339,16 +73339,16 @@
    "Social Turkish Series",
    "Drama Turkish Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1405,
+  "synopsis": "روایتی از زندگی امام محمد غزالی، اندیشمند بزرگ اسلامی، و مسیر فکری او در میان تحولات تاریخی و رویارویی با بزرگان عصرش است.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-imam-gazali.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
   "poster_height": 533,
   "poster_bytes": 28651,
   "slug": "imam-gazali",
-  "rating": null,
+  "rating": 8.1,
   "logo_url": null
  },
  {
@@ -73730,8 +73730,8 @@
    "Drama Turkish Series"
   ],
   "year": 1398,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "سحر و فرزندانش وارد عمارت خانوادهٔ ثروتمند کاراچای در استانبول می‌شوند و رازهای تاریک، حسادت و عشق‌های پیچیدهٔ دو خانواده آشکار می‌شود.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-istanbulzalem.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -74869,8 +74869,8 @@
    "Family Turkish Series"
   ],
   "year": 1401,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "در جهانی که بیماری‌ای از راه گفتار گسترش می‌یابد، زبان‌شناسی مصون از بیماری از دست نهاد سرکوبگر می‌گریزد تا راز مصونیتش را کشف کند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-jomjome-dagh.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -75998,8 +75998,8 @@
    "Family Turkish Series"
   ],
   "year": 1405,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "دوغان، جراحی که از خانوادهٔ بانفوذش فاصله گرفته، با بازگشت رازهای گذشته ناچار می‌شود دوباره وارد دنیای پرقدرت و پرتنش خانواده شود.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-khanevade-yek-azmon-ast.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -76021,8 +76021,8 @@
    "Action Turkish Series"
   ],
   "year": 1402,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "اصلان سویکان، وارث خانواده‌ای مافیایی، میان ادارهٔ خانواده و دنیای تبهکارانه گرفتار است و آشنایی‌اش با دوینِ روان‌شناس زندگی‌اش را دگرگون می‌کند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-khanevadeh.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -77228,8 +77228,8 @@
    "Drama Turkish Series"
   ],
   "year": 1404,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "زندگی یک خانوادهٔ جاه‌طلب، یک وکیل و مردی که بر پایهٔ دروغ و فریب زندگی می‌کند به هم گره می‌خورد و رازها و خیانت‌های پنهان آشکار می‌شود.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-kolahbardaran.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -78074,16 +78074,16 @@
   "genre": [
    "Drama Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1405,
+  "synopsis": "دجله، دختر روستایی گرفتار سنت‌های سختگیرانه، با ارکانِ سرباز و ثروتمند آشنا می‌شود و عشقشان در برابر تعصب و اختلاف طبقاتی قرار می‌گیرد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-mahboubam-toyie.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
   "poster_height": 1000,
   "poster_bytes": 91866,
   "slug": "mahboubam-toyie",
-  "rating": null,
+  "rating": 6.6,
   "logo_url": null
  },
  {
@@ -78765,8 +78765,8 @@
    "Drama Turkish Series"
   ],
   "year": 1401,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "مردی که برای انتقام برادرش گذشتهٔ تبهکارانه‌اش را دفن کرده و زندگی تازه‌ای ساخته، دوباره ناچار می‌شود با دنیای جرم و توطئه روبه‌رو شود.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-man-dar-in-jahan-nemigonjam.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -78867,8 +78867,8 @@
    "Drama Turkish Series"
   ],
   "year": 1404,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "لمان و چند آشنای قدیمی با گذشته‌ای مشترک و رازهای پنهان دوباره کنار هم قرار می‌گیرند و مرز میان دوستی و دشمنی برایشان مبهم می‌شود.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-man-lemanam.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -80481,8 +80481,8 @@
    "Family Turkish Series"
   ],
   "year": 1397,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "جوانی در استانبول درمی‌یابد نگهبان برگزیدهٔ شهری است که باید با قدرت‌های تازه‌اش در برابر نیروهای تاریکی و دشمنی جاودانه بایستد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-mohafez.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -81122,8 +81122,8 @@
    "Drama Turkish Series"
   ],
   "year": 1403,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "دوران، نابغهٔ ریاضی با رویای مهاجرت، با بازگشت پدرش اسکندر وارد بازی خطرناک جرم و فساد می‌شود تا عدالت و انتقام را دنبال کند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-nabegheh.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -82206,8 +82206,8 @@
    "Action Turkish Series"
   ],
   "year": 1395,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "سارپ، پلیس جوان، مأمور نفوذ به باند مافیایی جلال می‌شود، بی‌خبر از اینکه مرد مورد اعتماد جلال همان برادر گمشدهٔ اوست.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-nofozi.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -82512,9 +82512,9 @@
   "genre": [
    "Drama Turkish Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1397,
+  "synopsis": "ساحر، مأمور پیشگیری از خودکشی در پلیس استانبول، با آشنایی با بیلگهٔ دانشمند وارد معمایی از رازهای گذشته و پیام‌های مرموز می‌شود.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-omgh.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -82759,8 +82759,8 @@
    "Social Turkish Series"
   ],
   "year": 1404,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "نیلوفر که آرزوی کار در هتل خانوادگی لوتسیا را دارد، با کان، وارث هتلدار و در پی انتقام از خواهر ناتنی‌اش، روبه‌رو می‌شود و رابطه‌ای عاشقانه میانشان شکل می‌گیرد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-otaghe-do-nafare.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -84670,8 +84670,8 @@
    "Social Turkish Series"
   ],
   "year": 1394,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "پلیسی که آبرو و زندگی خانوادگی‌اش آسیب دیده، برای بازگرداندن پسرش مأموریت مخفی نفوذ به یکی از بزرگ‌ترین شبکه‌های مافیایی استانبول را می‌پذیرد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-poyraz-karayel.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -85174,8 +85174,8 @@
    "Action Turkish Series"
   ],
   "year": 1399,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "رامو در آدانا در برابر گروه قدرتمندی که خانواده و محله‌اش را زیر فشار گذاشته می‌ایستد و هم‌زمان عاشق سیبل، دختر دشمنش، می‌شود.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-ramo.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -86271,9 +86271,9 @@
    "Drama Turkish Series",
    "Social Turkish Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1397,
+  "synopsis": "ییلماز و زلیخا پس از حادثه‌ای مرگبار از استانبول به مزرعه‌ای در چوکوروا پناه می‌برند و خود را خواهر و برادر معرفی می‌کنند تا زنده بمانند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-rozi-rozegari-dar-cukurova.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -86298,16 +86298,16 @@
    "Social Turkish Series",
    "Drama Turkish Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1400,
+  "synopsis": "در قبرس سال ۱۹۶۳، خانوادهٔ ترک درلی پس از حمله به ترک‌های جزیره آواره می‌شوند و کمال رهبری پناه‌جویان را بر عهده می‌گیرد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-rozi-rozegari-dar-ghebres.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
   "poster_height": 1000,
   "poster_bytes": 91866,
   "slug": "rozi-rozegari-dar-ghebres",
-  "rating": null,
+  "rating": 7.3,
   "logo_url": null
  },
  {
@@ -86564,9 +86564,9 @@
    "Comedy Turkish Series",
    "Drama Turkish Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1403,
+  "synopsis": "سه خدمتکار در خانه‌های اشرافی استانبول، پس از مرگی مشکوک، به رازهای خطرناک خانواده‌های ثروتمند پی می‌برند و زندگی‌شان به خطر می‌افتد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-sabade-rakht-cherk.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -86635,9 +86635,9 @@
   "genre": [
    "Turkish serial"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1393,
+  "synopsis": "در آستانهٔ انقلاب روسیه، کورت سییتِ افسر و شوراِ روسی عاشق هم می‌شوند و جنگ و سنت‌ها عشقشان را تا استانبول به چالش می‌کشد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-saeidvashoura.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -88093,16 +88093,16 @@
    "Family Turkish Series",
    "Social Turkish Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1396,
+  "synopsis": "زهره که پدرش او را به ازدواج اجباری با مردی ثروتمند و سالخورده واداشته، شب عروسی می‌گریزد و زندگی تازه‌ای را آغاز می‌کند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-setare-chopan.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
   "poster_height": 1000,
   "poster_bytes": 91866,
   "slug": "setare-chopan",
-  "rating": null,
+  "rating": 6,
   "logo_url": null
  },
  {
@@ -88143,9 +88143,9 @@
   "genre": [
    "Comedy Turkish Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1398,
+  "synopsis": "کوزی پس از بیست سال با سه دخترش به زادگاهش در ساحل دریای سیاه بازمی‌گردد و با ییلدیز، نامزد قدیمی‌اش که هرگز ازدواج نکرده، روبه‌رو می‌شود.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-setarehshomali.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -88732,16 +88732,16 @@
    "Family Turkish Series",
    "Social Turkish Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1402,
+  "synopsis": "پس از مرگ مشکوک پادشاه بونگومیا، شاهزاده‌ای که هیچ‌کس جدی‌اش نمی‌گیرد بر تخت می‌نشیند و حکومت کشوری فراموش‌شده را به دست می‌گیرد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-shahzadeh.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
   "poster_height": 533,
   "poster_bytes": 52763,
   "slug": "shahzadeh",
-  "rating": null,
+  "rating": 8.5,
   "logo_url": null
  },
  {
@@ -89657,9 +89657,9 @@
   "genre": [
    "Drama Turkish Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1397,
+  "synopsis": "دو خواهر با آرزوهای متفاوت، ییلدیز و زینب، وارد دنیای ثروت و قدرت استانبول می‌شوند و نقشهٔ اندر برای رهایی از شوهرش زندگی‌شان را دگرگون می‌کند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-sibe-mamnooeh.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -90890,9 +90890,9 @@
    "Drama Turkish Series",
    "Family Turkish Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1404,
+  "synopsis": "ماجرایی که با پیوند عضو آغاز می‌شود، به معمایی از قدرت، عشق‌های ممنوعه و قتل تبدیل می‌شود و زندگی شخصیت‌ها را به هم پیوند می‌زند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-tapeshe-ghalb.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -90938,9 +90938,9 @@
    "Romantic Turkish Series",
    "Drama Turkish Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1398,
+  "synopsis": "میران برای انتقام خانواده‌اش به ریان نزدیک می‌شود، اما عشقی واقعی میانشان شکل می‌گیرد و مرز نفرت و عشق در این درام خانوادگی از میان می‌رود.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-tardid.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -91035,8 +91035,8 @@
    "Social Turkish Series"
   ],
   "year": 1400,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "تیمی سری از مأموران اطلاعات ترکیه که رسماً مرده اعلام شده‌اند، از هویت و خانواده می‌گذرند تا با شبکه‌های تروریستی و توطئه‌های بین‌المللی بجنگند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-tashkilat.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -91299,9 +91299,9 @@
    "Family Turkish Series",
    "Social Turkish Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1396,
+  "synopsis": "بلای اسپانیایی و هازارِ اهل قبیله‌ای در چوکوروا عاشق هم می‌شوند و بلا پس از ازدواج باید با زندگی سنتی قبیله و دسیسه‌های اطرافیان کنار بیاید.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-taze-aroos.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -92229,8 +92229,8 @@
    "Social Turkish Series"
   ],
   "year": 1404,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "در دل ترمینال بزرگ اسنلر استانبول، نبردی خانوادگی بر سر قدرت، میراث و عشق میان وارثان یک امپراتوری حمل‌ونقل شکل می‌گیرد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-valiahd.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -92681,9 +92681,9 @@
   "genre": [
    "Drama Turkish Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1402,
+  "synopsis": "عشق پنهانی یامان و فرایه با تصمیمی دشوار برای حفظ خانواده، رازهای قدیمی و مثلثی عاشقانه به بحران کشیده می‌شود.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-yaghote-kabod-safir.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -92709,8 +92709,8 @@
    "Social Turkish Series"
   ],
   "year": 1401,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "پس از فاجعه‌ای که خورشید را برای انسان‌ها مرگبار می‌کند، خدمهٔ یک زیردریایی پژوهشی و نظامی برای بقا و کشف توطئه‌ای پنهان تلاش می‌کنند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-yakamoz-s-245.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -93359,9 +93359,9 @@
   "genre": [
    "Drama Turkish Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1396,
+  "synopsis": "در بیمارستانی در استانبول، عشق قدیمی یک جراح و زنی که زمانی بیمار او بوده دوباره شعله‌ور می‌شود و با درام‌های پزشکی و خانوادگی گره می‌خورد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-zarabane-ghalb.jpg",
   "poster_source": "catalog",
   "poster_width": 400,

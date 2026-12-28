@@ -1,8 +1,8 @@
 # Iranian Media Database 🇮🇷🎬
 
-**A free, open dataset of Iranian movies and TV series** — Persian titles, release years, directors, cast, genres, ratings and short synopses, curated from public catalogs. Ready to use in apps, websites and research.
+**A free, open dataset of Iranian movies and TV series** — Persian titles, release years, directors, cast, genres, ratings, short synopses and title logos, plus a live TV channel list, curated from public catalogs. Ready to use in apps, websites and research.
 
-**دیتابیس آزاد فیلم و سریال ایرانی** — نام فیلم‌ها و سریال‌ها، سال تولید، کارگردان، بازیگران، ژانر، امتیاز و توضیح کوتاه، گردآوری‌شده از کاتالوگ‌های عمومی. آماده استفاده در برنامه‌ها، وب‌سایت‌ها و پژوهش.
+**دیتابیس آزاد فیلم و سریال ایرانی** — نام فیلم‌ها و سریال‌ها، سال تولید، کارگردان، بازیگران، ژانر، امتیاز، توضیح کوتاه و لوگوی عنوان، همراه با فهرست شبکه‌های تلویزیونی زنده، گردآوری‌شده از کاتالوگ‌های عمومی. آماده استفاده در برنامه‌ها، وب‌سایت‌ها و پژوهش.
 
 ⭐ If this dataset helps your project, please **star the repo** — it helps others find it!
 
@@ -13,13 +13,15 @@ _Last updated: 2026-12-28 · آخرین به‌روزرسانی: ۷ دی ۱۴۰�
 - **Catalog archive (`catalog-archive.json`): 4,096 titles** — 2,475 films and 1,621 series.
 - **Iranian films in the catalog: 1,940 titles**, of which **1,734 have a Persian synopsis** so far (synopses are being added in batches). **Persian synopses in the whole catalog: 2,323 titles**; no English synopses remain.
 - **Ratings (`rating`, out of 10): 1,005 titles** so far in the catalog and light index — **541 Iranian films**, **120 Iranian series** and **329 Turkish series** (a few titles carry two categories; ratings are added in batches, newest titles first).
-- **Title logos (`logo_url`): 1,106 titles** so far in the catalog and light index — 597 logo files in `logos/` and 509 more waiting for the weekly upload (see `logos-index.json`) (logos are being added in batches).
+- **Title logos (`logo_url`): 1,106 titles** so far in the catalog and light index — all 1,106 logo files are in `logos/` and active (see `logos-index.json`) (logos are being added in batches).
+- **Live TV channels (`channels.json`, version 7): 132 active Persian channels** outside Iran, **95 with direct playback** streams (also in `channels.m3u`).
 - **Curated archive (`iranian-media-archive.json`): 149 titles** — 100 films and 49 series, with directors, cast and descriptions.
 
 - **آرشیو کاتالوگ (`catalog-archive.json`): ۴٬۰۹۶ عنوان** — ۲٬۴۷۵ فیلم و ۱٬۶۲۱ سریال.
 - **فیلم‌های ایرانی کاتالوگ: ۱٬۹۴۰ عنوان** که تا امروز **۱٬۷۳۴ عنوان خلاصهٔ فارسی** دارند (خلاصه‌ها دسته‌دسته در حال تکمیل‌اند). **خلاصهٔ فارسی در کل کاتالوگ: ۲٬۳۲۳ عنوان**؛ خلاصهٔ انگلیسی باقی نمانده است.
 - **امتیاز (`rating`، از ۱۰): تا امروز ۱٬۰۰۵ عنوان** در کاتالوگ و فهرست سبک امتیاز دارند — **۵۴۱ فیلم ایرانی**، **۱۲۰ سریال ایرانی** و **۳۲۹ سریال ترکی** (چند عنوان دو دسته دارند؛ امتیازها دسته‌دسته و با اولویت عنوان‌های جدیدتر تکمیل می‌شوند).
-- **لوگوی عنوان (`logo_url`): تا امروز ۱٬۱۰۶ عنوان** در کاتالوگ و فهرست سبک لوگو دارند — ۵۹۷ فایل لوگو در `logos/` و ۵۰۹ لوگوی دیگر منتظر آپلود هفتگی است (فهرست در `logos-index.json`) (لوگوها دسته‌دسته تکمیل می‌شوند).
+- **لوگوی عنوان (`logo_url`): تا امروز ۱٬۱۰۶ عنوان** در کاتالوگ و فهرست سبک لوگو دارند — هر ۱٬۱۰۶ فایل لوگو در `logos/` است و فعال‌اند (فهرست در `logos-index.json`) (لوگوها دسته‌دسته تکمیل می‌شوند).
+- **شبکه‌های تلویزیونی زنده (`channels.json`، نسخه ۷): ۱۳۲ شبکه فعال فارسی** خارج از ایران که **۹۵ شبکه پخش مستقیم** دارند (در `channels.m3u` هم هست).
 - **آرشیو منتخب (`iranian-media-archive.json`): ۱۴۹ عنوان** — ۱۰۰ فیلم و ۴۹ سریال، همراه با کارگردان، بازیگران و توضیح.
 
 ## What's inside
@@ -33,6 +35,8 @@ _Last updated: 2026-12-28 · آخرین به‌روزرسانی: ۷ دی ۱۴۰�
 | `iranian-media-archive.csv` | Same dataset as CSV (UTF-8) |
 | `logos/` | Downloaded title logo images |
 | `logos-index.json` | Index of downloaded title logos |
+| `channels.json` | Live TV channels: 132 active Persian channels outside Iran, 95 with direct playback (version 7) |
+| `channels.m3u` | Same direct-playback channels as an M3U playlist (95 channels) |
 
 ## Fields
 

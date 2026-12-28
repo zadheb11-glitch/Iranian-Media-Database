@@ -5371,5 +5371,50 @@
   "width": 577,
   "height": 161,
   "bytes": 35617
+ },
+ {
+  "slug": "sotone-14",
+  "type": "film",
+  "title_fa": "ستون 14",
+  "file": "sotone-14-film.png",
+  "width": 396,
+  "height": 338,
+  "bytes": 14762
+ },
+ {
+  "slug": "zakhme-kari-2",
+  "type": "film",
+  "title_fa": "زخم کاری 2",
+  "file": "zakhme-kari-2-film.png",
+  "width": 382,
+  "height": 300,
+  "bytes": 88537
+ },
+ {
+  "slug": "ekhraji-ha-2",
+  "type": "film",
+  "title_fa": "اخراجی ها 2",
+  "file": "ekhraji-ha-2-film.png",
+  "width": 400,
+  "height": 232,
+  "bytes": 70554
+ },
+ {
+  "slug": "shahre-gorbeha-2",
+  "type": "film",
+  "title_fa": "شهر گربه ها 2",
+  "file": "shahre-gorbeha-2-film.png",
+  "width": 400,
+  "height": 201,
+  "bytes": 68563
+ },
+ {
+  "slug": "pesare-dolfini",
+  "type": "series",
+  "title_fa": "پسر دلفینی",
+  "file": "pesare-dolfini-series.png",
+  "width": 300,
+  "height": 170,
+  "bytes": 45887
  }
 ]

@@ -646,7 +646,7 @@
   "poster_height": 1000,
   "poster_bytes": 149725,
   "slug": "abnabat",
-  "rating": null,
+  "rating": 3.6,
   "logo_url": null
  },
  {
@@ -4002,7 +4002,7 @@
   "poster_height": 1000,
   "poster_bytes": 115674,
   "slug": "atabai",
-  "rating": null,
+  "rating": 6.4,
   "logo_url": null
  },
  {
@@ -4645,7 +4645,7 @@
   "poster_height": 1000,
   "poster_bytes": 122446,
   "slug": "ayla",
-  "rating": null,
+  "rating": 3.2,
   "logo_url": null
  },
  {
@@ -6132,7 +6132,7 @@
   "poster_height": 1000,
   "poster_bytes": 107257,
   "slug": "bandari",
-  "rating": null,
+  "rating": 5,
   "logo_url": null
  },
  {
@@ -8459,7 +8459,7 @@
   "poster_height": 1000,
   "poster_bytes": 61642,
   "slug": "bita",
-  "rating": null,
+  "rating": 6.6,
   "logo_url": null
  },
  {
@@ -11749,7 +11749,7 @@
   "poster_height": 1000,
   "poster_bytes": 127829,
   "slug": "dalahoo",
-  "rating": null,
+  "rating": 5.5,
   "logo_url": null
  },
  {
@@ -15944,7 +15944,7 @@
   "poster_height": 1000,
   "poster_bytes": 163134,
   "slug": "ensanha",
-  "rating": null,
+  "rating": 6.5,
   "logo_url": null
  },
  {
@@ -16706,7 +16706,7 @@
   "poster_height": 1000,
   "poster_bytes": 128178,
   "slug": "ezdevaje-mashroot",
-  "rating": null,
+  "rating": 1.4,
   "logo_url": null
  },
  {
@@ -16988,7 +16988,7 @@
   "poster_height": 1000,
   "poster_bytes": 195672,
   "slug": "farmandar",
-  "rating": null,
+  "rating": 4.7,
   "logo_url": null
  },
  {
@@ -20137,7 +20137,7 @@
   "poster_height": 1000,
   "poster_bytes": 171219,
   "slug": "ghif",
-  "rating": null,
+  "rating": 2.6,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/ghif-film.png"
  },
  {
@@ -20576,7 +20576,7 @@
   "poster_height": 1000,
   "poster_bytes": 156674,
   "slug": "golden-time",
-  "rating": null,
+  "rating": 6.8,
   "logo_url": null
  },
  {
@@ -21814,7 +21814,7 @@
   "poster_height": 1000,
   "poster_bytes": 138703,
   "slug": "hakim-bashi",
-  "rating": null,
+  "rating": 6,
   "logo_url": null
  },
  {
@@ -22347,7 +22347,7 @@
   "poster_height": 1000,
   "poster_bytes": 146079,
   "slug": "harchi-to-begi",
-  "rating": null,
+  "rating": 1.4,
   "logo_url": null
  },
  {
@@ -22863,7 +22863,7 @@
   "poster_height": 1000,
   "poster_bytes": 205045,
   "slug": "hengameh",
-  "rating": null,
+  "rating": 6.1,
   "logo_url": null
  },
  {
@@ -24023,7 +24023,7 @@
   "poster_height": 300,
   "poster_bytes": 9756,
   "slug": "it-was-just-an-accident",
-  "rating": null,
+  "rating": 7.4,
   "logo_url": null
  },
  {
@@ -25005,7 +25005,7 @@
   "poster_height": 1000,
   "poster_bytes": 112234,
   "slug": "jasoos-bazi",
-  "rating": null,
+  "rating": 4.6,
   "logo_url": null
  },
  {
@@ -29892,7 +29892,7 @@
   "poster_height": 1000,
   "poster_bytes": 107575,
   "slug": "lavasan",
-  "rating": null,
+  "rating": 4.7,
   "logo_url": null
  },
  {
@@ -30074,7 +30074,7 @@
   "poster_height": 1000,
   "poster_bytes": 133781,
   "slug": "looti",
-  "rating": null,
+  "rating": 5.4,
   "logo_url": null
  },
  {
@@ -31379,7 +31379,7 @@
   "poster_height": 1000,
   "poster_bytes": 75191,
   "slug": "man-madaram",
-  "rating": null,
+  "rating": 1.5,
   "logo_url": null
  },
  {
@@ -32509,7 +32509,7 @@
   "poster_height": 1000,
   "poster_bytes": 148368,
   "slug": "mary-poppins",
-  "rating": null,
+  "rating": 7.8,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/mary-poppins-film.png"
  },
  {
@@ -32829,7 +32829,7 @@
   "poster_height": 1000,
   "poster_bytes": 104971,
   "slug": "maslakh",
-  "rating": null,
+  "rating": 2.6,
   "logo_url": null
  },
  {
@@ -35223,7 +35223,7 @@
   "poster_height": 1000,
   "poster_bytes": 107807,
   "slug": "mud-room",
-  "rating": null,
+  "rating": 5.3,
   "logo_url": null
  },
  {
@@ -35618,7 +35618,7 @@
   "poster_height": 1000,
   "poster_bytes": 133603,
   "slug": "najva",
-  "rating": null,
+  "rating": 1,
   "logo_url": null
  },
  {
@@ -36274,7 +36274,7 @@
   "poster_height": 1000,
   "poster_bytes": 140886,
   "slug": "nemat-nafti",
-  "rating": null,
+  "rating": 6.6,
   "logo_url": null
  },
  {
@@ -36798,7 +36798,7 @@
   "poster_height": 1000,
   "poster_bytes": 197836,
   "slug": "nim-vajabi",
-  "rating": null,
+  "rating": 5.3,
   "logo_url": null
  },
  {
@@ -36890,7 +36890,7 @@
   "poster_height": 1000,
   "poster_bytes": 121184,
   "slug": "nimeye-tarike-mah",
-  "rating": null,
+  "rating": 2,
   "logo_url": null
  },
  {
@@ -37775,7 +37775,7 @@
   "poster_height": 1000,
   "poster_bytes": 157843,
   "slug": "otomobil",
-  "rating": null,
+  "rating": 2.6,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/otomobil-film.png"
  },
  {
@@ -38024,7 +38024,7 @@
   "poster_height": 1000,
   "poster_bytes": 41171,
   "slug": "panaah",
-  "rating": null,
+  "rating": 6.4,
   "logo_url": null
  },
  {
@@ -38393,7 +38393,7 @@
   "poster_height": 1000,
   "poster_bytes": 229116,
   "slug": "papaya",
-  "rating": null,
+  "rating": 6.6,
   "logo_url": null
  },
  {
@@ -39161,7 +39161,7 @@
   "poster_height": 1000,
   "poster_bytes": 121439,
   "slug": "pashmaloo",
-  "rating": null,
+  "rating": 1.9,
   "logo_url": null
  },
  {
@@ -40968,7 +40968,7 @@
   "poster_height": 1000,
   "poster_bytes": 132511,
   "slug": "rahman-1400",
-  "rating": null,
+  "rating": 4.5,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/rahman-1400-film.png"
  },
  {
@@ -41419,7 +41419,7 @@
   "poster_height": 1000,
   "poster_bytes": 182823,
   "slug": "recep-ivedik-5",
-  "rating": null,
+  "rating": 3.5,
   "logo_url": null
  },
  {
@@ -41446,7 +41446,7 @@
   "poster_height": 1000,
   "poster_bytes": 222027,
   "slug": "recep-ivedik-6",
-  "rating": null,
+  "rating": 3.1,
   "logo_url": null
  },
  {
@@ -42217,7 +42217,7 @@
   "poster_height": 1000,
   "poster_bytes": 141813,
   "slug": "rowzanehe-omid",
-  "rating": null,
+  "rating": 3.7,
   "logo_url": null
  },
  {
@@ -47375,7 +47375,7 @@
   "poster_height": 1000,
   "poster_bytes": 148346,
   "slug": "shenavar",
-  "rating": null,
+  "rating": 3.6,
   "logo_url": null
  },
  {
@@ -47653,7 +47653,7 @@
   "poster_height": 1000,
   "poster_bytes": 147244,
   "slug": "shirin-va-farhad",
-  "rating": null,
+  "rating": 5.6,
   "logo_url": null
  },
  {
@@ -48223,7 +48223,7 @@
   "poster_height": 1000,
   "poster_bytes": 202230,
   "slug": "siccin-9",
-  "rating": null,
+  "rating": 3.6,
   "logo_url": null
  },
  {
@@ -50393,7 +50393,7 @@
   "poster_height": 1000,
   "poster_bytes": 123743,
   "slug": "talafi",
-  "rating": null,
+  "rating": 3,
   "logo_url": null
  },
  {
@@ -51364,7 +51364,7 @@
   "poster_height": 1000,
   "poster_bytes": 87542,
   "slug": "tehran-kenaret",
-  "rating": null,
+  "rating": 4.2,
   "logo_url": null
  },
  {
@@ -51772,7 +51772,7 @@
   "poster_height": 300,
   "poster_bytes": 13639,
   "slug": "the-man-who-became-a-horse",
-  "rating": null,
+  "rating": 6.1,
   "logo_url": null
  },
  {
@@ -51810,7 +51810,7 @@
   "poster_height": 300,
   "poster_bytes": 20176,
   "slug": "the-mr-leech",
-  "rating": null,
+  "rating": 4.1,
   "logo_url": null
  },
  {
@@ -52061,7 +52061,7 @@
   "poster_height": 1000,
   "poster_bytes": 123692,
   "slug": "toghrol",
-  "rating": null,
+  "rating": 5.3,
   "logo_url": null
  },
  {
@@ -52111,7 +52111,7 @@
   "poster_height": 1000,
   "poster_bytes": 144397,
   "slug": "tohfe-hend",
-  "rating": null,
+  "rating": 5.2,
   "logo_url": null
  },
  {
@@ -54682,7 +54682,7 @@
   "poster_height": 300,
   "poster_bytes": 11553,
   "slug": "zabet",
-  "rating": null,
+  "rating": 3.4,
   "logo_url": null
  },
  {
@@ -54985,7 +54985,7 @@
   "poster_height": 1000,
   "poster_bytes": 192501,
   "slug": "zakhmi",
-  "rating": null,
+  "rating": 6.5,
   "logo_url": null
  },
  {
@@ -55482,7 +55482,7 @@
   "poster_height": 1000,
   "poster_bytes": 144578,
   "slug": "zebun",
-  "rating": null,
+  "rating": 3.1,
   "logo_url": null
  },
  {
@@ -55649,7 +55649,7 @@
   "poster_height": 1000,
   "poster_bytes": 172473,
   "slug": "zendegi-dar-shahre-bozorg",
-  "rating": null,
+  "rating": 2.3,
   "logo_url": null
  },
  {
@@ -61951,7 +61951,7 @@
   "poster_height": 1000,
   "poster_bytes": 91866,
   "slug": "booye-baran",
-  "rating": null,
+  "rating": 1.8,
   "logo_url": null
  },
  {
@@ -64457,7 +64457,7 @@
   "poster_height": 1000,
   "poster_bytes": 91866,
   "slug": "darbandoon",
-  "rating": null,
+  "rating": 2.1,
   "logo_url": null
  },
  {
@@ -68545,7 +68545,7 @@
   "poster_height": 1000,
   "poster_bytes": 91866,
   "slug": "foghe-barnameh",
-  "rating": null,
+  "rating": 2.3,
   "logo_url": null
  },
  {
@@ -71557,7 +71557,7 @@
   "poster_height": 1000,
   "poster_bytes": 91866,
   "slug": "haft-ganj",
-  "rating": null,
+  "rating": 2.8,
   "logo_url": null
  },
  {
@@ -73256,7 +73256,7 @@
   "poster_height": 1000,
   "poster_bytes": 91866,
   "slug": "hoora",
-  "rating": null,
+  "rating": 1.7,
   "logo_url": null
  },
  {
@@ -84781,7 +84781,7 @@
   "poster_height": 1000,
   "poster_bytes": 91866,
   "slug": "r-man",
-  "rating": null,
+  "rating": 6.1,
   "logo_url": null
  },
  {
@@ -85683,7 +85683,7 @@
   "poster_height": 1000,
   "poster_bytes": 91866,
   "slug": "rooze-khoon",
-  "rating": null,
+  "rating": 1.6,
   "logo_url": null
  },
  {

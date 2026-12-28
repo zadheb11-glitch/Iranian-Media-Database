@@ -31,10 +31,8 @@ _Last updated: 2026-12-27 · آخرین به‌روزرسانی: ۶ دی ۱۴۰�
 | `catalog-index.json` | Light index for apps: slug, type, titles, categories, year, synopsis, rating, logo_url |
 | `iranian-media-archive.json` | Curated dataset (JSON): 149 Iranian films & series (100 films, 49 series) |
 | `iranian-media-archive.csv` | Same dataset as CSV (UTF-8) |
-| `catalog-metadata.json` | Raw catalog metadata |
 | `logos/` | Downloaded title logo images |
 | `logos-index.json` | Index of downloaded title logos |
-| `movies/`, `series/`, `people/`, `genres/`, `schemas/` | Structured data folders |
 
 ## Fields
 

@@ -104,7 +104,7 @@
   "category": null,
   "categories": [],
   "genre": [],
-  "year": null,
+  "year": 1401,
   "synopsis": "نویسنده‌ای که سال‌هاست در خانه‌ای متروک زندگی می‌کند، ناگهان با تهدید چهار مرد سیاه‌پوش روبه‌رو می‌شود: یا داستانی را که آن‌ها می‌خواهند بنویسد، یا ساعت ۱۱:۱۱ اتفاقی خواهد افتاد.",
   "synopsis_source": "catalog",
   "poster_file": "posters/film-11-11.jpg",
@@ -183,7 +183,7 @@
   "poster_bytes": 174684,
   "slug": "3-kam-habs",
   "rating": 6.3,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/3-kam-habs-film.png"
  },
  {
   "title_fa": "چهل سالگی",
@@ -205,8 +205,8 @@
   "poster_height": 1000,
   "poster_bytes": 148199,
   "slug": "40-salegi",
-  "rating": null,
-  "logo_url": null
+  "rating": 5.5,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/40-salegi-film.png"
  },
  {
   "title_fa": "چهارشنبه سوری",
@@ -261,7 +261,7 @@
   "genre": [
    "Drama Iranian Movie"
   ],
-  "year": null,
+  "year": 1386,
   "synopsis": "زندگی زنی در گذر سی سال و رویدادهای گوناگونی که در این مسیر تجربه می‌کند، روایت می‌شود.",
   "synopsis_source": "catalog",
   "poster_file": "posters/film-a-hundred-years-to-these-years.jpg",
@@ -293,7 +293,7 @@
   "poster_height": 1000,
   "poster_bytes": 97908,
   "slug": "aameh-pasand",
-  "rating": null,
+  "rating": 5.4,
   "logo_url": null
  },
  {
@@ -504,7 +504,7 @@
   "poster_height": 1000,
   "poster_bytes": 171129,
   "slug": "abajan",
-  "rating": null,
+  "rating": 6,
   "logo_url": null
  },
  {
@@ -527,7 +527,7 @@
   "poster_height": 1000,
   "poster_bytes": 145482,
   "slug": "abi",
-  "rating": null,
+  "rating": 4.5,
   "logo_url": null
  },
  {
@@ -574,7 +574,7 @@
   "poster_bytes": 217743,
   "slug": "abi-roshan",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/abi-roshan-film.png"
  },
  {
   "title_fa": "آبجی",
@@ -637,9 +637,9 @@
    "Family Iranian Movie",
    "Drama Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1400,
+  "synopsis": "نادر همراه دوست ساده‌دلش مسعود، برای رسیدن به دختر مورد علاقه‌اش ناخواسته به گروهی خلافکار می‌پیوندد. این تصمیم آن‌ها را درگیر ماجراهایی تازه و پرخطر می‌کند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-abnabat.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -692,7 +692,7 @@
   "poster_height": 1000,
   "poster_bytes": 111456,
   "slug": "abo-atash",
-  "rating": null,
+  "rating": 6.1,
   "logo_url": null
  },
  {
@@ -785,7 +785,7 @@
   "poster_bytes": 174043,
   "slug": "adam-bash",
   "rating": 4.6,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/adam-bash-film.png"
  },
  {
   "title_fa": "آدم فروش",
@@ -846,7 +846,7 @@
   "genre": [
    "Action Iranian Movie"
   ],
-  "year": null,
+  "year": 1388,
   "synopsis": "روان‌شناس پزشکی قانونی پرونده نامزد دوست قدیمی‌اش را که متهم به قتل است بررسی می‌کند و درمی‌یابد اعتراف‌های زن حاصل توهم و نقشه‌ای برای پنهان‌کردن حقیقت است.",
   "synopsis_source": "catalog",
   "poster_file": "posters/film-adamkosh.jpg",
@@ -856,7 +856,7 @@
   "poster_bytes": 105231,
   "slug": "adamkosh",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/adamkosh-film.png"
  },
  {
   "title_fa": "عادت نمی کنیم",
@@ -901,7 +901,7 @@
   "poster_height": 1000,
   "poster_bytes": 146294,
   "slug": "afee",
-  "rating": null,
+  "rating": 5.5,
   "logo_url": null
  },
  {
@@ -1154,7 +1154,7 @@
   "poster_height": 1000,
   "poster_bytes": 170770,
   "slug": "aghaye-haft-rang",
-  "rating": null,
+  "rating": 6.5,
   "logo_url": null
  },
  {
@@ -1246,8 +1246,8 @@
   "poster_height": 1000,
   "poster_bytes": 204268,
   "slug": "aghaye-shans",
-  "rating": null,
-  "logo_url": null
+  "rating": 7.7,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/aghaye-shans-film.png"
  },
  {
   "title_fa": "آقای زالو",
@@ -1297,7 +1297,7 @@
   "poster_bytes": 167850,
   "slug": "aghoosh-baz",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/aghoosh-baz-film.png"
  },
  {
   "title_fa": "عقرب",
@@ -1319,8 +1319,8 @@
   "poster_height": 1000,
   "poster_bytes": 151402,
   "slug": "aghrab",
-  "rating": null,
-  "logo_url": null
+  "rating": 4.8,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/aghrab-film.png"
  },
  {
   "title_fa": "آه سرد",
@@ -1346,7 +1346,7 @@
   "poster_height": 1000,
   "poster_bytes": 197574,
   "slug": "ah-sard",
-  "rating": null,
+  "rating": 7.2,
   "logo_url": null
  },
  {
@@ -1369,8 +1369,8 @@
   "poster_height": 1000,
   "poster_bytes": 190689,
   "slug": "ahange-donafareh",
-  "rating": null,
-  "logo_url": null
+  "rating": 2.6,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/ahange-donafareh-film.png"
  },
  {
   "title_fa": "احمد",
@@ -1507,8 +1507,8 @@
   "poster_height": 1000,
   "poster_bytes": 121586,
   "slug": "akhar-bazi",
-  "rating": null,
-  "logo_url": null
+  "rating": 4.9,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/akhar-bazi-film.png"
  },
  {
   "title_fa": "آخر اسفالت",
@@ -1569,9 +1569,9 @@
   "genre": [
    "Social Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1401,
+  "synopsis": "این مستند داستانی در شش پرده به زندگی ورزشی و هنری علی انصاریان و مرگ ناگهانی او می‌پردازد و روایت دوستانش را از حواشی زندگی‌اش بازگو می‌کند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-akharin-gharar.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -1870,8 +1870,8 @@
   "poster_height": 1000,
   "poster_bytes": 151756,
   "slug": "al",
-  "rating": null,
-  "logo_url": null
+  "rating": 3.7,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/al-film.png"
  },
  {
   "title_fa": "علف‌های هرز",
@@ -2006,16 +2006,16 @@
   "category": null,
   "categories": [],
   "genre": [],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1379,
+  "synopsis": "دنی از انگلستان برای جشنواره سینمایی به اصفهان می‌آید و در آنجا با علی، که او هم برای جشنواره آمده، هم‌اتاق می‌شود.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-ali-va-donya.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
   "poster_height": 1000,
   "poster_bytes": 176108,
   "slug": "ali-va-donya",
-  "rating": null,
+  "rating": 4.3,
   "logo_url": null
  },
  {
@@ -2094,9 +2094,9 @@
   "category": null,
   "categories": [],
   "genre": [],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1373,
+  "synopsis": "خانم بزرگ می‌خواهد گردنبندی گران‌قیمت را به نوه‌اش بدهد، اما دختر و پسرش که با این تصمیم مخالف‌اند نقشه دزدیدن آن را می‌کشند. در این راه با آدم‌ها و عروسک‌های عجیبی روبه‌رو می‌شوند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-alo-alo-man-jojoam.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -2266,7 +2266,7 @@
   "poster_height": 1000,
   "poster_bytes": 140666,
   "slug": "an-sooye-meh",
-  "rating": null,
+  "rating": 6.4,
   "logo_url": null
  },
  {
@@ -2330,9 +2330,9 @@
   "genre": [
    "Social Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1399,
+  "synopsis": "در انبار ضایعاتی که کارگران غیرقانونی افغانستانی در آن کار می‌کنند، قتلی رخ می‌دهد. این اتفاق همه کارگران را با بحرانی جدی روبه‌رو می‌کند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-anbaar.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -2514,7 +2514,7 @@
   "category": null,
   "categories": [],
   "genre": [],
-  "year": null,
+  "year": 1403,
   "synopsis": "ابی و ولی، دو عتیقه‌فروش، در رکود بازار عتیقه پس از انقلاب روزگار می‌گذرانند تا اینکه پیدا شدن صندوق نذری پر از پول در یک زیارتگاه، مسیر زندگی‌شان را عوض می‌کند.",
   "synopsis_source": "catalog",
   "poster_file": "posters/film-antique.jpg",
@@ -3504,7 +3504,7 @@
   "poster_bytes": 187566,
   "slug": "asemaane-gharb",
   "rating": 7.7,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/asemaane-gharb-film.png"
  },
  {
   "title_fa": "آسمان پر ستاره",
@@ -3695,8 +3695,8 @@
   "poster_height": 1000,
   "poster_bytes": 146650,
   "slug": "ashk-va-sokot",
-  "rating": null,
-  "logo_url": null
+  "rating": 2.8,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/ashk-va-sokot-film.png"
  },
  {
   "title_fa": "اشکان انگشتر متبرک",
@@ -3832,9 +3832,9 @@
    "Social Iranian Movie",
    "Drama Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1403,
+  "synopsis": "این مستند گروهی از زنان محله سبلان تهران را نشان می‌دهد که دور هم جمع شده‌اند. آن‌ها از زنان باردار و مادرانی که تازه زایمان کرده‌اند حمایت می‌کنند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-ashti-konan.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -3956,8 +3956,8 @@
   "poster_height": 1000,
   "poster_bytes": 193951,
   "slug": "asre-yakhbandan",
-  "rating": null,
-  "logo_url": null
+  "rating": 6.1,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/asre-yakhbandan-film.png"
  },
  {
   "title_fa": "استیگمات",
@@ -4150,7 +4150,7 @@
   "poster_height": 1000,
   "poster_bytes": 162150,
   "slug": "atish-bazi",
-  "rating": null,
+  "rating": 4.2,
   "logo_url": null
  },
  {
@@ -4597,7 +4597,7 @@
   "poster_height": 1000,
   "poster_bytes": 183699,
   "slug": "avazeh-ghou",
-  "rating": null,
+  "rating": 6.8,
   "logo_url": null
  },
  {
@@ -4797,9 +4797,9 @@
   "genre": [
    "Family Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1403,
+  "synopsis": "در یک مهمانی شبانه، پول‌های صاحب‌خانه دزدیده می‌شود و او درها را قفل می‌کند تا مهمان‌ها نتوانند بیرون بروند؛ همین کار مهمانی را به درگیری می‌کشاند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-az-raghs-ta-jonoon.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -5020,7 +5020,7 @@
    "Social Iranian Movie",
    "Drama Iranian Movie"
   ],
-  "year": null,
+  "year": 1395,
   "synopsis": "مگی، زنی از طبقه‌ای فقیر، مربی سخت‌گیر بوکس فرانکی را متقاعد می‌کند تا او را برای قهرمانی آموزش دهد. رابطهٔ پدر و دختری‌گونهٔ آن‌ها در مسیر موفقیت مگی عمیق می‌شود، اما حادثه‌ای در رینگ زندگی هر دو را دگرگون می‌کند.",
   "synopsis_source": "catalog",
   "poster_file": "posters/film-aziz-million-dollari.jpg",
@@ -5029,7 +5029,7 @@
   "poster_height": 1000,
   "poster_bytes": 158587,
   "slug": "aziz-million-dollari",
-  "rating": null,
+  "rating": 3,
   "logo_url": null
  },
  {
@@ -5181,9 +5181,9 @@
   "genre": [
    "Animation"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1402,
+  "synopsis": "ببعی همیشه مجلات جغد قهرمان درباره پرواز را می‌خواند و آرزو دارد مثل پرنده‌ها به آسمان برود. این انیمیشن تلاش او برای رسیدن به رویای پرواز را دنبال می‌کند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-babaei-ghahraman.jpg",
   "poster_source": "catalog",
   "poster_width": 555,
@@ -5852,7 +5852,7 @@
   "poster_height": 1000,
   "poster_bytes": 111764,
   "slug": "baj-khor",
-  "rating": null,
+  "rating": 4.3,
   "logo_url": null
  },
  {
@@ -6781,9 +6781,9 @@
    "Family Iranian Movie",
    "Drama Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1397,
+  "synopsis": "جوان مسیحی محکوم به اعدام، در شب اجرای حکم درخواست می‌کند پدر روحانی برای انجام مراسم مذهبی به دیدنش بیاید.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-bazgasht.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -7109,7 +7109,7 @@
   "genre": [
    "Action Iranian Movie"
   ],
-  "year": null,
+  "year": 1401,
   "synopsis": "مردی متهم به قتل ادعا می‌کند قصد نجات مقتول را داشته اما خود به قاتل او بدل شده است و در بازسازی صحنه، روایتش میان دروغ در جزئیات و حقیقت در کلیت در نوسان است.",
   "synopsis_source": "catalog",
   "poster_file": "posters/film-bazsazi.jpg",
@@ -7142,7 +7142,7 @@
   "poster_bytes": 112479,
   "slug": "be-kaboudie-yas",
   "rating": 4.8,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/be-kaboudie-yas-film.png"
  },
  {
   "title_fa": "به خاطر همه چیز",
@@ -7232,7 +7232,7 @@
   "genre": [
    "Action Iranian Movie"
   ],
-  "year": null,
+  "year": 1396,
   "synopsis": "پدر و پسری خلبان با هواپیمای ترابری ایرانی محموله‌ای بشردوستانه به سوریه می‌برند و در آنجا گرفتار تروریست‌های داعش می‌شوند.",
   "synopsis_source": "catalog",
   "poster_file": "posters/film-be-vaght-sham.jpg",
@@ -7241,7 +7241,7 @@
   "poster_height": 1000,
   "poster_bytes": 242342,
   "slug": "be-vaght-sham",
-  "rating": null,
+  "rating": 5.3,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/be-vaght-sham-film.png"
  },
  {
@@ -7268,7 +7268,7 @@
   "poster_height": 1000,
   "poster_bytes": 193460,
   "slug": "be-vaghte-khomari",
-  "rating": null,
+  "rating": 4.8,
   "logo_url": null
  },
  {
@@ -7429,7 +7429,7 @@
   "poster_height": 1000,
   "poster_bytes": 162626,
   "slug": "beheshte-penhan",
-  "rating": null,
+  "rating": 5,
   "logo_url": null
  },
  {
@@ -8132,7 +8132,7 @@
   "poster_bytes": 102747,
   "slug": "bia-ba-man",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/bia-ba-man-film.png"
  },
  {
   "title_fa": "بی بدن",
@@ -8177,8 +8177,8 @@
   "poster_height": 1000,
   "poster_bytes": 153974,
   "slug": "bibi-chalcheleh",
-  "rating": null,
-  "logo_url": null
+  "rating": 6.8,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/bibi-chalcheleh-film.png"
  },
  {
   "title_fa": "بیچهاره ها",
@@ -8271,7 +8271,7 @@
   "poster_height": 1000,
   "poster_bytes": 132271,
   "slug": "bidarie-royaha",
-  "rating": null,
+  "rating": 5.4,
   "logo_url": null
  },
  {
@@ -8285,17 +8285,17 @@
   "genre": [
    "Drama Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1392,
+  "synopsis": "زوج جوانی در انتظار تولد فرزندشان هستند که ورود خواهر ناتنی زن، با آشفتگی‌هایش آرامش زندگی آن‌ها را به هم می‌ریزد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-biganeh.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
   "poster_height": 1000,
   "poster_bytes": 127093,
   "slug": "biganeh",
-  "rating": null,
-  "logo_url": null
+  "rating": 5.1,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/biganeh-film.png"
  },
  {
   "title_fa": "بی‌قرار",
@@ -8308,9 +8308,9 @@
   "genre": [
    "Drama Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1373,
+  "synopsis": "حسین در آستانه ازدواج با دختر‌دایی‌اش می‌فهمد پسرش رضا زنده است و نزد بهترین دوستش احمد و همسر او زندگی می‌کند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-bigharar.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -8404,7 +8404,7 @@
   "genre": [
    "Social Iranian Movie"
   ],
-  "year": null,
+  "year": 1398,
   "synopsis": "خانواده‌ای در جامعه‌ای رو به فروپاشی تلاش می‌کند به هم نزدیک‌تر شود، اما هر کوششی اعضایش را از هم دورتر می‌کند. مرگی تلخ سرانجام آن‌ها را در تنهایی و سرگردانی پراکنده می‌کند.",
   "synopsis_source": "catalog",
   "poster_file": "posters/film-bimarieh-khanevadeye-mim.jpg",
@@ -8530,7 +8530,7 @@
   "poster_height": 1000,
   "poster_bytes": 133605,
   "slug": "boghz",
-  "rating": null,
+  "rating": 5.5,
   "logo_url": null
  },
  {
@@ -10028,8 +10028,8 @@
   "poster_height": 1000,
   "poster_bytes": 175183,
   "slug": "chaharshanbeh",
-  "rating": null,
-  "logo_url": null
+  "rating": 5.9,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/chaharshanbeh-film.png"
  },
  {
   "title_fa": "چهارشنبه سوری",
@@ -10144,7 +10144,7 @@
   "poster_bytes": 140418,
   "slug": "chand-kilo-khorma-baraye-marasem-tadfin",
   "rating": 5.2,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/chand-kilo-khorma-baraye-marasem-tadfin-film.png"
  },
  {
   "title_fa": "چند میگیری گزیه کنی 1",
@@ -10414,7 +10414,7 @@
    "Social Iranian Movie",
    "Drama Iranian Movie"
   ],
-  "year": null,
+  "year": 1388,
   "synopsis": "سیروس و جمشید، دو باجناق و دوست قدیمی، با سرمایه‌ای کلان وارد تجارت و واردات کالا می‌شوند. مرگ ناگهانی سیروس در آغاز راه، جمشید را با بدهی‌ها و گرفتاری‌های پیش‌بینی‌نشده تنها می‌گذارد.",
   "synopsis_source": "catalog",
   "poster_file": "posters/film-cheghadr-vaght-dari.jpg",
@@ -10792,7 +10792,7 @@
   "poster_bytes": 136825,
   "slug": "choon-abr-dar-baharan",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/choon-abr-dar-baharan-film.png"
  },
  {
   "title_fa": "سینما سینماست",
@@ -10958,7 +10958,7 @@
   "poster_height": 1000,
   "poster_bytes": 168484,
   "slug": "coktel-molotof",
-  "rating": null,
+  "rating": 4,
   "logo_url": null
  },
  {
@@ -11194,7 +11194,7 @@
   "poster_height": 1000,
   "poster_bytes": 162016,
   "slug": "columbus",
-  "rating": null,
+  "rating": 4.1,
   "logo_url": null
  },
  {
@@ -11217,7 +11217,7 @@
   "poster_height": 1000,
   "poster_bytes": 158344,
   "slug": "coma",
-  "rating": null,
+  "rating": 5.5,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/coma-film.png"
  },
  {
@@ -12212,7 +12212,7 @@
   "genre": [
    "Social Iranian Movie"
   ],
-  "year": null,
+  "year": 1393,
   "synopsis": "مستندی درباره آمنه بهرامی و پیامدهای اسیدپاشی بر زندگی اوست که با حضور چهره‌های هنری و ورزشی، از زشتی و تبعات یک اقدام نسنجیده و احساسی می‌گوید.",
   "synopsis_source": "catalog",
   "poster_file": "posters/film-darbareh-ameneh.jpg",
@@ -12549,7 +12549,7 @@
   "poster_height": 1000,
   "poster_bytes": 116612,
   "slug": "dast-haye-alude",
-  "rating": null,
+  "rating": 5,
   "logo_url": null
  },
  {
@@ -12698,7 +12698,7 @@
   "poster_bytes": 135377,
   "slug": "davandeye-zamin",
   "rating": 4.2,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/davandeye-zamin-film.png"
  },
  {
   "title_fa": "دعوت",
@@ -13253,7 +13253,7 @@
   "poster_height": 1000,
   "poster_bytes": 250397,
   "slug": "derakhtegerdu",
-  "rating": null,
+  "rating": 7.5,
   "logo_url": null
  },
  {
@@ -13370,7 +13370,7 @@
   "poster_height": 1000,
   "poster_bytes": 188800,
   "slug": "didar",
-  "rating": null,
+  "rating": 7.6,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/didar-film.png"
  },
  {
@@ -13393,8 +13393,8 @@
   "poster_height": 1000,
   "poster_bytes": 186476,
   "slug": "didebaan",
-  "rating": null,
-  "logo_url": null
+  "rating": 7,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/didebaan-film.png"
  },
  {
   "title_fa": "دیگری",
@@ -13773,7 +13773,7 @@
   "poster_height": 1000,
   "poster_bytes": 263840,
   "slug": "do-roye-sekeh",
-  "rating": null,
+  "rating": 6.2,
   "logo_url": null
  },
  {
@@ -14053,7 +14053,7 @@
   "poster_height": 1000,
   "poster_bytes": 196634,
   "slug": "dom-sorkh-ha",
-  "rating": null,
+  "rating": 3.2,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/dom-sorkh-ha-film.png"
  },
  {
@@ -14368,7 +14368,7 @@
   "poster_height": 1000,
   "poster_bytes": 139648,
   "slug": "dorsazh",
-  "rating": null,
+  "rating": 5.6,
   "logo_url": null
  },
  {
@@ -14448,7 +14448,7 @@
   "poster_bytes": 143202,
   "slug": "dostan",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/dostan-film.png"
  },
  {
   "title_fa": "دوچ",
@@ -14516,7 +14516,7 @@
   "poster_height": 1000,
   "poster_bytes": 205687,
   "slug": "dozd-arosak-ha",
-  "rating": null,
+  "rating": 6.3,
   "logo_url": null
  },
  {
@@ -15081,7 +15081,7 @@
   "poster_height": 1000,
   "poster_bytes": 181512,
   "slug": "ejare-neshinha",
-  "rating": null,
+  "rating": 7.7,
   "logo_url": null
  },
  {
@@ -15177,7 +15177,7 @@
   "poster_height": 1000,
   "poster_bytes": 149304,
   "slug": "ekhraji-ha-3",
-  "rating": null,
+  "rating": 2.4,
   "logo_url": null
  },
  {
@@ -15243,7 +15243,7 @@
    "Family Iranian Movie",
    "Drama Iranian Movie"
   ],
-  "year": null,
+  "year": 1399,
   "synopsis": "هفت مسافر یک ون در جاده شهداد به کرمان درمی‌یابند یکی از همسفرانشان مرده است و کشف پول همراه جسد، آنان را بر سر دوراهی اخلاقی قرار می‌دهد.",
   "synopsis_source": "catalog",
   "poster_file": "posters/film-elate-marg-namalom.jpg",
@@ -15252,8 +15252,8 @@
   "poster_height": 1000,
   "poster_bytes": 179048,
   "slug": "elate-marg-namalom",
-  "rating": null,
-  "logo_url": null
+  "rating": 7.3,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/elate-marg-namalom-film.png"
  },
  {
   "title_fa": "ایلیا جستجوی قهرمان",
@@ -15373,7 +15373,7 @@
   "poster_height": 1000,
   "poster_bytes": 118493,
   "slug": "emroz",
-  "rating": null,
+  "rating": 6.1,
   "logo_url": null
  },
  {
@@ -15396,7 +15396,7 @@
   "poster_height": 1000,
   "poster_bytes": 132846,
   "slug": "emshab-shabe-mahtabeh",
-  "rating": null,
+  "rating": 4.3,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/emshab-shabe-mahtabeh-film.png"
  },
  {
@@ -15442,7 +15442,7 @@
   "poster_height": 1000,
   "poster_bytes": 116235,
   "slug": "enekas",
-  "rating": null,
+  "rating": 4.4,
   "logo_url": null
  },
  {
@@ -15991,7 +15991,7 @@
   "poster_bytes": 154289,
   "slug": "entehaye-ghodrat",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/entehaye-ghodrat-film.png"
  },
  {
   "title_fa": "انتها خیابان هشتم",
@@ -16514,7 +16514,7 @@
   "poster_height": 1000,
   "poster_bytes": 127579,
   "slug": "eteraz",
-  "rating": null,
+  "rating": 6.1,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/eteraz-film.png"
  },
  {
@@ -16697,9 +16697,9 @@
   "genre": [
    "Comedy Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1392,
+  "synopsis": "پدر خانواده وصیت کرده اول دختر بزرگ‌تر، مینا، ازدواج کند و بعد نوبت به مینو برسد. مینو دنبال راهی برای ازدواج خودش می‌گردد تا اینکه اتفاقی تازه شرایط را عوض می‌کند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-ezdevaje-mashroot.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -17338,9 +17338,9 @@
   "genre": [
    "Action Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1363,
+  "synopsis": "علی که از زندگی‌اش راضی نیست، با شروع جنگ ایران و عراق می‌خواهد به خارج برود، اما مدتی بعد به دلیل بیکاری به ایران برمی‌گردد. او می‌فهمد پدرش به جبهه رفته و تصمیم می‌گیرد دنبال او برود.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-ferar.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -17348,7 +17348,7 @@
   "poster_bytes": 135696,
   "slug": "ferar",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/ferar-film.png"
  },
  {
   "title_fa": "فرشته فراری",
@@ -18311,7 +18311,7 @@
   "category": null,
   "categories": [],
   "genre": [],
-  "year": null,
+  "year": 1403,
   "synopsis": "کشفیات انقلابی گالیله نظم آسمانی و زمینی کلیسا را به هم می‌ریزد، اما برشت او را نه در برج عاج علم، بلکه در کشاکش ترس از اندیشه‌های زمانه و آرمان‌گرایی افراطی خودش نشان می‌دهد.",
   "synopsis_source": "catalog",
   "poster_file": "posters/film-galilei.jpg",
@@ -18573,7 +18573,7 @@
   "poster_height": 1000,
   "poster_bytes": 80051,
   "slug": "gav",
-  "rating": null,
+  "rating": 7.9,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/gav-film.png"
  },
  {
@@ -19045,16 +19045,16 @@
   "genre": [
    "Social Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1400,
+  "synopsis": "بازگشت مرتضی به شهرش پس از مدت‌ها و ورود دختری جوان، رفاقت دیرینه او و دوستش را به چالش می‌کشد؛ در این میان عشق و خیانت در انتظار اوست.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-ghadeghan.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
   "poster_height": 1000,
   "poster_bytes": 181602,
   "slug": "ghadeghan",
-  "rating": null,
+  "rating": 4.9,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/ghadeghan-film.png"
  },
  {
@@ -19078,7 +19078,7 @@
   "poster_bytes": 134629,
   "slug": "ghaedeh-bazi",
   "rating": 5.1,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/ghaedeh-bazi-film.png"
  },
  {
   "title_fa": "قفس طلایی",
@@ -19474,7 +19474,7 @@
   "poster_bytes": 181339,
   "slug": "ghararemon-park-shahr",
   "rating": 5.0,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/ghararemon-park-shahr-film.png"
  },
  {
   "title_fa": "قارچ سمی",
@@ -19796,7 +19796,7 @@
    "Social Iranian Movie",
    "Drama Iranian Movie"
   ],
-  "year": null,
+  "year": 1394,
   "synopsis": "غزاله، زنی ثروتمند و تنها، همراه خدمتکار و دو دختر جوان در ویلایی زندگی آرامی دارد؛ ورود مردی به زندگی آنان مسیر سرنوشتشان را تغییر می‌دهد.",
   "synopsis_source": "catalog",
   "poster_file": "posters/film-ghazaleh.jpg",
@@ -19819,7 +19819,7 @@
   "genre": [
    "Drama Iranian Movie"
   ],
-  "year": null,
+  "year": 1359,
   "synopsis": "سید، مردی مذهبی و خوش‌نام در محل، مدام از سوی همسایه‌اش که ساواکی است آزار می‌بیند تا اینکه درگیری آن‌ها به مرگ هر دو می‌انجامد.",
   "synopsis_source": "catalog",
   "poster_file": "posters/film-ghedis.jpg",
@@ -19855,7 +19855,7 @@
   "poster_height": 1000,
   "poster_bytes": 127001,
   "slug": "ghermez",
-  "rating": null,
+  "rating": 6.4,
   "logo_url": null
  },
  {
@@ -20128,7 +20128,7 @@
    "Comedy Iranian Movie",
    "Social Iranian Movie"
   ],
-  "year": null,
+  "year": 1403,
   "synopsis": "قیف، موجودی فرازمینی از سیاره هیرکانی، از دوران ساسانیان در زمین به دنبال همسر می‌گردد، اما هیچ زنی پس از روبه‌رو شدن با حقیقت او حاضر به ازدواجش نمی‌شود. او به سراغ عشق قدیمی‌اش ملوک می‌رود که ۴۵ سال پیش در روز عروسی رهایش کرده بود و دشمنان قبیله‌اش نیز در کمین او هستند.",
   "synopsis_source": "catalog",
   "poster_file": "posters/film-ghif.jpg",
@@ -20289,7 +20289,7 @@
   "genre": [
    "Drama Iranian Movie"
   ],
-  "year": null,
+  "year": 1383,
   "synopsis": "شوهر آهو، زن ماهیگیر روستا، از دریا بازنمی‌گردد و سنت روستا او را وادار می‌کند پس از دوره‌ای انزوا با مرد دیگری ازدواج کند. ورود مهندسی جوان که قصد ساخت هتل در منطقه را دارد، آهو را به این باور می‌رساند که سرنوشتش از پیش نوشته نشده است.",
   "synopsis_source": "catalog",
   "poster_file": "posters/film-ghorub-shod-bia.jpg",
@@ -20367,7 +20367,7 @@
   "poster_height": 1000,
   "poster_bytes": 203036,
   "slug": "gilaneh",
-  "rating": null,
+  "rating": 6.7,
   "logo_url": null
  },
  {
@@ -20853,7 +20853,7 @@
   "poster_bytes": 127999,
   "slug": "gonjeshko-ghanari",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/gonjeshko-ghanari-film.png"
  },
  {
   "title_fa": "گورکن",
@@ -20866,9 +20866,9 @@
   "genre": [
    "Drama Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1401,
+  "synopsis": "وقتی اهالی روستا برای عروسی خیرآبادی‌ها روستا را خالی می‌کنند، مش‌غفور تنها در غسالخانه می‌ماند. آوردن جنازه حاج‌عابدینی توسط پسرانش، او را با اتفاقی روبه‌رو می‌کند که همه‌چیز را تغییر می‌دهد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-goorkan.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -21119,17 +21119,17 @@
   "genre": [
    "Action Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1374,
+  "synopsis": "شاهین صفاری پدرش را که تومور مغزی دارد برای استراحت به شمال می‌فرستد. آشنایی او در آنجا با فرزانه، معلم بازنشسته، بر اخلاق و رفتارش تأثیر می‌گذارد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-goriz-az-marg.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
   "poster_height": 1000,
   "poster_bytes": 146660,
   "slug": "goriz-az-marg",
-  "rating": null,
-  "logo_url": null
+  "rating": 4.4,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/goriz-az-marg-film.png"
  },
  {
   "title_fa": "گروهبان",
@@ -21405,7 +21405,7 @@
   "poster_bytes": 154237,
   "slug": "hadeseh-dar-kandovaan",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/hadeseh-dar-kandovaan-film.png"
  },
  {
   "title_fa": "هفت بهار نارنج",
@@ -22048,7 +22048,7 @@
   "poster_height": 1000,
   "poster_bytes": 123690,
   "slug": "hame-dokhtarane-man",
-  "rating": null,
+  "rating": 4.8,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/hame-dokhtarane-man-film.png"
  },
  {
@@ -22190,7 +22190,7 @@
   "poster_height": 1000,
   "poster_bytes": 188867,
   "slug": "hamon",
-  "rating": null,
+  "rating": 7.9,
   "logo_url": null
  },
  {
@@ -22329,7 +22329,7 @@
   "poster_bytes": 127687,
   "slug": "haraas",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/haraas-film.png"
  },
  {
   "title_fa": "هرچی تو بگی",
@@ -22338,7 +22338,7 @@
   "category": null,
   "categories": [],
   "genre": [],
-  "year": null,
+  "year": 1402,
   "synopsis": "فرزندان و دامادها و عروس‌های طمع‌کار سالارخان نقشه می‌کشند او را به خانهٔ سالمندان بفرستند تا اموالش را تصاحب کنند، اما نوه‌های زیرک او متوجه نقشه شده و برای نجات پدربزرگشان طرح‌هایی عجیب و پرماجرا می‌چینند.",
   "synopsis_source": "catalog",
   "poster_file": "posters/film-harchi-to-begi.jpg",
@@ -22485,7 +22485,7 @@
   "poster_height": 1000,
   "poster_bytes": 110435,
   "slug": "harim-mehrvarzi",
-  "rating": null,
+  "rating": 4.9,
   "logo_url": null
  },
  {
@@ -22509,7 +22509,7 @@
   "poster_bytes": 169650,
   "slug": "harime-shaksi",
   "rating": 5.0,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/harime-shaksi-film.png"
  },
  {
   "title_fa": "هارمونی",
@@ -22699,7 +22699,7 @@
   "poster_bytes": 93990,
   "slug": "havoo",
   "rating": 4.8,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/havoo-film.png"
  },
  {
   "title_fa": "حیات",
@@ -22791,7 +22791,7 @@
   "poster_bytes": 194111,
   "slug": "hekayate-an-marde-khoshbakht",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/hekayate-an-marde-khoshbakht-film.png"
  },
  {
   "title_fa": "هلن",
@@ -22877,9 +22877,9 @@
   "genre": [
    "Action Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1381,
+  "synopsis": "سرگرد تیموری به دستور مافوقش مأمور کشتن یک سرهنگ کماندو می‌شود و پس از انجام مأموریت دستگیر می‌گردد. او در بازداشتگاه با هاشم قمی، از مخالفان رژیم، هم‌سلول می‌شود تا از او اطلاعات تازه‌ای به دست آورد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-herfei.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -23411,7 +23411,7 @@
   "poster_height": 1000,
   "poster_bytes": 169305,
   "slug": "hotel-karten",
-  "rating": null,
+  "rating": 4.9,
   "logo_url": null
  },
  {
@@ -23668,8 +23668,8 @@
   "poster_height": 1000,
   "poster_bytes": 150335,
   "slug": "inja-cheraghi-roshan-ast",
-  "rating": null,
-  "logo_url": null
+  "rating": 5.5,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/inja-cheraghi-roshan-ast-film.png"
  },
  {
   "title_fa": "انشالله میشه",
@@ -24197,7 +24197,7 @@
    "Social Iranian Movie",
    "Drama Iranian Movie"
   ],
-  "year": null,
+  "year": 1391,
   "synopsis": "مردی ساده که نگهبان است، به اشتباه با یک فرماندهٔ جنگ گرفته می‌شود. این جابه‌جایی ناخواسته او را وارد موقعیت‌های طنز و پیش‌بینی‌نشده‌ای می‌کند.",
   "synopsis_source": "catalog",
   "poster_file": "posters/film-ja-be-ja.jpg",
@@ -24206,7 +24206,7 @@
   "poster_height": 1000,
   "poster_bytes": 151198,
   "slug": "ja-be-ja",
-  "rating": null,
+  "rating": 4,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/ja-be-ja-film.png"
  },
  {
@@ -24426,7 +24426,7 @@
   "poster_bytes": 135325,
   "slug": "jade-shahriyar",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/jade-shahriyar-film.png"
  },
  {
   "title_fa": "جاده خاکی",
@@ -24795,7 +24795,7 @@
   "poster_height": 1000,
   "poster_bytes": 173200,
   "slug": "jange-naftkesh-ha",
-  "rating": null,
+  "rating": 5,
   "logo_url": null
  },
  {
@@ -24841,7 +24841,7 @@
   "poster_height": 1000,
   "poster_bytes": 168819,
   "slug": "janjal-bozorg",
-  "rating": null,
+  "rating": 4,
   "logo_url": null
  },
  {
@@ -25238,9 +25238,9 @@
    "Social Iranian Movie",
    "Drama Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1392,
+  "synopsis": "علی، پسربچه‌ای بازیگوش، نزدیک عید از مادرش پول خرید لباس می‌گیرد، اما در راه پول را گم می‌کند و درگیر اتفاق‌هایی هیجان‌انگیز می‌شود.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-jeloye-cheshm.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -25492,7 +25492,7 @@
   "poster_bytes": 112131,
   "slug": "joojeh-tighi",
   "rating": 7.7,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/joojeh-tighi-film.png"
  },
  {
   "title_fa": "جوجه ها اخر پاییز جیغ میکشند",
@@ -25680,9 +25680,9 @@
   "genre": [
    "Action Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1368,
+  "synopsis": "عبدالله، ماهیگیر جوان، با کاروان همسر حاکم همراه می‌شود و مأمور محافظت از صندوقچه جواهرات او می‌شود، در حالی که جادوگری به نام هرماس در پی فریب او و ربودن صندوقچه است.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-jostojogar.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -25783,8 +25783,8 @@
   "poster_height": 1000,
   "poster_bytes": 191393,
   "slug": "kaj-pileh",
-  "rating": null,
-  "logo_url": null
+  "rating": 3.1,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/kaj-pileh-film.png"
  },
  {
   "title_fa": "کژال",
@@ -26300,7 +26300,7 @@
   "poster_bytes": 166792,
   "slug": "kargar-sade-niyazmandim",
   "rating": 5.7,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/kargar-sade-niyazmandim-film.png"
  },
  {
   "title_fa": "گارگر ساده نیازمندیم",
@@ -26491,7 +26491,7 @@
   "poster_height": 1000,
   "poster_bytes": 164243,
   "slug": "katiusha",
-  "rating": null,
+  "rating": 6.2,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/katiusha-film.png"
  },
  {
@@ -26743,9 +26743,9 @@
    "Social Iranian Movie",
    "Drama Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1387,
+  "synopsis": "از یک کارخانه مبلغ بزرگی اختلاس شده و مدیر خشمگین آن قصد دارد از همه اعضای هیئت‌مدیره بازجویی کند. اما سفری که برای او پیش می‌آید، برنامه‌اش را به هم می‌ریزد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-khab-forosh.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -26753,7 +26753,7 @@
   "poster_bytes": 177943,
   "slug": "khab-forosh",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/khab-forosh-film.png"
  },
  {
   "title_fa": "خبرچین",
@@ -26927,9 +26927,9 @@
   "genre": [
    "Social Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1399,
+  "synopsis": "ناپدیدشدن ناگهانی سحر، دختر هفده‌ساله، آغاز این ماجراست.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-khafaghan.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -26983,7 +26983,7 @@
   "poster_bytes": 158108,
   "slug": "khahar-khandeh",
   "rating": 4.5,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/khahar-khandeh-film.png"
  },
  {
   "title_fa": "خواهران غریب",
@@ -27009,7 +27009,7 @@
   "poster_height": 1000,
   "poster_bytes": 166870,
   "slug": "khaharane-gharib",
-  "rating": null,
+  "rating": 6.6,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/khaharane-gharib-film.png"
  },
  {
@@ -27046,7 +27046,7 @@
   "genre": [
    "Drama Iranian Movie"
   ],
-  "year": null,
+  "year": 1386,
   "synopsis": "نامدار، نقاشی که از هیاهوی شهر گریخته و سال‌هاست در روستایی در کردستان تنها زندگی و کار می‌کند، با آمدن خواهرزادهٔ جوانش ناچار به همزیستی با او می‌شود. این رویارویی و رخدادهای روستا او را وامی‌دارد شیوهٔ زندگی و نگاهش به جهان را بازبینی کند.",
   "synopsis_source": "catalog",
   "poster_file": "posters/film-khake-ashna.jpg",
@@ -27078,7 +27078,7 @@
   "poster_height": 1000,
   "poster_bytes": 154006,
   "slug": "khakestar-sabz",
-  "rating": null,
+  "rating": 6,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/khakestar-sabz-film.png"
  },
  {
@@ -27437,7 +27437,7 @@
   "poster_height": 1000,
   "poster_bytes": 162625,
   "slug": "khaneh-pedari",
-  "rating": null,
+  "rating": 6.7,
   "logo_url": null
  },
  {
@@ -27451,9 +27451,9 @@
   "genre": [
    "Social Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1399,
+  "synopsis": "خانه‌ای خالی از ساکنان، اما سرشار از خاطرات گذشته، محور این داستان است.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-khanei-ke-mara-nadasht.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -27497,9 +27497,9 @@
   "genre": [
    "Family Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1400,
+  "synopsis": "چند زندگی ازهم‌پاشیده پس از تصمیم‌هایی شتاب‌زده به ازدواج سفید روی می‌آورند. پیامدهای این انتخاب‌ها برای آن‌ها سنگین و گاه جبران‌ناپذیر می‌شود.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-khaneye-bisaghf.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -27790,7 +27790,7 @@
   "poster_height": 1000,
   "poster_bytes": 212647,
   "slug": "kharchang",
-  "rating": null,
+  "rating": 2.9,
   "logo_url": null
  },
  {
@@ -27836,8 +27836,8 @@
   "poster_height": 1000,
   "poster_bytes": 122419,
   "slug": "khashm-va-hayahoo",
-  "rating": null,
-  "logo_url": null
+  "rating": 6.3,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/khashm-va-hayahoo-film.png"
  },
  {
   "title_fa": "خسیس",
@@ -28138,7 +28138,7 @@
   "poster_bytes": 152223,
   "slug": "khateh-aftab",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/khateh-aftab-film.png"
  },
  {
   "title_fa": "خاطرات بندباز",
@@ -28350,7 +28350,7 @@
   "poster_height": 1000,
   "poster_bytes": 131398,
   "slug": "kheyli-door-kheyli-nazdik",
-  "rating": null,
+  "rating": 7.5,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/kheyli-door-kheyli-nazdik-film.png"
  },
  {
@@ -28559,7 +28559,7 @@
   "poster_height": 1000,
   "poster_bytes": 239374,
   "slug": "khoda-nazdik-ast",
-  "rating": null,
+  "rating": 6.8,
   "logo_url": null
  },
  {
@@ -28651,8 +28651,8 @@
   "poster_height": 1000,
   "poster_bytes": 197689,
   "slug": "khok",
-  "rating": null,
-  "logo_url": null
+  "rating": 6.1,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/khok-film.png"
  },
  {
   "title_fa": "خون برف",
@@ -28665,9 +28665,9 @@
   "genre": [
    "Drama Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1400,
+  "synopsis": "فیلم کوتاهی با نگاهی متفاوت به سربازی و کولبری؛ سربازی که به‌زودی پدر می‌شود در آستانه انتقال از نقطه صفر مرزی است، اما در آخرین روزش اتفاقی غیرمنتظره رخ می‌دهد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-khoon-barf.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -29002,7 +29002,7 @@
   "category": null,
   "categories": [],
   "genre": [],
-  "year": null,
+  "year": 1404,
   "synopsis": "مستندی دربارهٔ کاظم بنی‌تمیم، مرد اهوازی که شباهت عجیبش به صدام حسین او را به «صدام ایرانی» بدل کرده و سال‌ها در نقش دیکتاتور عراق زندگی کرده است؛ رؤیای شهرت و ثروت جایش را به فقر و تنهایی داده و حالا پیشنهاد پروژه‌ای تازه، امید و تردید را در زندگی‌اش درهم آمیخته است.",
   "synopsis_source": "catalog",
   "poster_file": "posters/film-kill-saddam.jpg",
@@ -29035,7 +29035,7 @@
   "poster_bytes": 205218,
   "slug": "kimia",
   "rating": 6.2,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/kimia-film.png"
  },
  {
   "title_fa": "کیمیا و خاک",
@@ -29560,8 +29560,8 @@
   "poster_height": 1000,
   "poster_bytes": 110373,
   "slug": "lake-ghermez",
-  "rating": null,
-  "logo_url": null
+  "rating": 6.4,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/lake-ghermez-film.png"
  },
  {
   "title_fa": "لکه",
@@ -29709,7 +29709,7 @@
   "poster_bytes": 172399,
   "slug": "lamp-100",
   "rating": 5.3,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/lamp-100-film.png"
  },
  {
   "title_fa": "لعنتی خنده دار",
@@ -29915,7 +29915,7 @@
   "poster_height": 1000,
   "poster_bytes": 117158,
   "slug": "leila",
-  "rating": null,
+  "rating": 7.5,
   "logo_url": null
  },
  {
@@ -30266,7 +30266,7 @@
   "poster_height": 1000,
   "poster_bytes": 163809,
   "slug": "maahi",
-  "rating": null,
+  "rating": 5.2,
   "logo_url": null
  },
  {
@@ -30289,7 +30289,7 @@
   "poster_height": 1000,
   "poster_bytes": 117085,
   "slug": "maarmooz",
-  "rating": null,
+  "rating": 4.2,
   "logo_url": null
  },
  {
@@ -30408,7 +30408,7 @@
   "poster_height": 1000,
   "poster_bytes": 151113,
   "slug": "madari",
-  "rating": null,
+  "rating": 4.8,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/madari-film.png"
  },
  {
@@ -30431,7 +30431,7 @@
   "poster_height": 1000,
   "poster_bytes": 138120,
   "slug": "madian",
-  "rating": null,
+  "rating": 7.1,
   "logo_url": null
  },
  {
@@ -30642,8 +30642,8 @@
   "poster_height": 1000,
   "poster_bytes": 147900,
   "slug": "mahiha-ashegh-mishavand",
-  "rating": null,
-  "logo_url": null
+  "rating": 6.9,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/mahiha-ashegh-mishavand-film.png"
  },
  {
   "title_fa": "ماهی ها در خاک میمیرند",
@@ -30752,7 +30752,7 @@
   "genre": [
    "Comedy Iranian Movie"
   ],
-  "year": null,
+  "year": 1397,
   "synopsis": "داستانی عاشقانه بر بستر رخدادهای اجتماعی و جنگ روایت می‌شود که موسیقی و نوای ماهور در آن نقش محوری دارد. فیلم با زبان موسیقی، از صلح و پایان جنگ سخن می‌گوید.",
   "synopsis_source": "catalog",
   "poster_file": "posters/film-mahour.jpg",
@@ -30761,7 +30761,7 @@
   "poster_height": 1000,
   "poster_bytes": 150552,
   "slug": "mahour",
-  "rating": null,
+  "rating": 3.8,
   "logo_url": null
  },
  {
@@ -31331,7 +31331,7 @@
   "poster_height": 1000,
   "poster_bytes": 99068,
   "slug": "man-hamsaresh-hastam",
-  "rating": null,
+  "rating": 4.7,
   "logo_url": null
  },
  {
@@ -31354,7 +31354,7 @@
   "poster_height": 1000,
   "poster_bytes": 108903,
   "slug": "man-madar-hastam",
-  "rating": null,
+  "rating": 6.5,
   "logo_url": null
  },
  {
@@ -31947,7 +31947,7 @@
   "poster_height": 1000,
   "poster_bytes": 170492,
   "slug": "marde-avazi",
-  "rating": null,
+  "rating": 5.9,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/marde-avazi-film.png"
  },
  {
@@ -31974,8 +31974,8 @@
   "poster_height": 1000,
   "poster_bytes": 143315,
   "slug": "marde-barani",
-  "rating": null,
-  "logo_url": null
+  "rating": 4.7,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/marde-barani-film.png"
  },
  {
   "title_fa": "مرد ده ميليون تومانی",
@@ -32068,7 +32068,7 @@
   "poster_height": 1000,
   "poster_bytes": 70738,
   "slug": "marde-natamam",
-  "rating": null,
+  "rating": 5.8,
   "logo_url": null
  },
  {
@@ -32206,7 +32206,7 @@
   "poster_height": 1000,
   "poster_bytes": 125046,
   "slug": "mardi-bedoone-sayeh",
-  "rating": null,
+  "rating": 4.1,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/mardi-bedoone-sayeh-film.png"
  },
  {
@@ -32252,7 +32252,7 @@
   "poster_height": 1000,
   "poster_bytes": 137874,
   "slug": "mardi-ke-asb-shod",
-  "rating": null,
+  "rating": 6.3,
   "logo_url": null
  },
  {
@@ -32486,8 +32486,8 @@
   "poster_height": 1000,
   "poster_bytes": 111256,
   "slug": "marsiye-ye-barf",
-  "rating": null,
-  "logo_url": null
+  "rating": 6.7,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/marsiye-ye-barf-film.png"
  },
  {
   "title_fa": "مری پاپینز",
@@ -32705,7 +32705,7 @@
   "category": null,
   "categories": [],
   "genre": [],
-  "year": null,
+  "year": 1400,
   "synopsis": "مستندی مستقل با الهام از فیلم «مشق شب» عباس کیارستمی که علاوه بر قصد اصلی کیارستمی، انگیزه‌های دانش‌آموزان امروز و چالش‌های آنان در نظام آموزشی را بررسی می‌کند.",
   "synopsis_source": "catalog",
   "poster_file": "posters/film-mashghe-emshab.jpg",
@@ -32797,7 +32797,7 @@
   "genre": [
    "Drama Iranian Movie"
   ],
-  "year": null,
+  "year": 1399,
   "synopsis": "در سال‌های نخست پس از انقلاب، مهدی، پسر یکی از مقامات بلندپایه قوه قضاییه، مرتکب قتل می‌شود اما آن را نمی‌پذیرد. اطرافیان پدرش می‌کوشند به نام مصلحت، دیگری را متهم جلوه دهند و پرونده به موازنه‌ای سخت میان پیوند خانوادگی و عدالت کشیده می‌شود.",
   "synopsis_source": "catalog",
   "poster_file": "posters/film-maslahat.jpg",
@@ -32820,9 +32820,9 @@
   "genre": [
    "Drama Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1395,
+  "synopsis": "دختر و پسری برای ازدواجشان شرطی گذاشته‌اند، اما پسر به دلیل شرایط کاری نمی‌تواند به آن پایبند بماند. در همین میان، مرد تازه‌ای وارد زندگی آن‌ها می‌شود.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-maslakh.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -33113,7 +33113,7 @@
   "poster_height": 1000,
   "poster_bytes": 170251,
   "slug": "mercedes",
-  "rating": null,
+  "rating": 4.4,
   "logo_url": null
  },
  {
@@ -33622,7 +33622,7 @@
   "poster_height": 1000,
   "poster_bytes": 141039,
   "slug": "mim-mesle-madar",
-  "rating": null,
+  "rating": 7.5,
   "logo_url": null
  },
  {
@@ -33687,7 +33687,7 @@
   "poster_height": 1000,
   "poster_bytes": 187384,
   "slug": "mirza-kochak-khan",
-  "rating": null,
+  "rating": 6.1,
   "logo_url": null
  },
  {
@@ -33760,7 +33760,7 @@
   "poster_height": 1000,
   "poster_bytes": 171688,
   "slug": "mix",
-  "rating": null,
+  "rating": 5.6,
   "logo_url": null
  },
  {
@@ -34023,7 +34023,7 @@
   "poster_height": 1000,
   "poster_bytes": 169122,
   "slug": "mohakemeh",
-  "rating": null,
+  "rating": 4,
   "logo_url": null
  },
  {
@@ -34069,7 +34069,7 @@
   "poster_height": 1000,
   "poster_bytes": 111301,
   "slug": "mohamad-rasol-alah",
-  "rating": null,
+  "rating": 7.3,
   "logo_url": null
  },
  {
@@ -34497,8 +34497,8 @@
   "poster_height": 1000,
   "poster_bytes": 149671,
   "slug": "mordad",
-  "rating": null,
-  "logo_url": null
+  "rating": 4,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/mordad-film.png"
  },
  {
   "title_fa": "مرده خور",
@@ -34513,9 +34513,9 @@
    "Action Iranian Movie",
    "Drama Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1401,
+  "synopsis": "سه نسل از یک خانواده در مسیری برفی همراه می‌شوند؛ پسر می‌خواهد از پدر نیمه‌جانش انتقام بگیرد و از وضعیت او سوءاستفاده کند، اما نوه جلویش را می‌گیرد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-mordeh-khor.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -34752,9 +34752,9 @@
    "Social Iranian Movie",
    "Drama Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1392,
+  "synopsis": "رسول پس از آزادی از زندان به جرم دزدی تصمیم می‌گیرد زندگی سالمی برای خودش و خواهرش بسازد، اما آشنایی با مردی به نام کیانی همه‌چیز را تغییر می‌دهد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-mosaferane-behesht.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -34784,7 +34784,7 @@
   "poster_height": 1000,
   "poster_bytes": 178497,
   "slug": "mosafererey",
-  "rating": null,
+  "rating": 5.4,
   "logo_url": null
  },
  {
@@ -34899,7 +34899,7 @@
   "poster_height": 1000,
   "poster_bytes": 151617,
   "slug": "mosht",
-  "rating": null,
+  "rating": 6.7,
   "logo_url": null
  },
  {
@@ -34936,9 +34936,9 @@
   "genre": [
    "Drama Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1390,
+  "synopsis": "آدینه پس از استعفا از سمت دولتی، با تلاش خودش در دنیای اقتصاد به جایگاهی مهم می‌رسد، اما ناخواسته پایش به یک پرونده مالی باز می‌شود.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-moshtzan.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -35087,7 +35087,7 @@
   "poster_height": 1000,
   "poster_bytes": 264135,
   "slug": "motevaled-65",
-  "rating": null,
+  "rating": 5.4,
   "logo_url": null
  },
  {
@@ -35246,7 +35246,7 @@
   "poster_height": 1000,
   "poster_bytes": 160539,
   "slug": "na-bakhshoode",
-  "rating": null,
+  "rating": 4.5,
   "logo_url": null
  },
  {
@@ -35352,9 +35352,9 @@
   "genre": [
    "Drama Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1399,
+  "synopsis": "نگار و حامد که بچه‌دار نمی‌شوند، از ملیحه می‌خواهند در برابر پول مادر جایگزین فرزندشان شود و او برای آزادکردن همسرش مسعود از زندان، پنهانی این پیشنهاد را می‌پذیرد. با بازگشت مسعود، اتفاق‌هایی غیرمنتظره زندگی هر سه نفر را دگرگون می‌کند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-nachari.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -35407,7 +35407,7 @@
   "poster_height": 1000,
   "poster_bytes": 155454,
   "slug": "nafas",
-  "rating": null,
+  "rating": 7.4,
   "logo_url": null
  },
  {
@@ -35430,7 +35430,7 @@
   "poster_height": 1000,
   "poster_bytes": 107576,
   "slug": "nafase-amigh",
-  "rating": null,
+  "rating": 7.4,
   "logo_url": null
  },
  {
@@ -35499,8 +35499,8 @@
   "poster_height": 1000,
   "poster_bytes": 163126,
   "slug": "nahang-anbar-royas-selection-2",
-  "rating": null,
-  "logo_url": null
+  "rating": 5.3,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/nahang-anbar-royas-selection-2-film.png"
  },
  {
   "title_fa": "نهنگ عنبر 1",
@@ -36081,7 +36081,7 @@
    "Family Iranian Movie",
    "Drama Iranian Movie"
   ],
-  "year": null,
+  "year": 1397,
   "synopsis": "با تعطیلی کارخانه بر اثر واردات کالاهای چینی، سه برادر بیکار می‌شوند و برای گذران زندگی به قاچاق کالا به اروپا کشیده شده و گرفتار پیامدهای خطرناک آن می‌شوند.",
   "synopsis_source": "catalog",
   "poster_file": "posters/film-nazi-abad-navab-niavaran.jpg",
@@ -36242,7 +36242,7 @@
   "genre": [
    "Social Iranian Movie"
   ],
-  "year": null,
+  "year": 1403,
   "synopsis": "بعد از پذیرفته شدن فیلم جان در جشنواره لنسینگ و سفر او، وینس دوست و هم‌دانشگاهی قدیمی جان نیز برای دیدن او و فیلمش به لنسینگ می‌آید. دیدار آن‌ها در اتاق کوچک متل ۶ و مواجهه با حقیقتی که هر کدام به شکلی متفاوت باورش دارند.",
   "synopsis_source": "catalog",
   "poster_file": "posters/film-nekbat.jpg",
@@ -36583,7 +36583,7 @@
   "genre": [
    "Drama Iranian Movie"
   ],
-  "year": null,
+  "year": 1403,
   "synopsis": "سارا، دانشجوی پزشکی، در برابر سنت‌ها و فشارهای جامعهٔ کوچک روستایی قرار می‌گیرد و آینده‌ای که برای خود ساخته به خطر می‌افتد. روایت موازی چند شخصیت، عشق‌های ناکام و زخم‌هایی را نشان می‌دهد که زندگی آنان را به جنون و شکست می‌کشاند.",
   "synopsis_source": "catalog",
   "poster_file": "posters/film-new-jersey.jpg",
@@ -36867,8 +36867,8 @@
   "poster_height": 1000,
   "poster_bytes": 173745,
   "slug": "nime-shab-etefagh-oftad",
-  "rating": null,
-  "logo_url": null
+  "rating": 5.8,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/nime-shab-etefagh-oftad-film.png"
  },
  {
   "title_fa": "نیمه تاریک ماه",
@@ -36914,7 +36914,7 @@
   "poster_bytes": 126045,
   "slug": "nish",
   "rating": 5.2,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/nish-film.png"
  },
  {
   "title_fa": "نقطه صفر",
@@ -36959,7 +36959,7 @@
   "poster_height": 1000,
   "poster_bytes": 57418,
   "slug": "noh",
-  "rating": null,
+  "rating": 8.4,
   "logo_url": null
  },
  {
@@ -37009,8 +37009,8 @@
   "poster_height": 1000,
   "poster_bytes": 133397,
   "slug": "nokhodi",
-  "rating": null,
-  "logo_url": null
+  "rating": 3.8,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/nokhodi-film.png"
  },
  {
   "title_fa": "نورا",
@@ -37320,9 +37320,9 @@
   "genre": [
    "Action Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1389,
+  "synopsis": "چند جوان که در ظاهر اوباش به نظر می‌رسند، هرکدام قصه‌ها و حرف‌های ناگفته زیادی در دل دارند. فیلم به زندگی و دنیای درونی همین جوان‌ها می‌پردازد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-obash.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -37330,7 +37330,7 @@
   "poster_bytes": 143970,
   "slug": "obash",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/obash-film.png"
  },
  {
   "title_fa": "عبور از غبار",
@@ -37353,7 +37353,7 @@
   "poster_bytes": 162069,
   "slug": "obor-az-ghobar",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/obor-az-ghobar-film.png"
  },
  {
   "title_fa": "عبور از مرز زندگی",
@@ -37422,7 +37422,7 @@
   "poster_bytes": 95445,
   "slug": "ofogh",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/ofogh-film.png"
  },
  {
   "title_fa": "افق روشن",
@@ -37821,7 +37821,7 @@
   "poster_height": 1000,
   "poster_bytes": 113059,
   "slug": "pa-berahne-dar-behesht",
-  "rating": null,
+  "rating": 6.9,
   "logo_url": null
  },
  {
@@ -38417,7 +38417,7 @@
   "poster_bytes": 187785,
   "slug": "papital",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/papital-film.png"
  },
  {
   "title_fa": "پر سفید",
@@ -38873,7 +38873,7 @@
   "poster_height": 1000,
   "poster_bytes": 155320,
   "slug": "parseh-dar-meh",
-  "rating": null,
+  "rating": 6.6,
   "logo_url": null
  },
  {
@@ -38900,7 +38900,7 @@
   "poster_height": 1000,
   "poster_bytes": 144502,
   "slug": "party",
-  "rating": null,
+  "rating": 5.6,
   "logo_url": null
  },
  {
@@ -38925,7 +38925,7 @@
   "poster_height": 1000,
   "poster_bytes": 199393,
   "slug": "parva",
-  "rating": null,
+  "rating": 6,
   "logo_url": null
  },
  {
@@ -38973,7 +38973,7 @@
   "poster_height": 1000,
   "poster_bytes": 116578,
   "slug": "parvandeh-havana",
-  "rating": null,
+  "rating": 5,
   "logo_url": null
  },
  {
@@ -39209,7 +39209,7 @@
   "poster_height": 1000,
   "poster_bytes": 206233,
   "slug": "pasio",
-  "rating": null,
+  "rating": 4.3,
   "logo_url": null
  },
  {
@@ -39416,7 +39416,7 @@
   "poster_height": 1000,
   "poster_bytes": 168003,
   "slug": "pedarbozorg",
-  "rating": null,
+  "rating": 6.6,
   "logo_url": null
  },
  {
@@ -39631,7 +39631,7 @@
   "poster_height": 1000,
   "poster_bytes": 131024,
   "slug": "pesare-adam-dokhtare-hava",
-  "rating": null,
+  "rating": 4.7,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/pesare-adam-dokhtare-hava-film.png"
  },
  {
@@ -39768,7 +39768,7 @@
   "poster_bytes": 154106,
   "slug": "pirak",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/pirak-film.png"
  },
  {
   "title_fa": "پیرمردها نمی میرند",
@@ -40020,7 +40020,7 @@
   "poster_height": 1000,
   "poster_bytes": 158564,
   "slug": "pool-khareji",
-  "rating": null,
+  "rating": 6,
   "logo_url": null
  },
  {
@@ -40539,7 +40539,7 @@
   "poster_height": 1000,
   "poster_bytes": 153052,
   "slug": "poshte-divar-sokot",
-  "rating": null,
+  "rating": 5.4,
   "logo_url": null
  },
  {
@@ -40688,7 +40688,7 @@
   "poster_height": 1000,
   "poster_bytes": 267397,
   "slug": "rade-paaei-bar-shen",
-  "rating": null,
+  "rating": 6.7,
   "logo_url": null
  },
  {
@@ -40711,7 +40711,7 @@
   "poster_height": 1000,
   "poster_bytes": 187335,
   "slug": "rade-paye-gorg",
-  "rating": null,
+  "rating": 5.3,
   "logo_url": null
  },
  {
@@ -40780,7 +40780,7 @@
   "poster_height": 1000,
   "poster_bytes": 145265,
   "slug": "raftan",
-  "rating": null,
+  "rating": 6.2,
   "logo_url": null
  },
  {
@@ -41230,7 +41230,7 @@
   "poster_bytes": 177943,
   "slug": "raz-ha",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/raz-ha-film.png"
  },
  {
   "title_fa": "راز گل شب بو",
@@ -41370,7 +41370,7 @@
   "poster_bytes": 167424,
   "slug": "raze-shabe-barani",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/raze-shabe-barani-film.png"
  },
  {
   "title_fa": "رازهای خاکستری",
@@ -41630,7 +41630,7 @@
   "poster_height": 1000,
   "poster_bytes": 91839,
   "slug": "reyhane",
-  "rating": null,
+  "rating": 5.4,
   "logo_url": null
  },
  {
@@ -41776,7 +41776,7 @@
   "poster_height": 1000,
   "poster_bytes": 130596,
   "slug": "rokhe-divaneh",
-  "rating": null,
+  "rating": 6.8,
   "logo_url": null
  },
  {
@@ -41845,7 +41845,7 @@
   "poster_height": 1000,
   "poster_bytes": 138720,
   "slug": "roosi",
-  "rating": null,
+  "rating": 3.3,
   "logo_url": null
  },
  {
@@ -42334,7 +42334,7 @@
   "poster_height": 1000,
   "poster_bytes": 212652,
   "slug": "royaye-nime-shabe-tabestan",
-  "rating": null,
+  "rating": 6.7,
   "logo_url": null
  },
  {
@@ -42455,8 +42455,8 @@
   "poster_height": 1000,
   "poster_bytes": 143495,
   "slug": "roze-zard",
-  "rating": null,
-  "logo_url": null
+  "rating": 3.5,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/roze-zard-film.png"
  },
  {
   "title_fa": "روزی که هوا ایستاد",
@@ -42565,7 +42565,7 @@
   "genre": [
    "Comedy Iranian Movie"
   ],
-  "year": null,
+  "year": 1370,
   "synopsis": "کلاهبرداری که با وعده مسکن از مردم پول گرفته، به مسافرخانه دو دوست پناه می‌برد و مرگ مشکوکش آن دو را متهم اصلی می‌کند؛ آن‌ها از ترس گرفتاری می‌گریزند و ده سال بعد برای روشن‌شدن حقیقت برمی‌گردند.",
   "synopsis_source": "catalog",
   "poster_file": "posters/film-saadehlo.jpg",
@@ -42575,7 +42575,7 @@
   "poster_bytes": 169078,
   "slug": "saadehlo",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/saadehlo-film.png"
  },
  {
   "title_fa": "ساقی",
@@ -42588,16 +42588,16 @@
   "genre": [
    "Drama Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1380,
+  "synopsis": "رضا تهرانی که به‌صورت غیرقانونی فیلم قاچاق می‌کند، با دندانپزشکی آشنا می‌شود که او را به فروش داروهای غیرقانونی می‌کشاند و در این مسیر دل می‌بازد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-saaghi.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
   "poster_height": 1000,
   "poster_bytes": 172743,
   "slug": "saaghi",
-  "rating": null,
+  "rating": 3.3,
   "logo_url": null
  },
  {
@@ -42647,8 +42647,8 @@
   "poster_height": 1000,
   "poster_bytes": 139551,
   "slug": "saate-25",
-  "rating": null,
-  "logo_url": null
+  "rating": 4.8,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/saate-25-film.png"
  },
  {
   "title_fa": "ساعت 6 صبح",
@@ -42810,7 +42810,7 @@
   "poster_height": 1000,
   "poster_bytes": 176077,
   "slug": "sade-mabar",
-  "rating": null,
+  "rating": 6.3,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/sade-mabar-film.png"
  },
  {
@@ -42847,9 +42847,9 @@
   "genre": [
    "Family Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1351,
+  "synopsis": "دو پسربچه کارگر در جست‌وجوی پدر و مادرشان راه می‌افتند. آن‌ها امیدوارند این والدین خیالی برایشان کار بهتری پیدا کنند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-safar.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -42893,7 +42893,7 @@
   "genre": [
    "Comedy Iranian Movie"
   ],
-  "year": null,
+  "year": 1400,
   "synopsis": "بازشدن یک چمدان اسرارآمیز، ماجرایی فانتزی و پررمزوراز را آغاز می‌کند که در آن شخصیت‌هایی عجیب چون غولی شیطون و موجودی به نام لیمویی، همه‌چیز را دستخوش تغییر می‌کنند.",
   "synopsis_source": "catalog",
   "poster_file": "posters/film-safar-be-limonia.jpg",
@@ -43313,16 +43313,16 @@
   "genre": [
    "Drama Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1376,
+  "synopsis": "دختری دانشجوی تئاتر با مردی ثروتمند آشنا می‌شود و با او ازدواج می‌کند. او کم‌کم می‌فهمد شوهرش دچار بیماری روانی است و ساعت‌های طولانی را در اتاقی دربسته با عروسکی کوکی می‌گذراند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-sahere.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
   "poster_height": 1000,
   "poster_bytes": 117177,
   "slug": "sahere",
-  "rating": null,
+  "rating": 5.5,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/sahere-film.png"
  },
  {
@@ -43495,7 +43495,7 @@
   "poster_height": 1000,
   "poster_bytes": 144083,
   "slug": "salam-bambaei",
-  "rating": null,
+  "rating": 3.7,
   "logo_url": null
  },
  {
@@ -43509,9 +43509,9 @@
   "genre": [
    "Drama Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1388,
+  "synopsis": "نادر، خواننده‌ای که به تحریک برادرش دست به دزدی می‌زند، پس از این کار با دگرگونی زندگی‌اش روبه‌رو می‌شود.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-salam-bar-eshgh.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -43679,7 +43679,7 @@
   "poster_height": 1000,
   "poster_bytes": 126994,
   "slug": "sam-va-narges",
-  "rating": null,
+  "rating": 4.2,
   "logo_url": null
  },
  {
@@ -44145,7 +44145,7 @@
   "poster_height": 1000,
   "poster_bytes": 165750,
   "slug": "sara",
-  "rating": null,
+  "rating": 6.6,
   "logo_url": null
  },
  {
@@ -44168,7 +44168,7 @@
   "poster_height": 1000,
   "poster_bytes": 140593,
   "slug": "sara-va-ayda",
-  "rating": null,
+  "rating": 4.8,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/sara-va-ayda-film.png"
  },
  {
@@ -44239,7 +44239,7 @@
   "poster_height": 1000,
   "poster_bytes": 99068,
   "slug": "sarbaz-haye-jome",
-  "rating": null,
+  "rating": 4.6,
   "logo_url": null
  },
  {
@@ -44266,7 +44266,7 @@
   "poster_height": 1000,
   "poster_bytes": 161332,
   "slug": "sargije",
-  "rating": null,
+  "rating": 4.6,
   "logo_url": null
  },
  {
@@ -44372,7 +44372,7 @@
   "genre": [
    "Drama Iranian Movie"
   ],
-  "year": null,
+  "year": 1403,
   "synopsis": "دختری خیال‌پرداز ناچار می‌شود در خانه نقشی بزرگ‌تر از سنش بر عهده بگیرد و برای برگرداندن آرامش به پدر و مادرش راهی پیدا کند. تصمیم نامتعارف و هولناک او مرز میان دنیای کودکانه‌اش و واقعیت تلخ خانواده را از میان برمی‌دارد.",
   "synopsis_source": "catalog",
   "poster_file": "posters/film-sarriz.jpg",
@@ -44503,7 +44503,7 @@
   "poster_height": 1000,
   "poster_bytes": 151028,
   "slug": "saye-haye-gham",
-  "rating": null,
+  "rating": 4.1,
   "logo_url": null
  },
  {
@@ -44595,7 +44595,7 @@
   "poster_height": 1000,
   "poster_bytes": 205517,
   "slug": "saz-dahany",
-  "rating": null,
+  "rating": 7.5,
   "logo_url": null
  },
  {
@@ -45027,8 +45027,8 @@
   "poster_height": 1000,
   "poster_bytes": 117836,
   "slug": "sefr-ta-sako",
-  "rating": null,
-  "logo_url": null
+  "rating": 7,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/sefr-ta-sako-film.png"
  },
  {
   "title_fa": "صفر و یک",
@@ -45091,9 +45091,9 @@
   "genre": [
    "Drama Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1389,
+  "synopsis": "مردی برای دزدی وارد خانه‌ای می‌شود، اما با فردی روبه‌رو می‌شود که به دلیل اعتیاد شدید قصد خودکشی دارد و همین دیدار او را در موقعیتی دشوار قرار می‌دهد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-seh-nafar-rooye-khat.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -45137,7 +45137,7 @@
   "genre": [
    "Drama Iranian Movie"
   ],
-  "year": null,
+  "year": 1401,
   "synopsis": null,
   "synopsis_source": null,
   "poster_file": "posters/film-sekans-hashtom.jpg",
@@ -45524,7 +45524,7 @@
    "Social Iranian Movie",
    "Drama Iranian Movie"
   ],
-  "year": null,
+  "year": 1399,
   "synopsis": null,
   "synopsis_source": null,
   "poster_file": "posters/film-sezarian.jpg",
@@ -45579,7 +45579,7 @@
   "poster_height": 1000,
   "poster_bytes": 125988,
   "slug": "shab",
-  "rating": null,
+  "rating": 5,
   "logo_url": null
  },
  {
@@ -45735,16 +45735,16 @@
    "Social Iranian Movie",
    "Drama Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1386,
+  "synopsis": "راننده کامیونی به‌طور اتفاقی شاهد یک قتل می‌شود.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-shab-zade.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
   "poster_height": 1000,
   "poster_bytes": 99068,
   "slug": "shab-zade",
-  "rating": null,
+  "rating": 5.7,
   "logo_url": null
  },
  {
@@ -45794,7 +45794,7 @@
   "poster_height": 1000,
   "poster_bytes": 196212,
   "slug": "shabash",
-  "rating": null,
+  "rating": 6.3,
   "logo_url": null
  },
  {
@@ -45888,8 +45888,8 @@
   "poster_height": 1000,
   "poster_bytes": 111560,
   "slug": "shabe-yalda",
-  "rating": null,
-  "logo_url": null
+  "rating": 7.1,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/shabe-yalda-film.png"
  },
  {
   "title_fa": "شب اول 18 سالگی",
@@ -45927,16 +45927,16 @@
    "Social Iranian Movie",
    "Drama Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1400,
+  "synopsis": "مرد جوانی در جاده‌ای فرعی با سگی ولگرد تصادف می‌کند و توقفش توجه گشت شب پلیس را جلب می‌کند. آنچه در صندوق عقب خودرو پیدا می‌شود، سرنوشت چند نفر را تغییر می‌دهد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-shabgard.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
   "poster_height": 1000,
   "poster_bytes": 204664,
   "slug": "shabgard",
-  "rating": null,
+  "rating": 3.5,
   "logo_url": null
  },
  {
@@ -46456,7 +46456,7 @@
   "poster_height": 1000,
   "poster_bytes": 165022,
   "slug": "shahre-mooshha-1",
-  "rating": null,
+  "rating": 7.3,
   "logo_url": null
  },
  {
@@ -46548,8 +46548,8 @@
   "poster_height": 1000,
   "poster_bytes": 172914,
   "slug": "shahre-ziba",
-  "rating": null,
-  "logo_url": null
+  "rating": 7.6,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/shahre-ziba-film.png"
  },
  {
   "title_fa": "شهرگربه ها",
@@ -46621,7 +46621,7 @@
   "poster_height": 1000,
   "poster_bytes": 133416,
   "slug": "shakhe-haye-beed",
-  "rating": null,
+  "rating": 6.5,
   "logo_url": null
  },
  {
@@ -46639,9 +46639,9 @@
    "Family Movie",
    "Drama Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1380,
+  "synopsis": "میهن مشرقی، استاد معماری، پس از جدایی از همسرش همراه دخترش به خانه قدیمی پدرش نقل مکان می‌کند. ورود دانشجویی به نام مانی معترف زندگی او را دگرگون می‌کند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-shame-akhar.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -46717,7 +46717,7 @@
   "poster_height": 1000,
   "poster_bytes": 201561,
   "slug": "shans-eshgh-tasadof",
-  "rating": null,
+  "rating": 2.8,
   "logo_url": null
  },
  {
@@ -46836,8 +46836,8 @@
   "poster_height": 1000,
   "poster_bytes": 181939,
   "slug": "sharlatan",
-  "rating": null,
-  "logo_url": null
+  "rating": 2.6,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/sharlatan-film.png"
  },
  {
   "title_fa": "شارلوت به بازارچه می آید",
@@ -46873,9 +46873,9 @@
   "genre": [
    "Romantic Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1393,
+  "synopsis": "احمد در پاسخ به پرسش دخترش درباره شغلش درمانده می‌شود و نمی‌داند چه توضیحی بدهد تا او را خوشحال کند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-sharmegoftan.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -46883,7 +46883,7 @@
   "poster_bytes": 124670,
   "slug": "sharmegoftan",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/sharmegoftan-film.png"
  },
  {
   "title_fa": "شرط اول",
@@ -47585,7 +47585,7 @@
   "poster_bytes": 113948,
   "slug": "shirak",
   "rating": 6.1,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/shirak-film.png"
  },
  {
   "title_fa": "شیر خفته",
@@ -47699,7 +47699,7 @@
   "poster_height": 1000,
   "poster_bytes": 110924,
   "slug": "shish-va-besh",
-  "rating": null,
+  "rating": 4.2,
   "logo_url": null
  },
  {
@@ -47759,16 +47759,16 @@
   "genre": [
    "Comedy Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1393,
+  "synopsis": "عشقی جنجالی پس از دشواری‌های فراوان به ازدواج می‌رسد، اما ماجراهای عروس و داماد تازه از آنجا آغاز می‌شود.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-shogon.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
   "poster_height": 1000,
   "poster_bytes": 161733,
   "slug": "shogon",
-  "rating": null,
+  "rating": 7.4,
   "logo_url": null
  },
  {
@@ -47841,8 +47841,8 @@
   "poster_height": 1000,
   "poster_bytes": 177943,
   "slug": "shokhi",
-  "rating": null,
-  "logo_url": null
+  "rating": 5.2,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/shokhi-film.png"
  },
  {
   "title_fa": "شکوفه های سنگی",
@@ -47912,7 +47912,7 @@
   "poster_height": 1000,
   "poster_bytes": 152100,
   "slug": "shokolate-dagh",
-  "rating": null,
+  "rating": 4.1,
   "logo_url": null
  },
  {
@@ -47937,7 +47937,7 @@
   "poster_height": 1000,
   "poster_bytes": 171644,
   "slug": "sholevar",
-  "rating": null,
+  "rating": 5.4,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/sholevar-film.png"
  },
  {
@@ -48392,7 +48392,7 @@
   "poster_height": 1000,
   "poster_bytes": 155061,
   "slug": "soe-tafahom",
-  "rating": null,
+  "rating": 4.1,
   "logo_url": null
  },
  {
@@ -48477,9 +48477,9 @@
    "Social Iranian Movie",
    "Drama Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1396,
+  "synopsis": "زندگی مرتضی روال معمول خود را دارد تا اینکه از معراج شهدا با او تماس می‌گیرند و خبر پیدا شدن پیکر همسر شهیدش را می‌دهند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-sokon.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -48696,7 +48696,7 @@
   "poster_bytes": 92569,
   "slug": "sorb",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/sorb-film.png"
  },
  {
   "title_fa": "سرخ پوست",
@@ -48718,7 +48718,7 @@
   "poster_height": 1000,
   "poster_bytes": 130964,
   "slug": "sorkhpost",
-  "rating": null,
+  "rating": 7.3,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/sorkhpost-film.png"
  },
  {
@@ -50011,8 +50011,8 @@
   "poster_height": 1000,
   "poster_bytes": 168930,
   "slug": "tabestane-dagh",
-  "rating": null,
-  "logo_url": null
+  "rating": 5.6,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/tabestane-dagh-film.png"
  },
  {
   "title_fa": "تابستانی که برف آمد",
@@ -50107,7 +50107,7 @@
   "poster_height": 1000,
   "poster_bytes": 159016,
   "slug": "taghato",
-  "rating": null,
+  "rating": 5.8,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/taghato-film.png"
  },
  {
@@ -50180,7 +50180,7 @@
   "poster_height": 1000,
   "poster_bytes": 185755,
   "slug": "taj-mahal",
-  "rating": null,
+  "rating": 5.7,
   "logo_url": null
  },
  {
@@ -50230,7 +50230,7 @@
   "poster_height": 1000,
   "poster_bytes": 190407,
   "slug": "tak-khal",
-  "rating": null,
+  "rating": 3.7,
   "logo_url": null
  },
  {
@@ -50370,7 +50370,7 @@
   "poster_height": 1000,
   "poster_bytes": 180424,
   "slug": "talaakhoon",
-  "rating": null,
+  "rating": 4.8,
   "logo_url": null
  },
  {
@@ -50465,7 +50465,7 @@
   "poster_bytes": 215000,
   "slug": "tale-saad",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/tale-saad-film.png"
  },
  {
   "title_fa": "تله",
@@ -50649,9 +50649,9 @@
    "Social Iranian Movie",
    "Drama Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1403,
+  "synopsis": "باران با وجود فشارهای زندگی تلاش می‌کند آنچه را از دست داده دوباره به دست آورد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-tamina.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -50798,7 +50798,7 @@
   "poster_height": 1000,
   "poster_bytes": 167752,
   "slug": "tanoore-div",
-  "rating": null,
+  "rating": 6.4,
   "logo_url": null
  },
  {
@@ -50867,7 +50867,7 @@
   "poster_height": 1000,
   "poster_bytes": 147059,
   "slug": "tara-tab-toot-farangi",
-  "rating": null,
+  "rating": 4.2,
   "logo_url": null
  },
  {
@@ -50964,7 +50964,7 @@
   "poster_bytes": 136215,
   "slug": "tarhaye-namaree",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/tarhaye-namaree-film.png"
  },
  {
   "title_fa": "ترس از اشک های واقعی",
@@ -51286,7 +51286,7 @@
    "Social Iranian Movie",
    "Drama Iranian Movie"
   ],
-  "year": null,
+  "year": 1389,
   "synopsis": "مهگل، زن هنرمندی است که قصد مهاجرت دارد، اما موانعی بر سر راهش قرار می‌گیرد که مسیر زندگی‌اش را تغییر می‌دهد.",
   "synopsis_source": "catalog",
   "poster_file": "posters/film-taxiran.jpg",
@@ -51355,7 +51355,7 @@
   "genre": [
    "Drama Iranian Movie"
   ],
-  "year": null,
+  "year": 1402,
   "synopsis": "لیلی و پاشا پس از سال‌ها جدایی، در شب عروسی دوست مشترکشان نگار در تهران دوباره همدیگر را می‌بینند؛ دیداری که خاطرات آشنایی، عشق، ازدواج و سرانجام جدایی‌شان را زنده می‌کند.",
   "synopsis_source": "catalog",
   "poster_file": "posters/film-tehran-kenaret.jpg",
@@ -51502,7 +51502,7 @@
   "poster_height": 1000,
   "poster_bytes": 114509,
   "slug": "tejarat",
-  "rating": null,
+  "rating": 3.8,
   "logo_url": null
  },
  {
@@ -51820,9 +51820,9 @@
   "category": null,
   "categories": [],
   "genre": [],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1400,
+  "synopsis": "پدرام، پسربچه‌ای ده‌ساله، با مادرش افسانه زندگی می‌کند و با تصمیم او برای ازدواج دوباره مخالف است. در میانه این کشمکش، آشنایی او با جوانی غریبه رابطه‌ای پنهانی و رازآلود را رقم می‌زند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-the-turtle-and-the-snail.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -51852,7 +51852,7 @@
   "poster_height": 1000,
   "poster_bytes": 104140,
   "slug": "tigh-va-abrisham",
-  "rating": null,
+  "rating": 5.4,
   "logo_url": null
  },
  {
@@ -51992,7 +51992,7 @@
   "poster_height": 1000,
   "poster_bytes": 187071,
   "slug": "tofangdar",
-  "rating": null,
+  "rating": 4.5,
   "logo_url": null
  },
  {
@@ -52102,9 +52102,9 @@
    "Social Iranian Movie",
    "Drama Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1373,
+  "synopsis": "حسن به خاطر بیکاری به هر کاری، حتی دزدی، دست می‌زند و در هیچ‌کدام از کارهایی که دایی‌اش برایش پیدا می‌کند دوام نمی‌آورد. سرانجام شاگرد حجره حاجی می‌شود و همان‌جا به فرنگیس، دختر یکی از همسایه‌ها، علاقه‌مند می‌گردد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-tohfe-hend.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -53319,7 +53319,7 @@
   "poster_height": 1000,
   "poster_bytes": 151611,
   "slug": "vaghte-chidane-gerdooha",
-  "rating": null,
+  "rating": 5.5,
   "logo_url": null
  },
  {
@@ -53439,7 +53439,7 @@
   "poster_bytes": 206803,
   "slug": "valedeyne-amanati",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/valedeyne-amanati-film.png"
  },
  {
   "title_fa": "وام عسل",
@@ -53877,7 +53877,7 @@
   "poster_height": 1000,
   "poster_bytes": 145701,
   "slug": "yashaye-vahshi",
-  "rating": null,
+  "rating": 4.2,
   "logo_url": null
  },
  {
@@ -53968,17 +53968,17 @@
    "Social Iranian Movie",
    "Drama Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1394,
+  "synopsis": "مردی در مسیر رفتن به محل کار با دختری آشنا می‌شود و این آشنایی اتفاق‌هایی عجیب و پیش‌بینی‌نشده برایش رقم می‌زند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-ye-shame-khob.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
   "poster_height": 1000,
   "poster_bytes": 155518,
   "slug": "ye-shame-khob",
-  "rating": null,
-  "logo_url": null
+  "rating": 6.6,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/ye-shame-khob-film.png"
  },
  {
   "title_fa": "یک الف ناقابل",
@@ -54069,8 +54069,8 @@
   "poster_height": 1000,
   "poster_bytes": 183373,
   "slug": "yek-dozdi-asheghane",
-  "rating": null,
-  "logo_url": null
+  "rating": 3.8,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/yek-dozdi-asheghane-film.png"
  },
  {
   "title_fa": "یک امشب",
@@ -54323,7 +54323,7 @@
   "poster_bytes": 241456,
   "slug": "yek-mard-yek-shahr",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/yek-mard-yek-shahr-film.png"
  },
  {
   "title_fa": "یک مسئله ساده",
@@ -54370,7 +54370,7 @@
   "poster_height": 1000,
   "poster_bytes": 153054,
   "slug": "yek-rooze-bekhosoos",
-  "rating": null,
+  "rating": 5.2,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/yek-rooze-bekhosoos-film.png"
  },
  {
@@ -54386,9 +54386,9 @@
    "Family Iranian Movie",
    "Social Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1396,
+  "synopsis": "صالح دوستش را به خانه دعوت می‌کند، اما پدر و مادرش که قرار بود در سفر باشند سر می‌رسند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-yek-roze-sade.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -54418,8 +54418,8 @@
   "poster_height": 1000,
   "poster_bytes": 99867,
   "slug": "yek-shab",
-  "rating": null,
-  "logo_url": null
+  "rating": 5.9,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/yek-shab-film.png"
  },
  {
   "title_fa": "یک شهر تنهایی",
@@ -54608,7 +54608,7 @@
   "category": null,
   "categories": [],
   "genre": [],
-  "year": null,
+  "year": 1398,
   "synopsis": "در شهر زادگاه زنی میانسال، نامه‌هایی علیه او پخش می‌شود که او را به جرم‌های زیادی متهم می‌کند، اما به‌زودی راز مهمی آشکار می‌شود.",
   "synopsis_source": "catalog",
   "poster_file": "posters/film-your-neighbor-zohreh.jpg",
@@ -54730,7 +54730,7 @@
   "poster_height": 1000,
   "poster_bytes": 99068,
   "slug": "zadbom",
-  "rating": null,
+  "rating": 4.7,
   "logo_url": null
  },
  {
@@ -54976,7 +54976,7 @@
   "genre": [
    "Action Iranian Movie"
   ],
-  "year": null,
+  "year": 1376,
   "synopsis": "یعقوب پس از ده سال زندان به دنبال پسرش یوسف می‌گردد؛ یوسف نزد افسری که پدرش را بازداشت کرده بزرگ شده و در درگیری با قاچاقچیان گروگان گرفته می‌شود.",
   "synopsis_source": "catalog",
   "poster_file": "posters/film-zakhmi.jpg",
@@ -54986,7 +54986,7 @@
   "poster_bytes": 192501,
   "slug": "zakhmi",
   "rating": 6.5,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/zakhmi-film.png"
  },
  {
   "title_fa": "زمان خوشبختی",
@@ -55058,7 +55058,7 @@
   "poster_height": 1000,
   "poster_bytes": 191291,
   "slug": "zamani-bra-dost-dashtn",
-  "rating": null,
+  "rating": 6.7,
   "logo_url": null
  },
  {
@@ -55233,16 +55233,16 @@
   "genre": [
    "Romantic Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1386,
+  "synopsis": "زن ثروتمندی که نمایشگاه و خانه‌اش را به نام شوهرش کرده، از خیانت او باخبر می‌شود. او با کمک دوستش و با استفاده از علاقه شوهرش به زنان، نقشه‌ای می‌چیند تا ثروتش را پس بگیرد و او را به فقر گذشته برگرداند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-zanha-fereshte-and.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
   "poster_height": 1000,
   "poster_bytes": 156413,
   "slug": "zanha-fereshte-and",
-  "rating": null,
+  "rating": 2.6,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/zanha-fereshte-and-film.png"
  },
  {
@@ -55386,7 +55386,7 @@
   "poster_height": 1000,
   "poster_bytes": 165191,
   "slug": "zard",
-  "rating": null,
+  "rating": 5.2,
   "logo_url": null
  },
  {
@@ -55436,7 +55436,7 @@
   "poster_height": 1000,
   "poster_bytes": 142157,
   "slug": "zarde-ghanari",
-  "rating": null,
+  "rating": 6.8,
   "logo_url": null
  },
  {
@@ -55551,7 +55551,7 @@
   "poster_height": 1000,
   "poster_bytes": 214878,
   "slug": "zendaniha",
-  "rating": null,
+  "rating": 2.6,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/zendaniha-film.png"
  },
  {
@@ -56021,8 +56021,8 @@
   "poster_height": 1000,
   "poster_bytes": 208254,
   "slug": "zire-saghfe-doudi",
-  "rating": null,
-  "logo_url": null
+  "rating": 5.4,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/zire-saghfe-doudi-film.png"
  },
  {
   "title_fa": "ضیافت",
@@ -56058,9 +56058,9 @@
   "genre": [
    "Drama Iranian Movie"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1392,
+  "synopsis": "زنی نویسنده در حال نوشتن داستانی است که کم‌کم خودش هم میان شخصیت‌های آن گم می‌شود. مرز میان دنیای او و قصه‌ای که می‌نویسد از بین می‌رود.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/film-zob-shodan-padeshah.jpg",
   "poster_source": "catalog",
   "poster_width": 750,
@@ -56068,7 +56068,7 @@
   "poster_bytes": 127092,
   "slug": "zob-shodan-padeshah",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/zob-shodan-padeshah-film.png"
  },
  {
   "title_fa": "زغال",
@@ -56436,17 +56436,17 @@
   "genre": [
    "Comedy Iranian Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1393,
+  "synopsis": "هوشنگ نویسنده‌ای است که قصه‌های مهیج پلیسی ـ جنایی می‌نویسد. اما این بار خودش با پریسا، یکی از شخصیت‌های عجیب داستانش، روبه‌رو می‌شود و درگیر چالش‌هایی تازه می‌گردد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-ablah.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
   "poster_height": 533,
   "poster_bytes": 62436,
   "slug": "ablah",
-  "rating": null,
-  "logo_url": null
+  "rating": 3.7,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/ablah-series.png"
  },
  {
   "title_fa": "ابر می بارد",
@@ -56603,9 +56603,9 @@
   "genre": [
    "Family Iranian Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1402,
+  "synopsis": "کارگردانی سینمایی درگیر پرونده یک قتل می‌شود و ماجراهای تازه‌ای پیش روی او قرار می‌گیرد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-afeie-tehran.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -56613,7 +56613,7 @@
   "poster_bytes": 46443,
   "slug": "afeie-tehran",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/afeie-tehran-series.png"
  },
  {
   "title_fa": "افرا",
@@ -56745,9 +56745,9 @@
   "genre": [
    "Comedy Iranian Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1401,
+  "synopsis": "جمال و منوچ، دو رفیق خفت‌گیر، آرزو دارند در کارشان به بالاترین سطح برسند، اما بدشانسی و بی‌دست‌وپایی آن‌ها را روانه زندان می‌کند. جمال آنجا با ادعای خفت‌کردن فقط پورشه‌سوارها، میان زندانی‌ها به «جمال پورشه» شهرت پیدا می‌کند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-aftabparast.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -56755,7 +56755,7 @@
   "poster_bytes": 70242,
   "slug": "aftabparast",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/aftabparast-series.png"
  },
  {
   "title_fa": "اگر پادشاه ببازد",
@@ -57160,7 +57160,7 @@
    "Drama Iranian Series",
    "Social Iranian Movie"
   ],
-  "year": null,
+  "year": 1403,
   "synopsis": "داوود ناگهان درمی‌یابد که مرگ ممکن است هر لحظه سر برسد و در تلاش برای زندگی کردن، با ماجراهایی خنده‌دار و فانتزی روبه‌رو می‌شود؛ سریال کمدی فانتزی عادل تبریزی با بازی رضا عطاران.",
   "synopsis_source": "catalog",
   "poster_file": "posters/series-ajale-moalagh.jpg",
@@ -57515,9 +57515,9 @@
   "genre": [
    "Action Iranian Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1403,
+  "synopsis": "خبرنگاری عراقی در دل شرایط جنگی به دنبال کشف راز زندگی خودش می‌رود. این جست‌وجو با ماجرایی عاشقانه گره می‌خورد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-amerli.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -57525,7 +57525,7 @@
   "poster_bytes": 45617,
   "slug": "amerli",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/amerli-series.png"
  },
  {
   "title_fa": "آمین",
@@ -58515,9 +58515,9 @@
   "genre": [
    "Irani serial"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1396,
+  "synopsis": "آشوب، خواننده جوان کافه‌های لاله‌زار در دهه بیست شمسی، در آستانه شهرت است که تحولات سیاسی و اجتماعی اواخر دهه، از درگیری‌های مردمی تا کودتا، مسیر زندگی‌اش را تغییر می‌دهد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-ashoob.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -58525,7 +58525,7 @@
   "poster_bytes": 67544,
   "slug": "ashoob",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/ashoob-series.png"
  },
  {
   "title_fa": "عاشورا",
@@ -59260,7 +59260,7 @@
   "genre": [
    "Drama Iranian Series"
   ],
-  "year": null,
+  "year": 1403,
   "synopsis": "مردی که خاطرهٔ دردناک گذشته رهایش نمی‌کند، در دل درامی خانوادگی با رازها و گره‌های زندگی‌اش روبه‌رو می‌شود؛ سریال برزو نیک‌نژاد با بازی فرهاد اصلانی و پردیس احمدیه.",
   "synopsis_source": "catalog",
   "poster_file": "posters/series-az-yad-rafteh.jpg",
@@ -59270,7 +59270,7 @@
   "poster_bytes": 47543,
   "slug": "az-yad-rafteh",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/az-yad-rafteh-series.png"
  },
  {
   "title_fa": "از یادها رفته",
@@ -61821,7 +61821,7 @@
   "genre": [
    "Drama Iranian Series"
   ],
-  "year": null,
+  "year": 1404,
   "synopsis": null,
   "synopsis_source": null,
   "poster_file": "posters/series-bist-va-yek.jpg",
@@ -62631,7 +62631,7 @@
   "genre": [
    "Reality Show Iranian Series"
   ],
-  "year": null,
+  "year": 1404,
   "synopsis": null,
   "synopsis_source": null,
   "poster_file": "posters/series-carnival-tar.jpg",
@@ -63772,9 +63772,9 @@
   "genre": [
    "Comedy Iranian Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1402,
+  "synopsis": "ایرج و حمید، دو دوست دوران کودکی علاقه‌مند به پرونده‌های جنایی، ناخواسته وارد ماجرای قتل‌های زنجیره‌ای می‌شوند. کارشان سخت‌تر می‌شود چون ایرج به‌خاطر مشکل مغزی‌اش مدام آدم‌ها و اتفاق‌ها را فراموش می‌کند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-daftar-yaddasht.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -63782,7 +63782,7 @@
   "poster_bytes": 57527,
   "slug": "daftar-yaddasht",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/daftar-yaddasht-series.png"
  },
  {
   "title_fa": "دایره المعارف استانبول",
@@ -64617,9 +64617,9 @@
   "genre": [
    "Social Iranian Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1403,
+  "synopsis": "مردی پس از یازده سال دوری به شهری بازمی‌گردد که روزگاری از آن گریخته بود.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-dariush.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -65076,17 +65076,17 @@
   "genre": [
    "Drama Iranian Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1398,
+  "synopsis": "رستا و آرش پس از مشکلات و کشمکش‌های خانوادگی سرانجام به شب عروسی می‌رسند، اما رخدادی عجیب در همان شب زندگی هر دو را ویران می‌کند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-del.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
   "poster_height": 533,
   "poster_bytes": 34868,
   "slug": "del",
-  "rating": null,
-  "logo_url": null
+  "rating": 2,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/del-series.png"
  },
  {
   "title_fa": "دلداده در دریا",
@@ -65241,7 +65241,7 @@
   "genre": [
    "Reality Show Iranian Series"
   ],
-  "year": null,
+  "year": 1404,
   "synopsis": null,
   "synopsis_source": null,
   "poster_file": "posters/series-delroba.jpg",
@@ -65880,9 +65880,9 @@
    "Drama Iranian Series",
    "Family Iranian Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1400,
+  "synopsis": "مسیح در شب عروسی‌اش از رازی درباره خواهرش باخبر می‌شود؛ رازی که مسیر زندگی او را تغییر می‌دهد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-dokhtarane-koche-gham.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -65890,7 +65890,7 @@
   "poster_bytes": 34376,
   "slug": "dokhtarane-koche-gham",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/dokhtarane-koche-gham-series.png"
  },
  {
   "title_fa": "دختر دره سبز",
@@ -67827,9 +67827,9 @@
   "genre": [
    "Drama Iranian Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1404,
+  "synopsis": "یک تیم تحقیق و بازجویی در هر قسمت سراغ پرونده‌ای دشوار می‌رود. هدف آن‌ها این است که مجرمان خطرناک را سرانجام وادار به اعتراف کنند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-eteraf-mikonam.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -67873,9 +67873,9 @@
   "genre": [
    "Reality Show Iranian Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1403,
+  "synopsis": "امیرحسین قیاسی در گفت‌وگوهایی طنز و پیش‌بینی‌ناپذیر با چهره‌های هنری و شناخته‌شده فضای مجازی روبه‌رو می‌شود.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-eydi-hd.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -68513,9 +68513,9 @@
   "genre": [
    "Comedy Iranian Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1402,
+  "synopsis": "فوفو، موجودی عجیب و دوست‌داشتنی، هنگام دزدیده شدن توسط نیروهای پادشاه میتامیتا از سفینه بیرون می‌افتد و در خانه‌ای روی زمین فرود می‌آید. از آنجا ماجراهای او با بچه‌ها و آرزوهای عجیبشان آغاز می‌شود.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-fofo-mosaferi-az-kamado.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -68523,7 +68523,7 @@
   "poster_bytes": 52748,
   "slug": "fofo-mosaferi-az-kamado",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/fofo-mosaferi-az-kamado-series.png"
  },
  {
   "title_fa": "فوق برنامه",
@@ -69107,16 +69107,16 @@
   "genre": [
    "Comedy Iranian Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1386,
+  "synopsis": "مظفرخان، از نوادگان خان بزرگ قلهک، در عمارت خانوادگی‌اش با فرزندان و خدمه زندگی می‌کند و مدام با پسرعموی همسایه‌اش منصور درگیر است. پیدا شدن نقشه گنج پشت یکی از قاب‌عکس‌ها زندگی معمول عمارت را به هم می‌ریزد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-ganje-mozafar.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
   "poster_height": 533,
   "poster_bytes": 65896,
   "slug": "ganje-mozafar",
-  "rating": null,
+  "rating": 6.5,
   "logo_url": null
  },
  {
@@ -69130,9 +69130,9 @@
   "genre": [
    "Drama Iranian Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1403,
+  "synopsis": "آزادی شاهرخ، خلافکار سابقه‌دار، شب عروسی باران و نیما را به هم می‌ریزد و رازهای پنهان خانواده‌هایشان را یکی‌یکی آشکار می‌کند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-gardan-zani.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -69594,9 +69594,9 @@
   "genre": [
    "Comedy Iranian Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1403,
+  "synopsis": "خانواده‌ای صمیمی با تنگدستی دست‌وپنجه نرم می‌کند و ماجراهایشان با یک کافی‌شاپ و سرقت از بانک گره می‌خورد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-ghahve-pedari.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -69604,7 +69604,7 @@
   "poster_bytes": 74543,
   "slug": "ghahve-pedari",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/ghahve-pedari-series.png"
  },
  {
   "title_fa": "قهوه شور",
@@ -69667,7 +69667,7 @@
   "genre": [
    "Drama Iranian Series"
   ],
-  "year": null,
+  "year": 1402,
   "synopsis": null,
   "synopsis_source": null,
   "poster_file": "posters/series-ghahveye-turk.jpg",
@@ -69677,7 +69677,7 @@
   "poster_bytes": 48657,
   "slug": "ghahveye-turk",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/ghahveye-turk-series.png"
  },
  {
   "title_fa": "قلب روزگار",
@@ -69767,17 +69767,17 @@
   "genre": [
    "Drama Iranian Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1389,
+  "synopsis": "دختری جوان وارد حرفه مدلینگ می‌شود، اما هدفش از این مسیر چیزی فراتر از شهرت و ثروت به نظر می‌رسد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-ghalbyakhi.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
   "poster_height": 533,
   "poster_bytes": 56744,
   "slug": "ghalbyakhi",
-  "rating": null,
-  "logo_url": null
+  "rating": 6.1,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/ghalbyakhi-series.png"
  },
  {
   "title_fa": "غم هجران",
@@ -71809,7 +71809,7 @@
   "genre": [
    "Reality Show Iranian Series"
   ],
-  "year": null,
+  "year": 1405,
   "synopsis": null,
   "synopsis_source": null,
   "poster_file": "posters/series-ham-kalam.jpg",
@@ -73809,9 +73809,9 @@
   "genre": [
    "Reality Show Iranian Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1402,
+  "synopsis": "این مستند آخرین گفت‌وگوی اردشیر زاهدی، داماد شاه و وزیر خارجه و سفیر شاهنشاهی در آمریکا، را روایت می‌کند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-jabehe-siah.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -74076,9 +74076,9 @@
    "Social Iranian Series",
    "Drama Iranian Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1403,
+  "synopsis": "گروهی از دوستان برای کنار هم ماندن تلاش می‌کنند، اما بحرانی پیش‌رو روزهای خوبشان را تهدید می‌کند و زندگی‌شان را دگرگون خواهد کرد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-jan-sakht.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -74086,7 +74086,7 @@
   "poster_bytes": 83017,
   "slug": "jan-sakht",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/jan-sakht-series.png"
  },
  {
   "title_fa": "جانان",
@@ -74766,9 +74766,9 @@
   "category": null,
   "categories": [],
   "genre": [],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1405,
+  "synopsis": "چهل شب با ابوطالب حسینی به حاشیه‌های داغ فوتبال می‌پردازد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-jimy-jaam.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -76567,9 +76567,9 @@
    "Comedy Iranian Series",
    "Drama Iranian Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1403,
+  "synopsis": "قنبر و صنم در زندگی مشترکشان با چالش‌های تازه‌ای روبه‌رو می‌شوند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-khejalat-nakesh.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -76803,9 +76803,9 @@
   "genre": [
    "Action Iranian Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1401,
+  "synopsis": "این سریال پلیسی ـ جنایی درباره کسی است که عاملان پرونده‌های آزار زنان را به دام می‌اندازد. او خودش دست به کار می‌شود تا این افراد را به سزای اعمالشان برساند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-khonsard.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -76813,7 +76813,7 @@
   "poster_bytes": 55472,
   "slug": "khonsard",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/khonsard-series.png"
  },
  {
   "title_fa": "خون بها",
@@ -77034,8 +77034,8 @@
    "Family Iranian Series"
   ],
   "year": 1394,
-  "synopsis": null,
-  "synopsis_source": null,
+  "synopsis": "در دیداری رازآلود، مردی در جست‌وجوی زنی است و زنی نیز به دنبال مردی می‌گردد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-kimia.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -77300,9 +77300,9 @@
    "Action Iranian Series",
    "Drama Iranian Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1404,
+  "synopsis": "در فضایی که قرار است عدالت بی‌گناه را آزاد و گناهکار را محکوم کند، هر دو طرف بیش از حقیقت به پیروزی فکر می‌کنند و همین میل به بردن، عدالت را به چالش می‌کشد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-koori.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -80739,7 +80739,7 @@
   "genre": [
    "Drama Iranian Series"
   ],
-  "year": null,
+  "year": 1402,
   "synopsis": null,
   "synopsis_source": null,
   "poster_file": "posters/series-mordaab.jpg",
@@ -80749,7 +80749,7 @@
   "poster_bytes": 52344,
   "slug": "mordaab",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/mordaab-series.png"
  },
  {
   "title_fa": "مرغانه",
@@ -81553,9 +81553,9 @@
   "genre": [
    "Reality Show Iranian Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1402,
+  "synopsis": "چند بازیکن در این مسابقه باید با همکاری هم به ده پرسش سخت و گاه خنده‌دار پاسخ درست بدهند. میان آن‌ها یک نفر «ناتو» است که پاسخ همه سؤال‌ها را از پیش می‌داند، اما هیچ‌کس، حتی مجری، هویت او را نمی‌شناسد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-nato.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -83669,9 +83669,9 @@
   "genre": [
    "Reality Show Iranian Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1401,
+  "synopsis": "در این برنامه، بازیگران و هنرمندان سرشناس دور هم جمع می‌شوند تا بازی مافیا را در سطحی حرفه‌ای‌تر تجربه کنند. کارت‌های تازه و متفاوت، روند استدلال و حدس‌زدن نقش‌های پنهان را پیچیده‌تر و هیجان‌انگیزتر می‌کند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-pedarkhandeh.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -83679,7 +83679,7 @@
   "poster_bytes": 85671,
   "slug": "pedarkhandeh",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/pedarkhandeh-series.png"
  },
  {
   "title_fa": "پلاک 13",
@@ -84615,16 +84615,16 @@
   "genre": [
    "Action Iranian Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1401,
+  "synopsis": "نعیم پس از پانزده سال زندان، با امید دیدار دخترش آزاد می‌شود، اما رسیدن به او او را با بحرانی بزرگ روبه‌رو می‌کند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-posteshir.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
   "poster_height": 533,
   "poster_bytes": 57453,
   "slug": "posteshir",
-  "rating": null,
+  "rating": 8.2,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/posteshir-series.png"
  },
  {
@@ -85365,7 +85365,7 @@
   "genre": [
    "Comedy Iranian Series"
   ],
-  "year": null,
+  "year": 1401,
   "synopsis": null,
   "synopsis_source": null,
   "poster_file": "posters/series-raze-bagha.jpg",
@@ -86621,7 +86621,7 @@
   "poster_height": 533,
   "poster_bytes": 34403,
   "slug": "saddam",
-  "rating": null,
+  "rating": 4.2,
   "logo_url": null
  },
  {
@@ -86973,16 +86973,16 @@
   "genre": [
    "Comedy Iranian Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1392,
+  "synopsis": "خنجری، سربازی شمالی، برای گذراندن خدمت به تهران می‌آید و در کلانتری ۱۰۰ مشغول می‌شود. روزی الیزابت، یکی از متهمان، همراه سگش به کلانتری آورده می‌شود و خنجری دل به او می‌بندد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-salhaye-dor-az-khaneh.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
   "poster_height": 533,
   "poster_bytes": 46542,
   "slug": "salhaye-dor-az-khaneh",
-  "rating": null,
+  "rating": 5.5,
   "logo_url": null
  },
  {
@@ -88486,17 +88486,17 @@
   "genre": [
    "Comedy Iranian Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1392,
+  "synopsis": "کله‌پزی استقلالی دختری دارد که خواستگارش هوادار دوآتشه پرسپولیس است. پس از مرگ پدر در تصادف، تنها شاهد ماجرا مردی یک‌چشم است که فقط رنگ و مدل خودرو را به یاد دارد.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-shahgoosh.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
   "poster_height": 533,
   "poster_bytes": 48379,
   "slug": "shahgoosh",
-  "rating": null,
-  "logo_url": null
+  "rating": 5.7,
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/shahgoosh-series.png"
  },
  {
   "title_fa": "شهر",
@@ -88559,7 +88559,7 @@
   "genre": [
    "Comedy Iranian Series"
   ],
-  "year": null,
+  "year": 1401,
   "synopsis": null,
   "synopsis_source": null,
   "poster_file": "posters/series-shahrake-kelileh-va-demneh.jpg",
@@ -88569,7 +88569,7 @@
   "poster_bytes": 50506,
   "slug": "shahrake-kelileh-va-demneh",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/shahrake-kelileh-va-demneh-series.png"
  },
  {
   "title_fa": "شهر دور",
@@ -89494,9 +89494,9 @@
   "genre": [
    "Comedy Iranian Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1392,
+  "synopsis": "مجموعه طنز آیتمی مهران مدیری که در هر بخش به موضوعی جدا می‌پردازد و جمعی از بازیگران شناخته‌شده کمدی در آن حضور دارند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-shookhi-kardam.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -89540,9 +89540,9 @@
   "genre": [
    "Comedy Iranian Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1402,
+  "synopsis": "جمشید در شصت‌سالگی با بیکاری و اجاره‌نشینی دست‌وپنجه نرم می‌کند و ناچار به خانه پدری در بیرون شهر می‌رود. همان‌جا از ماجرایی باخبر می‌شود که زندگی‌اش را وارد مسیر تازه‌ای می‌کند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-siah-chale.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -89726,9 +89726,9 @@
   "genre": [
    "Comedy Iranian Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1397,
+  "synopsis": "مسابقه‌ای در جنگل‌های بهشهر که هنرمندان مشهور در آن بر سر داستان‌های شاهنامه رقابت می‌کنند و تیم بازنده در هر مرحله باید یکی از اعضایش را حذف کند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-sizdah-shomali.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -89736,7 +89736,7 @@
   "poster_bytes": 48135,
   "slug": "sizdah-shomali",
   "rating": null,
-  "logo_url": null
+  "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/sizdah-shomali-series.png"
  },
  {
   "title_fa": "صبح آخرین روز",
@@ -92082,7 +92082,7 @@
   "category": null,
   "categories": [],
   "genre": [],
-  "year": null,
+  "year": 1405,
   "synopsis": null,
   "synopsis_source": null,
   "poster_file": "posters/series-vaghte-mobareze.jpg",
@@ -92187,7 +92187,7 @@
   "poster_height": 533,
   "poster_bytes": 43071,
   "slug": "vahshi",
-  "rating": null,
+  "rating": 8.8,
   "logo_url": null
  },
  {
@@ -92512,9 +92512,9 @@
   "genre": [
    "Comedy Iranian Series"
   ],
-  "year": null,
-  "synopsis": null,
-  "synopsis_source": null,
+  "year": 1391,
+  "synopsis": "مشکات، پیرمرد ثروتمند و مجردی که در آستانه مرگ است، وکیلی دارد که به دنبال وارثان واقعی اوست. ارسلان و هدایت، دو کارمند رستوران، وقتی از ماجرا باخبر می‌شوند خود را برادرزاده‌های او جا می‌زنند.",
+  "synopsis_source": "catalog",
   "poster_file": "posters/series-vilaye-man.jpg",
   "poster_source": "catalog",
   "poster_width": 400,
@@ -92727,7 +92727,7 @@
   "category": null,
   "categories": [],
   "genre": [],
-  "year": null,
+  "year": 1404,
   "synopsis": null,
   "synopsis_source": null,
   "poster_file": "posters/series-yal.jpg",
@@ -92736,7 +92736,7 @@
   "poster_height": 533,
   "poster_bytes": 30523,
   "slug": "yal",
-  "rating": null,
+  "rating": 7.9,
   "logo_url": null
  },
  {

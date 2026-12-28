@@ -149,8 +149,6 @@ https://hls.sunmusic.live/hls/stream.m3u8
 https://t2hls.wns.live/hls/stream.m3u8
 #EXTINF:-1 group-title="خبری",آزادی
 https://wmtvhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 group-title="خبری",چشم عقاب
-https://choghls.wns.live/hls/stream.m3u8
 #EXTINF:-1 group-title="خبری",دژ
 https://rdejhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 group-title="خبری",دیدگاه

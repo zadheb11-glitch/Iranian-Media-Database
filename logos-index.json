@@ -3373,5 +3373,41 @@
   "width": 629,
   "height": 526,
   "bytes": 49990
+ },
+ {
+  "slug": "zirzamin",
+  "type": "series",
+  "title_fa": "زیرزمین",
+  "file": "zirzamin-series.png",
+  "width": 1756,
+  "height": 362,
+  "bytes": 76709
+ },
+ {
+  "slug": "ghanone-tabiat",
+  "type": "series",
+  "title_fa": "قانون طبیعت",
+  "file": "ghanone-tabiat-series.png",
+  "width": 742,
+  "height": 364,
+  "bytes": 139694
+ },
+ {
+  "slug": "bala-paein-istanbul",
+  "type": "series",
+  "title_fa": "بالا پایین استانبول",
+  "file": "bala-paein-istanbul-series.png",
+  "width": 718,
+  "height": 518,
+  "bytes": 255489
+ },
+ {
+  "slug": "eshghet-yek-atash-ast",
+  "type": "series",
+  "title_fa": "عشقت یک آتش است",
+  "file": "eshghet-yek-atash-ast-series.png",
+  "width": 265,
+  "height": 138,
+  "bytes": 11777
  }
 ]

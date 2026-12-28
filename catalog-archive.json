@@ -94061,5 +94061,28 @@
   "slug": "mokaab-show",
   "rating": null,
   "logo_url": "https://raw.githubusercontent.com/zadheb11-glitch/Iranian-Media-Database/main/logos/mokaab-show-series.png"
+ },
+ {
+  "title_fa": "تخمین با عشق",
+  "title_en": "Takhmin Ba Eshgh",
+  "type": "series",
+  "category": "Reality Show Iranian Series",
+  "categories": [
+   "Reality Show Iranian Series"
+  ],
+  "genre": [
+   "Reality Show Iranian Series"
+  ],
+  "year": 1405,
+  "synopsis": "مسابقه‌ای کمدی با اجرای امیرحسین قیاسی که در آن دو تیم از چهره‌های شناخته‌شده به پرسش‌های سرگرم‌کننده پاسخ می‌دهند و نزدیک‌ترین تخمین را حدس می‌زنند؛ هر پاسخ اشتباه از قلب‌های تیم کم می‌کند.",
+  "synopsis_source": "catalog",
+  "poster_file": null,
+  "poster_source": null,
+  "poster_width": null,
+  "poster_height": null,
+  "poster_bytes": null,
+  "slug": "takhmin-ba-eshgh",
+  "rating": null,
+  "logo_url": null
  }
 ]

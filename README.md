@@ -8,18 +8,18 @@
 
 ## Current counts · تعداد فعلی
 
-_Last updated: 2026-12-29 · آخرین به‌روزرسانی: ۸ دی ۱۴۰۵_
+_Last updated: 2026-12-30 · آخرین به‌روزرسانی: ۹ دی ۱۴۰۵_
 
 - **Catalog archive (`catalog-archive.json`): 4,096 titles** — 2,475 films and 1,621 series.
-- **Iranian films in the catalog: 1,940 titles**, of which **1,782 have a Persian synopsis** so far (synopses are being added in batches). **Persian synopses in the whole catalog: 2,378 titles**; no English synopses remain.
-- **Ratings (`rating`, out of 10): 1,067 titles** so far in the catalog and light index — **541 Iranian films**, **169 Iranian series** and **343 Turkish series** (a few titles carry two categories; ratings are added in batches, newest titles first).
+- **Iranian films in the catalog: 1,940 titles**, of which **1,818 have a Persian synopsis** so far (synopses are being added in batches). **Persian synopses in the whole catalog: 2,414 titles**; no English synopses remain.
+- **Ratings (`rating`, out of 10): 1,146 titles** so far in the catalog and light index — **541 Iranian films**, **238 Iranian series** and **355 Turkish series** (a few titles carry two categories; ratings are added in batches, newest titles first).
 - **Title logos (`logo_url`): 1,106 titles** so far in the catalog and light index — all 1,106 logo files are in `logos/` and active (see `logos-index.json`) (logos are being added in batches).
 - **Live TV channels (`channels.json`, version 7): 132 active Persian channels** outside Iran, **95 with direct playback** streams (also in `channels.m3u`).
 - **Curated archive (`iranian-media-archive.json`): 149 titles** — 100 films and 49 series, with directors, cast and descriptions.
 
 - **آرشیو کاتالوگ (`catalog-archive.json`): ۴٬۰۹۶ عنوان** — ۲٬۴۷۵ فیلم و ۱٬۶۲۱ سریال.
-- **فیلم‌های ایرانی کاتالوگ: ۱٬۹۴۰ عنوان** که تا امروز **۱٬۷۸۲ عنوان خلاصهٔ فارسی** دارند (خلاصه‌ها دسته‌دسته در حال تکمیل‌اند). **خلاصهٔ فارسی در کل کاتالوگ: ۲٬۳۷۸ عنوان**؛ خلاصهٔ انگلیسی باقی نمانده است.
-- **امتیاز (`rating`، از ۱۰): تا امروز ۱٬۰۶۷ عنوان** در کاتالوگ و فهرست سبک امتیاز دارند — **۵۴۱ فیلم ایرانی**، **۱۶۹ سریال ایرانی** و **۳۴۳ سریال ترکی** (چند عنوان دو دسته دارند؛ امتیازها دسته‌دسته و با اولویت عنوان‌های جدیدتر تکمیل می‌شوند).
+- **فیلم‌های ایرانی کاتالوگ: ۱٬۹۴۰ عنوان** که تا امروز **۱٬۸۱۸ عنوان خلاصهٔ فارسی** دارند (خلاصه‌ها دسته‌دسته در حال تکمیل‌اند). **خلاصهٔ فارسی در کل کاتالوگ: ۲٬۴۱۴ عنوان**؛ خلاصهٔ انگلیسی باقی نمانده است.
+- **امتیاز (`rating`، از ۱۰): تا امروز ۱٬۱۴۶ عنوان** در کاتالوگ و فهرست سبک امتیاز دارند — **۵۴۱ فیلم ایرانی**، **۲۳۸ سریال ایرانی** و **۳۵۵ سریال ترکی** (چند عنوان دو دسته دارند؛ امتیازها دسته‌دسته و با اولویت عنوان‌های جدیدتر تکمیل می‌شوند).
 - **لوگوی عنوان (`logo_url`): تا امروز ۱٬۱۰۶ عنوان** در کاتالوگ و فهرست سبک لوگو دارند — هر ۱٬۱۰۶ فایل لوگو در `logos/` است و فعال‌اند (فهرست در `logos-index.json`) (لوگوها دسته‌دسته تکمیل می‌شوند).
 - **شبکه‌های تلویزیونی زنده (`channels.json`، نسخه ۷): ۱۳۲ شبکه فعال فارسی** خارج از ایران که **۹۵ شبکه پخش مستقیم** دارند (در `channels.m3u` هم هست).
 - **آرشیو منتخب (`iranian-media-archive.json`): ۱۴۹ عنوان** — ۱۰۰ فیلم و ۴۹ سریال، همراه با کارگردان، بازیگران و توضیح.

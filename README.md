@@ -8,12 +8,12 @@
 
 ## Current counts · تعداد فعلی
 
-_Last updated: 2026-12-30 · آخرین به‌روزرسانی: ۹ دی ۱۴۰۵_
+_Last updated: 2026-12-31 · آخرین به‌روزرسانی: ۱۰ دی ۱۴۰۵_
 
-- **Catalog archive (`catalog-archive.json`): 4,096 titles** — 2,475 films and 1,621 series.
-- **Iranian films in the catalog: 1,940 titles**, of which **1,818 have a Persian synopsis** so far (synopses are being added in batches). **Persian synopses in the whole catalog: 2,414 titles**; no English synopses remain.
-- **Ratings (`rating`, out of 10): 1,146 titles** so far in the catalog and light index — **541 Iranian films**, **238 Iranian series** and **355 Turkish series** (a few titles carry two categories; ratings are added in batches, newest titles first).
-- **Title logos (`logo_url`): 1,106 titles** so far in the catalog and light index — all 1,106 logo files are in `logos/` and active (see `logos-index.json`) (logos are being added in batches).
+- **Catalog archive (`catalog-archive.json`): 4,098 titles** — 2,475 films and 1,623 series.
+- **Iranian films in the catalog: 1,940 titles**, of which **1,823 have a Persian synopsis** so far (synopses are being added in batches). **Persian synopses in the whole catalog: 2,424 titles**; no English synopses remain.
+- **Ratings (`rating`, out of 10): 1,224 titles** so far in the catalog and light index — **541 Iranian films**, **301 Iranian series** and **371 Turkish series** (a few titles carry two categories; ratings are added in batches, newest titles first).
+- **Title logos (`logo_url`): 1,107 titles** so far in the catalog and light index — 1,106 logo files are in `logos/` and active (see `logos-index.json`); 1 new logo is collected for the weekly upload and its link activates once uploaded (logos are being added in batches).
 - **Live TV channels (`channels.json`, version 7): 132 active Persian channels** outside Iran, **95 with direct playback** streams (also in `channels.m3u`).
 - **Curated archive (`iranian-media-archive.json`): 149 titles** — 100 films and 49 series, with directors, cast and descriptions.
 
@@ -28,7 +28,7 @@ _Last updated: 2026-12-30 · آخرین به‌روزرسانی: ۹ دی ۱۴۰�
 
 | File | Description |
 |---|---|
-| `catalog-archive.json` | Full catalog (JSON): 4,096 titles (2,475 films, 1,621 series) |
+| `catalog-archive.json` | Full catalog (JSON): 4,098 titles (2,475 films, 1,623 series) |
 | `catalog-archive.csv` | Same catalog as CSV (UTF-8) |
 | `catalog-index.json` | Light index for apps: slug, type, titles, categories, year, synopsis, rating, logo_url |
 | `iranian-media-archive.json` | Curated dataset (JSON): 149 Iranian films & series (100 films, 49 series) |

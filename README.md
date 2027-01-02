@@ -8,19 +8,19 @@
 
 ## Current counts · تعداد فعلی
 
-_Last updated: 2026-12-31 · آخرین به‌روزرسانی: ۱۰ دی ۱۴۰۵_
+_Last updated: 2027-01-01 · آخرین به‌روزرسانی: ۱۱ دی ۱۴۰۵_
 
-- **Catalog archive (`catalog-archive.json`): 4,098 titles** — 2,475 films and 1,623 series.
-- **Iranian films in the catalog: 1,940 titles**, of which **1,823 have a Persian synopsis** so far (synopses are being added in batches). **Persian synopses in the whole catalog: 2,424 titles**; no English synopses remain.
+- **Catalog archive (`catalog-archive.json`): 4,099 titles** — 2,475 films and 1,624 series.
+- **Iranian films in the catalog: 1,940 titles**, of which **1,845 have a Persian synopsis** so far (synopses are being added in batches). **Persian synopses in the whole catalog: 2,448 titles**; no English synopses remain.
 - **Ratings (`rating`, out of 10): 1,224 titles** so far in the catalog and light index — **541 Iranian films**, **301 Iranian series** and **371 Turkish series** (a few titles carry two categories; ratings are added in batches, newest titles first).
-- **Title logos (`logo_url`): 1,107 titles** so far in the catalog and light index — 1,106 logo files are in `logos/` and active (see `logos-index.json`); 1 new logo is collected for the weekly upload and its link activates once uploaded (logos are being added in batches).
+- **Title logos (`logo_url`): 1,108 titles** so far in the catalog and light index — 1,106 logo files are in `logos/` and active (see `logos-index.json`); 2 new logos are collected for the weekly upload and their links activate once uploaded (logos are being added in batches).
 - **Live TV channels (`channels.json`, version 7): 132 active Persian channels** outside Iran, **95 with direct playback** streams (also in `channels.m3u`).
 - **Curated archive (`iranian-media-archive.json`): 149 titles** — 100 films and 49 series, with directors, cast and descriptions.
 
-- **آرشیو کاتالوگ (`catalog-archive.json`): ۴٬۰۹۸ عنوان** — ۲٬۴۷۵ فیلم و ۱٬۶۲۳ سریال.
-- **فیلم‌های ایرانی کاتالوگ: ۱٬۹۴۰ عنوان** که تا امروز **۱٬۸۲۳ عنوان خلاصهٔ فارسی** دارند (خلاصه‌ها دسته‌دسته در حال تکمیل‌اند). **خلاصهٔ فارسی در کل کاتالوگ: ۲٬۴۲۴ عنوان**؛ خلاصهٔ انگلیسی باقی نمانده است.
+- **آرشیو کاتالوگ (`catalog-archive.json`): ۴٬۰۹۹ عنوان** — ۲٬۴۷۵ فیلم و ۱٬۶۲۴ سریال.
+- **فیلم‌های ایرانی کاتالوگ: ۱٬۹۴۰ عنوان** که تا امروز **۱٬۸۴۵ عنوان خلاصهٔ فارسی** دارند (خلاصه‌ها دسته‌دسته در حال تکمیل‌اند). **خلاصهٔ فارسی در کل کاتالوگ: ۲٬۴۴۸ عنوان**؛ خلاصهٔ انگلیسی باقی نمانده است.
 - **امتیاز (`rating`، از ۱۰): تا امروز ۱٬۲۲۴ عنوان** در کاتالوگ و فهرست سبک امتیاز دارند — **۵۴۱ فیلم ایرانی**، **۳۰۱ سریال ایرانی** و **۳۷۱ سریال ترکی** (چند عنوان دو دسته دارند؛ امتیازها دسته‌دسته و با اولویت عنوان‌های جدیدتر تکمیل می‌شوند).
-- **لوگوی عنوان (`logo_url`): تا امروز ۱٬۱۰۷ عنوان** در کاتالوگ و فهرست سبک لوگو دارند — ۱٬۱۰۶ فایل لوگو در `logos/` است و فعال‌اند (فهرست در `logos-index.json`)؛ ۱ لوگوی تازه برای آپلود هفتگی جمع شده و لینکش بعد از آپلود فعال می‌شود (لوگوها دسته‌دسته تکمیل می‌شوند).
+- **لوگوی عنوان (`logo_url`): تا امروز ۱٬۱۰۸ عنوان** در کاتالوگ و فهرست سبک لوگو دارند — ۱٬۱۰۶ فایل لوگو در `logos/` است و فعال‌اند (فهرست در `logos-index.json`)؛ ۲ لوگوی تازه برای آپلود هفتگی جمع شده و لینکشان بعد از آپلود فعال می‌شود (لوگوها دسته‌دسته تکمیل می‌شوند).
 - **شبکه‌های تلویزیونی زنده (`channels.json`، نسخه ۷): ۱۳۲ شبکه فعال فارسی** خارج از ایران که **۹۵ شبکه پخش مستقیم** دارند (در `channels.m3u` هم هست).
 - **آرشیو منتخب (`iranian-media-archive.json`): ۱۴۹ عنوان** — ۱۰۰ فیلم و ۴۹ سریال، همراه با کارگردان، بازیگران و توضیح.
 
@@ -28,7 +28,7 @@ _Last updated: 2026-12-31 · آخرین به‌روزرسانی: ۱۰ دی ۱۴�
 
 | File | Description |
 |---|---|
-| `catalog-archive.json` | Full catalog (JSON): 4,098 titles (2,475 films, 1,623 series) |
+| `catalog-archive.json` | Full catalog (JSON): 4,099 titles (2,475 films, 1,624 series) |
 | `catalog-archive.csv` | Same catalog as CSV (UTF-8) |
 | `catalog-index.json` | Light index for apps: slug, type, titles, categories, year, synopsis, rating, logo_url |
 | `iranian-media-archive.json` | Curated dataset (JSON): 149 Iranian films & series (100 films, 49 series) |
